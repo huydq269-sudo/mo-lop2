@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 172" width="384" height="172" style="background:#ffffff;border-radius:14px;">
+<rect x="2" y="2" width="380" height="168" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<path d="M40,124 L118,54 L192,124 L266,54 L344,124" fill="none" stroke="#2563EB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44.3" y="68.1" width="48" height="18" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="68.3" y="81.1" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-size="13" font-weight="800" fill="#1E3A8A">4 cm</text>
+<rect x="142.0" y="68.4" width="48" height="18" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="166.0" y="81.4" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-size="13" font-weight="800" fill="#1E3A8A">3 cm</text>
+<rect x="194.0" y="68.4" width="48" height="18" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="218.0" y="81.4" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-size="13" font-weight="800" fill="#1E3A8A">5 cm</text>
+<rect x="291.7" y="68.1" width="48" height="18" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="315.7" y="81.1" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-size="13" font-weight="800" fill="#1E3A8A">6 cm</text>
+<circle cx="40" cy="124" r="5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="40" y="145" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-size="15" font-weight="800" font-style="italic" fill="#0F172A">A</text>
+<circle cx="118" cy="54" r="5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="118" y="41" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-size="15" font-weight="800" font-style="italic" fill="#0F172A">B</text>
+<circle cx="192" cy="124" r="5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="192" y="145" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-size="15" font-weight="800" font-style="italic" fill="#0F172A">C</text>
+<circle cx="266" cy="54" r="5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="266" y="41" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-size="15" font-weight="800" font-style="italic" fill="#0F172A">D</text>
+<circle cx="344" cy="124" r="5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="344" y="145" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-size="15" font-weight="800" font-style="italic" fill="#0F172A">E</text>
+</svg>

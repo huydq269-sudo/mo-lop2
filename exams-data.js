@@ -1,10 +1,547 @@
-// Auto-generated & audited Grade 2 Exam Data (20 TV + 20 Toan)
+// Grade 2 HK1 Exam Data (23 TV + 20 MATHX Toan KNTT)
 window.EXAMS_DATA = {
   "tv": [
     {
       "id": "tv-1",
       "num": 1,
       "title": "Đề số 1",
+      "oral": "Đọc thành tiếng một đoạn ngắn và trả lời 1 câu hỏi (bốc thăm phiếu bên dưới).",
+      "reading": {
+        "title": "Hộp bút của Nam",
+        "paragraphs": [
+          "Sáng thứ hai, Nam mở cặp thì thấy mình quên hộp bút ở nhà. Nam lo lắng vì tiết đầu là tiết viết chữ. Bạn Huy ngồi bên cạnh mở hộp bút của mình, lấy một cây bút chì và một cục tẩy đặt lên bàn của Nam.",
+          "Nam nói: “Cảm ơn Huy nhé! Tan học mình sẽ trả lại.” Huy cười: “Không sao đâu. Bạn bè thì giúp nhau mà.”",
+          "Buổi chiều, Nam mang theo một cây bút chì mới tặng Huy. Hai bạn nhìn nhau cười vui vẻ."
+        ],
+        "columns": null,
+        "author": "(Đề tự luyện Kết nối tri thức)"
+      },
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Câu 1. Nam quên vật gì ở nhà?",
+          "lines": [],
+          "options": [
+            "A. Quyển vở",
+            "B. Hộp bút",
+            "C. Cặp sách",
+            "D. Thước kẻ"
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Sáng thứ hai, Nam mở cặp thì thấy mình quên hộp bút ở nhà."
+        },
+        {
+          "id": 2,
+          "prompt": "Câu 2. Huy đã cho Nam mượn những gì?",
+          "lines": [],
+          "options": [
+            "A. Bút chì và cục tẩy",
+            "B. Bút mực và thước",
+            "C. Vở và sách",
+            "D. Kéo và giấy màu"
+          ],
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Bạn Huy lấy một cây bút chì và một cục tẩy đặt lên bàn của Nam."
+        },
+        {
+          "id": 3,
+          "prompt": "Câu 3. Vì sao Nam lo lắng?",
+          "lines": [],
+          "options": [
+            "A. Vì Nam đến lớp muộn",
+            "B. Vì tiết đầu là tiết viết chữ",
+            "C. Vì Huy không ngồi cạnh",
+            "D. Vì trời sắp mưa"
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Nam lo lắng vì tiết đầu là tiết viết chữ."
+        },
+        {
+          "id": 4,
+          "prompt": "Câu 4. Buổi chiều, Nam đã làm gì?",
+          "lines": [],
+          "options": [
+            "A. Mua một chiếc cặp mới",
+            "B. Tặng Huy một cây bút chì mới",
+            "C. Xin cô đổi chỗ ngồi",
+            "D. Quên trả bút cho Huy"
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Buổi chiều, Nam mang theo một cây bút chì mới tặng Huy."
+        },
+        {
+          "id": 5,
+          "prompt": "Câu 5. Em thấy Huy là người bạn như thế nào? Vì sao?",
+          "lines": [],
+          "options": [],
+          "kind": "writing",
+          "hasNotebook": true,
+          "sampleAnswer": "Huy tốt bụng, biết giúp bạn — cho Nam mượn bút và tẩy khi Nam quên hộp bút."
+        },
+        {
+          "id": 6,
+          "prompt": "Câu 6. Dòng nào gồm các từ chỉ sự vật?",
+          "lines": [],
+          "options": [
+            "A. hộp bút, cây bút, cục tẩy",
+            "B. mở, lấy, đặt",
+            "C. vui vẻ, mới, lo lắng",
+            "D. bạn bè, cười, giúp"
+          ],
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. hộp bút, cây bút, cục tẩy đều là từ chỉ đồ vật/sự vật."
+        },
+        {
+          "id": 7,
+          "prompt": "Câu 7. Câu nào là câu nêu hoạt động?",
+          "lines": [],
+          "options": [
+            "A. Huy là bạn cùng lớp của Nam.",
+            "B. Hộp bút rất đẹp.",
+            "C. Huy mở hộp bút.",
+            "D. Cây bút chì còn mới."
+          ],
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Huy mở hộp bút. (nêu việc làm của Huy)."
+        },
+        {
+          "id": 8,
+          "prompt": "Câu 8. Điền dấu chấm (.), dấu chấm hỏi (?) hoặc dấu phẩy (,) vào ô trống:",
+          "lines": [
+            "Trong cặp của em có sách [[BOX]] vở [[BOX]] bút và thước [[BOX]] Bạn hỏi: “Cậu có mang tẩy không [[BOX]]”"
+          ],
+          "options": [],
+          "kind": "fill",
+          "answer": [
+            ",",
+            ",",
+            ".",
+            "?"
+          ],
+          "sampleAnswer": "Trong cặp của em có sách, vở, bút và thước. Bạn hỏi: “Cậu có mang tẩy không?”"
+        },
+        {
+          "id": 9,
+          "prompt": "Câu 9. Đặt một câu nêu đặc điểm của chiếc cặp của em.",
+          "lines": [],
+          "options": [],
+          "kind": "writing",
+          "hasNotebook": true,
+          "sampleAnswer": "Câu nêu cặp thế nào, ví dụ: “Chiếc cặp của em màu xanh và rất nhẹ.”"
+        },
+        {
+          "id": 10,
+          "prompt": "Câu 10 (Chính tả). Điền s hoặc x vào chỗ trống:",
+          "lines": [
+            "……ách vở     ……ếp hàng     hoa ……en     ……ân trường"
+          ],
+          "options": [],
+          "kind": "fill",
+          "answer": [
+            [
+              "s",
+              "sách"
+            ],
+            [
+              "x",
+              "xếp"
+            ],
+            [
+              "s",
+              "sen"
+            ],
+            [
+              "s",
+              "sân"
+            ]
+          ],
+          "sampleAnswer": "sách vở, xếp hàng, hoa sen, sân trường."
+        }
+      ],
+      "dictation": {
+        "title": "Buổi sáng của em",
+        "paragraphs": [
+          "Buổi sáng, em dậy sớm và đánh răng rửa mặt. Mẹ chuẩn bị bữa sáng cho cả nhà. Em ăn xong, đeo cặp rồi chào mẹ đi học. Ngoài đường, nắng vàng trải nhẹ trên hàng cây."
+        ]
+      },
+      "essay": {
+        "intro": "Viết 3–5 câu kể về một đồ dùng học tập mà em thích.",
+        "topics": [
+          "Kể về một đồ dùng học tập mà em thích (Gợi ý: Đó là đồ dùng gì? Ai mua/tặng cho em? Nó có đặc điểm gì? Em dùng và giữ gìn nó thế nào?)"
+        ],
+        "sampleAnswers": [
+          "Đoạn văn tham khảo: Đồ dùng học tập em thích nhất là chiếc hộp bút mẹ mua cho em. Hộp bút màu xanh, có hình chú gấu nhỏ. Bên trong có bút chì, thước và cục tẩy. Em luôn cất hộp bút cẩn thận vào cặp sau khi học xong."
+        ]
+      }
+    },
+    {
+      "id": "tv-2",
+      "num": 2,
+      "title": "Đề số 2",
+      "oral": "Đọc thành tiếng một đoạn ngắn và trả lời 1 câu hỏi (bốc thăm phiếu bên dưới).",
+      "reading": {
+        "title": "Hạt đậu của Lan",
+        "paragraphs": [
+          "Cô giáo phát cho mỗi bạn một hạt đậu xanh. Lan đặt hạt đậu vào chiếc cốc có bông ẩm rồi để gần cửa sổ. Mỗi sáng, Lan đều ngắm hạt đậu và nhỏ thêm vài giọt nước.",
+          "Ba ngày sau, hạt đậu nứt ra, một mầm nhỏ màu xanh nhú lên. Lan reo lên: “Cây của mình mọc rồi!” Cô giáo khen Lan biết chăm sóc cây.",
+          "Một tuần sau, mầm đậu cao hơn, hai chiếc lá xòe ra như hai bàn tay nhỏ. Lan mang cây về khoe với bà."
+        ],
+        "columns": null,
+        "author": "(Đề tự luyện Kết nối tri thức)"
+      },
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Câu 1. Cô giáo phát cho mỗi bạn vật gì?",
+          "lines": [],
+          "options": [
+            "A. Một hạt đậu xanh",
+            "B. Một bông hoa",
+            "C. Một quả táo",
+            "D. Một hạt ngô"
+          ],
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Cô giáo phát cho mỗi bạn một hạt đậu xanh."
+        },
+        {
+          "id": 2,
+          "prompt": "Câu 2. Lan để chiếc cốc ở đâu?",
+          "lines": [],
+          "options": [
+            "A. Dưới gầm bàn",
+            "B. Trong cặp sách",
+            "C. Gần cửa sổ",
+            "D. Ngoài sân trường"
+          ],
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Lan đặt hạt đậu vào chiếc cốc có bông ẩm rồi để gần cửa sổ."
+        },
+        {
+          "id": 3,
+          "prompt": "Câu 3. Sau ba ngày, điều gì xảy ra?",
+          "lines": [],
+          "options": [
+            "A. Hạt đậu bị mất",
+            "B. Mầm nhỏ màu xanh nhú lên",
+            "C. Cây đậu ra hoa",
+            "D. Lan mang cây về nhà"
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Ba ngày sau, hạt đậu nứt ra, một mầm nhỏ màu xanh nhú lên."
+        },
+        {
+          "id": 4,
+          "prompt": "Câu 4. Hai chiếc lá được so sánh với gì?",
+          "lines": [],
+          "options": [
+            "A. Hai chiếc quạt",
+            "B. Hai bàn tay nhỏ",
+            "C. Hai cánh bướm",
+            "D. Hai chiếc thuyền"
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Hai chiếc lá xòe ra như hai bàn tay nhỏ."
+        },
+        {
+          "id": 5,
+          "prompt": "Câu 5. Vì sao cây đậu của Lan mọc tốt?",
+          "lines": [],
+          "options": [],
+          "kind": "writing",
+          "hasNotebook": true,
+          "sampleAnswer": "Lan để cốc gần cửa sổ, mỗi sáng ngắm và nhỏ thêm nước chăm sóc hạt đậu."
+        },
+        {
+          "id": 6,
+          "prompt": "Câu 6. Dòng nào gồm các từ chỉ đặc điểm?",
+          "lines": [],
+          "options": [
+            "A. hạt đậu, chiếc cốc, cửa sổ",
+            "B. đặt, ngắm, nhỏ",
+            "C. xanh, nhỏ, ẩm",
+            "D. mầm, lá, bà"
+          ],
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. xanh, nhỏ, ẩm đều là từ chỉ đặc điểm."
+        },
+        {
+          "id": 7,
+          "prompt": "Câu 7. Câu nào là câu giới thiệu?",
+          "lines": [],
+          "options": [
+            "A. Lan tưới nước cho cây.",
+            "B. Đây là cây đậu của Lan.",
+            "C. Mầm đậu rất xanh.",
+            "D. Lan reo lên vui vẻ."
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Đây là cây đậu của Lan."
+        },
+        {
+          "id": 8,
+          "prompt": "Câu 8. Điền dấu chấm (.), dấu chấm hỏi (?) hoặc dấu phẩy (,) vào ô trống:",
+          "lines": [
+            "Vườn nhà bà có rau muống [[BOX]] rau cải [[BOX]] cà chua [[BOX]] Bà hỏi: “Cháu có thích ăn cà chua không [[BOX]]”"
+          ],
+          "options": [],
+          "kind": "fill",
+          "answer": [
+            ",",
+            ",",
+            ".",
+            "?"
+          ],
+          "sampleAnswer": "Vườn nhà bà có rau muống, rau cải, cà chua. Bà hỏi: “Cháu có thích ăn cà chua không?”"
+        },
+        {
+          "id": 9,
+          "prompt": "Câu 9. Đặt một câu nêu hoạt động của em vào buổi sáng.",
+          "lines": [],
+          "options": [],
+          "kind": "writing",
+          "hasNotebook": true,
+          "sampleAnswer": "Câu kể việc em làm, ví dụ: “Buổi sáng, em tập thể dục rồi ăn sáng.”"
+        },
+        {
+          "id": 10,
+          "prompt": "Câu 10 (Chính tả). Điền ch hoặc tr vào chỗ trống:",
+          "lines": [
+            "……ường học     ……ăm chỉ     cây ……e     ……ò chơi"
+          ],
+          "options": [],
+          "kind": "fill",
+          "answer": [
+            [
+              "tr",
+              "trường"
+            ],
+            [
+              "ch",
+              "chăm"
+            ],
+            [
+              "tr",
+              "tre"
+            ],
+            [
+              "tr",
+              "trò"
+            ]
+          ],
+          "sampleAnswer": "trường học, chăm chỉ, cây tre, trò chơi."
+        }
+      ],
+      "dictation": {
+        "title": "Cây bàng trước lớp",
+        "paragraphs": [
+          "Trước lớp em có một cây bàng to. Thân cây sần sùi, cành lá vươn rộng. Giờ ra chơi, chúng em ngồi dưới bóng mát đọc truyện. Em rất yêu cây bàng của trường."
+        ]
+      },
+      "essay": {
+        "intro": "Viết 3–5 câu kể về một người thân trong gia đình em.",
+        "topics": [
+          "Kể về một người thân trong gia đình em (Gợi ý: Người đó là ai? Người đó thường làm gì cho em? Em cảm thấy thế nào?)"
+        ],
+        "sampleAnswers": [
+          "Đoạn văn tham khảo: Mẹ là người thân em yêu nhất. Mỗi tối, mẹ thường đọc truyện cho em nghe trước khi ngủ. Mẹ còn chuẩn bị quần áo và cặp sách cho em vào buổi sáng. Em rất yêu mẹ và luôn cố gắng học ngoan."
+        ]
+      }
+    },
+    {
+      "id": "tv-3",
+      "num": 3,
+      "title": "Đề số 3",
+      "oral": "Đọc thành tiếng một đoạn ngắn và trả lời 1 câu hỏi (bốc thăm phiếu bên dưới).",
+      "reading": {
+        "title": "Chiếc ô màu xanh",
+        "paragraphs": [
+          "Tan học, trời bỗng đổ mưa. Minh có chiếc ô màu xanh, còn bạn Tuấn quên mang áo mưa. Tuấn đứng nép dưới mái hiên, nhìn mưa rơi.",
+          "Minh mở ô rồi nói: “Tuấn đi cùng mình nhé!” Hai bạn che chung một chiếc ô, bước chậm trên con đường ướt. Vai áo của Minh hơi ướt nhưng Minh vẫn cười.",
+          "Về đến cổng nhà Tuấn, Tuấn nói: “Cảm ơn Minh. Mai mình sẽ mang ô để che cho bạn.”"
+        ],
+        "columns": null,
+        "author": "(Đề tự luyện Kết nối tri thức)"
+      },
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Câu 1. Tan học, thời tiết thế nào?",
+          "lines": [],
+          "options": [
+            "A. Trời nắng gắt",
+            "B. Trời đổ mưa",
+            "C. Trời nhiều gió",
+            "D. Trời se lạnh"
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Tan học, trời bỗng đổ mưa."
+        },
+        {
+          "id": 2,
+          "prompt": "Câu 2. Tuấn quên mang vật gì?",
+          "lines": [],
+          "options": [
+            "A. Cặp sách",
+            "B. Mũ",
+            "C. Áo mưa",
+            "D. Giày"
+          ],
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Bạn Tuấn quên mang áo mưa."
+        },
+        {
+          "id": 3,
+          "prompt": "Câu 3. Minh đã giúp Tuấn bằng cách nào?",
+          "lines": [],
+          "options": [
+            "A. Cho Tuấn mượn cặp",
+            "B. Che ô đi cùng Tuấn",
+            "C. Gọi điện cho mẹ Tuấn",
+            "D. Đưa Tuấn về bằng xe đạp"
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Hai bạn che chung một chiếc ô, bước chậm trên con đường ướt."
+        },
+        {
+          "id": 4,
+          "prompt": "Câu 4. Vai áo của Minh thế nào?",
+          "lines": [],
+          "options": [
+            "A. Khô ráo",
+            "B. Hơi ướt",
+            "C. Bị rách",
+            "D. Dính đầy bùn"
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Vai áo của Minh hơi ướt nhưng Minh vẫn cười."
+        },
+        {
+          "id": 5,
+          "prompt": "Câu 5. Nếu là Tuấn, em sẽ nói gì với Minh?",
+          "lines": [],
+          "options": [],
+          "kind": "writing",
+          "hasNotebook": true,
+          "sampleAnswer": "Lời cảm ơn phù hợp, ví dụ: “Cảm ơn Minh đã che ô cho mình.”"
+        },
+        {
+          "id": 6,
+          "prompt": "Câu 6. Dòng nào gồm các từ chỉ hoạt động?",
+          "lines": [],
+          "options": [
+            "A. chiếc ô, mái hiên, con đường",
+            "B. mở, bước, cười",
+            "C. xanh, ướt, chậm",
+            "D. mưa, bạn, cổng"
+          ],
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. mở, bước, cười là các từ chỉ hoạt động."
+        },
+        {
+          "id": 7,
+          "prompt": "Câu 7. Câu nào là câu nêu đặc điểm?",
+          "lines": [],
+          "options": [
+            "A. Minh mở ô.",
+            "B. Tuấn là bạn của Minh.",
+            "C. Chiếc ô màu xanh rất to.",
+            "D. Hai bạn bước chậm."
+          ],
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Chiếc ô màu xanh rất to."
+        },
+        {
+          "id": 8,
+          "prompt": "Câu 8. Điền dấu chấm (.), dấu chấm hỏi (?) hoặc dấu phẩy (,) vào ô trống:",
+          "lines": [
+            "Mẹ mua táo [[BOX]] cam [[BOX]] chuối [[BOX]] Em hỏi: “Mẹ mua chuối ở đâu [[BOX]]”"
+          ],
+          "options": [],
+          "kind": "fill",
+          "answer": [
+            ",",
+            ",",
+            ".",
+            "?"
+          ],
+          "sampleAnswer": "Mẹ mua táo, cam, chuối. Em hỏi: “Mẹ mua chuối ở đâu?”"
+        },
+        {
+          "id": 9,
+          "prompt": "Câu 9. Đặt một câu giới thiệu về bạn thân của em.",
+          "lines": [],
+          "options": [],
+          "kind": "writing",
+          "hasNotebook": true,
+          "sampleAnswer": "Câu giới thiệu bạn là ai, ví dụ: “Bạn thân của em là Tuấn.”"
+        },
+        {
+          "id": 10,
+          "prompt": "Câu 10 (Chính tả). Điền ai hoặc ay vào chỗ trống:",
+          "lines": [
+            "m…… tóc     bàn t……     con n……     máy b……"
+          ],
+          "options": [],
+          "kind": "fill",
+          "answer": [
+            [
+              "ai",
+              "mái"
+            ],
+            [
+              "ay",
+              "tay"
+            ],
+            [
+              "ai",
+              "nai"
+            ],
+            [
+              "ay",
+              "bay"
+            ]
+          ],
+          "sampleAnswer": "mái tóc, bàn tay, con nai, máy bay."
+        }
+      ],
+      "dictation": {
+        "title": "Giờ ra chơi",
+        "paragraphs": [
+          "Tiếng trống vừa vang lên, sân trường bỗng rộn ràng. Các bạn ùa ra chơi nhảy dây và đá cầu. Em cùng bạn chơi đuổi bắt dưới gốc cây. Giờ ra chơi thật vui."
+        ]
+      },
+      "essay": {
+        "intro": "Viết 3–5 câu kể về một việc tốt em đã làm.",
+        "topics": [
+          "Kể về một việc tốt em đã làm (Gợi ý: Em đã làm việc gì? Em làm cùng ai/cho ai? Việc đó diễn ra thế nào? Em cảm thấy ra sao?)"
+        ],
+        "sampleAnswers": [
+          "Đoạn văn tham khảo: Hôm qua, em đã giúp bà xách túi rau từ cổng vào nhà. Túi rau hơi nặng nên em đi chậm và giữ thật chắc. Bà cười rồi xoa đầu em. Em cảm thấy rất vui vì đã giúp được bà."
+        ]
+      }
+    },
+    {
+      "id": "tv-4",
+      "num": 4,
+      "title": "Đề số 4",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CÂY BÚT CHÌ ĐỎ CỦA MỠ",
@@ -116,9 +653,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-2",
-      "num": 2,
-      "title": "Đề số 2",
+      "id": "tv-5",
+      "num": 5,
+      "title": "Đề số 5",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CHÚ MÈO MƯỚP THÔNG MINH",
@@ -230,9 +767,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-3",
-      "num": 3,
-      "title": "Đề số 3",
+      "id": "tv-6",
+      "num": 6,
+      "title": "Đề số 6",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CÂY BÀNG SÂN TRƯỜNG",
@@ -344,9 +881,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-4",
-      "num": 4,
-      "title": "Đề số 4",
+      "id": "tv-7",
+      "num": 7,
+      "title": "Đề số 7",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "MỠ GIÚP BÀ NHẶT RAU",
@@ -458,9 +995,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-5",
-      "num": 5,
-      "title": "Đề số 5",
+      "id": "tv-8",
+      "num": 8,
+      "title": "Đề số 8",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CÔ GIÁO CHỦ NHIỆM",
@@ -572,9 +1109,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-6",
-      "num": 6,
-      "title": "Đề số 6",
+      "id": "tv-9",
+      "num": 9,
+      "title": "Đề số 9",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CON ĐƯỜNG ĐẾN TRƯỜNG",
@@ -686,9 +1223,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-7",
-      "num": 7,
-      "title": "Đề số 7",
+      "id": "tv-10",
+      "num": 10,
+      "title": "Đề số 10",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CHIẾC ĐỒNG HỒ BÁO THỨC",
@@ -800,9 +1337,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-8",
-      "num": 8,
-      "title": "Đề số 8",
+      "id": "tv-11",
+      "num": 11,
+      "title": "Đề số 11",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CƠN MƯA RÀO MÙA HẠ",
@@ -914,9 +1451,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-9",
-      "num": 9,
-      "title": "Đề số 9",
+      "id": "tv-12",
+      "num": 12,
+      "title": "Đề số 12",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CHẬU HOA HƯỚNG DƯƠNG",
@@ -1028,9 +1565,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-10",
-      "num": 10,
-      "title": "Đề số 10",
+      "id": "tv-13",
+      "num": 13,
+      "title": "Đề số 13",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "NGƯỜI BẠN THÂN CỦA EM",
@@ -1142,9 +1679,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-11",
-      "num": 11,
-      "title": "Đề số 11",
+      "id": "tv-14",
+      "num": 14,
+      "title": "Đề số 14",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CHÚ CHIM SÂU TRONG VƯỜN",
@@ -1256,9 +1793,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-12",
-      "num": 12,
-      "title": "Đề số 12",
+      "id": "tv-15",
+      "num": 15,
+      "title": "Đề số 15",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CÁI TÚI GIẤY ĐỰNG RÁC",
@@ -1370,9 +1907,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-13",
-      "num": 13,
-      "title": "Đề số 13",
+      "id": "tv-16",
+      "num": 16,
+      "title": "Đề số 16",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CHUYẾN THĂM NHÀ BÁC SĨ THÚ Y",
@@ -1484,9 +2021,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-14",
-      "num": 14,
-      "title": "Đề số 14",
+      "id": "tv-17",
+      "num": 17,
+      "title": "Đề số 17",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "ĐÈN TRUNG THU CỦA BÉ MỠ",
@@ -1598,9 +2135,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-15",
-      "num": 15,
-      "title": "Đề số 15",
+      "id": "tv-18",
+      "num": 18,
+      "title": "Đề số 18",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CỦ KHOAI LANG NƯỚNG",
@@ -1712,9 +2249,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-16",
-      "num": 16,
-      "title": "Đề số 16",
+      "id": "tv-19",
+      "num": 19,
+      "title": "Đề số 19",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CHIẾC Ô CỦA GẤU CON",
@@ -1826,9 +2363,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-17",
-      "num": 17,
-      "title": "Đề số 17",
+      "id": "tv-20",
+      "num": 20,
+      "title": "Đề số 20",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CÙNG MẸ ĐI CHỢ SÁNG",
@@ -1940,9 +2477,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-18",
-      "num": 18,
-      "title": "Đề số 18",
+      "id": "tv-21",
+      "num": 21,
+      "title": "Đề số 21",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "QUYỂN SÁCH TRUYỆN MỚI",
@@ -2054,9 +2591,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-19",
-      "num": 19,
-      "title": "Đề số 19",
+      "id": "tv-22",
+      "num": 22,
+      "title": "Đề số 22",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CON TÀU HỎA ĐI QUA",
@@ -2168,9 +2705,9 @@ window.EXAMS_DATA = {
       }
     },
     {
-      "id": "tv-20",
-      "num": 20,
-      "title": "Đề số 20",
+      "id": "tv-23",
+      "num": 23,
+      "title": "Đề số 23",
       "oral": "Bố mẹ cho bé Mỡ bốc thăm một phiếu đọc thành tiếng bên dưới, đọc to rõ ràng và trả lời câu hỏi.",
       "reading": {
         "title": "CÚN CON HỌC BẮT BÓNG",
@@ -2291,119 +2828,121 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Câu 1",
-          "prompt": "Câu 1. Số liền sau của số 59 là:",
+          "prompt": "Câu 1. Đồng hồ dưới đây chỉ:",
           "lines": [],
           "options": [
-            "A. 58",
-            "B. 60",
-            "C. 61",
-            "D. 57"
+            "A. 6 giờ 20 phút",
+            "B. 5 giờ 30 phút",
+            "C. 4 giờ",
+            "D. 4 giờ 30 phút"
+          ],
+          "images": [
+            "assets/exams/toan/clock_4_30.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Kim ngắn (kim giờ) chỉ giữa số 4 và số 5, kim dài (kim phút) chỉ số 6 nên đồng hồ chỉ 4 giờ 30 phút."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Số thích hợp điền vào ô trống: [[BOX]] + 56 = 93",
+          "lines": [],
+          "options": [
+            "A. 47",
+            "B. 37",
+            "C. 149",
+            "D. 56"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 59 + 1 = 60."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. Kết quả của phép tính 28 + 36 là:",
-          "lines": [],
-          "options": [
-            "A. 54",
-            "B. 62",
-            "C. 64",
-            "D. 74"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 8 + 6 = 14 viết 4 nhớ 1; 2 + 3 + 1 = 6 → 64."
+          "sampleAnswer": "Đáp án B. Số hạng = tổng – số hạng kia: 93 – 56 = 37."
         },
         {
           "id": 3,
           "label": "Câu 3",
-          "prompt": "Câu 3. Độ dài 4 dm bằng bao nhiêu xăng-ti-mét?",
+          "prompt": "Câu 3. Số liền sau của số 33 là:",
           "lines": [],
           "options": [
-            "A. 4 cm",
-            "B. 14 cm",
-            "C. 40 cm",
-            "D. 400 cm"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 1 dm = 10 cm nên 4 dm = 40 cm."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Can to đựng 15 l nước mắm, can nhỏ đựng 8 l nước mắm. Can to đựng nhiều hơn can nhỏ bao nhiêu lít?",
-          "lines": [],
-          "options": [
-            "A. 7 l",
-            "B. 8 l",
-            "C. 23 l",
-            "D. 6 l"
+            "A. 34",
+            "B. 43",
+            "C. 33",
+            "D. 32"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "A",
-          "sampleAnswer": "Đáp án A. 15 – 8 = 7 (l)."
+          "sampleAnswer": "Đáp án A. Số liền sau của 33 là 33 + 1 = 34."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Hiệu của 71 và 14 là:",
+          "lines": [],
+          "options": [
+            "A. 85",
+            "B. 47",
+            "C. 67",
+            "D. 57"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Số bị trừ là 71, số trừ là 14: 71 – 14 = 57."
         },
         {
           "id": 5,
           "label": "Câu 5",
-          "prompt": "Câu 5. Hình tứ giác có mấy cạnh?",
+          "prompt": "Câu 5. 15 giờ còn gọi là:",
           "lines": [],
           "options": [
-            "A. 2 cạnh",
-            "B. 3 cạnh",
-            "C. 4 cạnh",
-            "D. 5 cạnh"
+            "A. 3 giờ chiều",
+            "B. 3 giờ sáng",
+            "C. 5 giờ chiều",
+            "D. 1 giờ chiều"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Hình tứ giác luôn có 4 cạnh và 4 đỉnh."
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 15 giờ = 3 giờ chiều."
         },
         {
           "id": 6,
           "label": "Câu 6",
-          "prompt": "Câu 6. Khi kim ngắn chỉ giữa số 2 và số 3, kim dài chỉ số 6 thì đồng hồ chỉ:",
+          "prompt": "Câu 6. Hôm nay là thứ Tư ngày 12 tháng 12. Thứ Tư tuần sau là ngày:",
           "lines": [],
           "options": [
-            "A. 2 giờ",
-            "B. 2 giờ 30 phút",
-            "C. 3 giờ 30 phút",
-            "D. 6 giờ 15 phút"
+            "A. ngày 19",
+            "B. ngày 20",
+            "C. ngày 13",
+            "D. ngày 18"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. Kim dài chỉ số 6 là 30 phút, kim ngắn qua số 2 → 2 giờ 30 phút."
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Một tuần có 7 ngày: 12 + 7 = 19 (ngày 19)."
         }
       ],
       "part2": [
         {
           "id": 1,
           "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
           "lines": [
-            "a) 37 + 25  b) 82 – 46  c) 49 + 18  d) 91 – 54"
+            "a) 16 + 15  b) 58 + 4  c) 57 – 29  d) 52 – 24"
           ],
           "options": [],
           "images": [],
@@ -2411,66 +2950,80 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 37 + 25",
-            "b) 82 – 46",
-            "c) 49 + 18",
-            "d) 91 – 54"
+            "a) 16 + 15",
+            "b) 58 + 4",
+            "c) 57 – 29",
+            "d) 52 – 24"
           ],
           "isExpression": false,
           "answer": [
+            "31",
             "62",
-            "36",
-            "67",
-            "37"
+            "28",
+            "28"
           ],
-          "sampleAnswer": "a) 37 + 25 = 62 ;  b) 82 – 46 = 36 ;  c) 49 + 18 = 67 ;  d) 91 – 54 = 37"
+          "sampleAnswer": "a) 16 + 15 = 31; b) 58 + 4 = 62; c) 57 – 29 = 28; d) 52 – 24 = 28"
         },
         {
           "id": 2,
           "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
+          "prompt": "Bài 2. Điền dấu >, <, = thích hợp vào ô trống:",
           "lines": [
-            "a) 26 + 18 – 9  b) 75 – 28 + 15"
+            "a) 28 + 33 [[BOX]] 60",
+            "b) 49 – 25 [[BOX]] 21",
+            "c) 93 – 47 [[BOX]] 46",
+            "d) 37 – 27 [[BOX]] 14"
           ],
           "options": [],
           "images": [],
           "hasGrid": false,
           "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 26 + 18 – 9",
-            "b) 75 – 28 + 15"
-          ],
-          "isExpression": false,
+          "kind": "fill",
           "answer": [
-            "35",
-            "62"
+            ">",
+            ">",
+            "=",
+            "<"
           ],
-          "sampleAnswer": "a) 26 + 18 – 9 = 44 – 9 = 35 ;  b) 75 – 28 + 15 = 47 + 15 = 62"
+          "sampleAnswer": "a) 28 + 33 = 61 nên điền dấu >; b) 49 – 25 = 24 nên điền dấu >; c) 93 – 47 = 46 nên điền dấu =; d) 37 – 27 = 10 nên điền dấu <"
         },
         {
           "id": 3,
           "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Mỡ có 24 nhãn vở, mẹ mua thêm cho Mỡ 18 nhãn vở nữa. Hỏi Mỡ có tất cả bao nhiêu nhãn vở?",
+          "prompt": "Bài 3. Lớp 2A trồng được 41 cây, lớp 2B trồng được nhiều hơn lớp 2A 19 cây. Hỏi lớp 2B trồng được bao nhiêu cây?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Số nhãn vở Mỡ có tất cả là: 24 + 18 = 42 (nhãn vở). Đáp số: 42 nhãn vở."
+          "sampleAnswer": "Bài giải. Số cây lớp 2B trồng được là: 41 + 19 = 60 (cây). Đáp số: 60 cây."
         },
         {
           "id": 4,
           "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Tính độ dài đường gấp khúc ABC gồm 2 đoạn thẳng: AB = 15 cm, BC = 25 cm.",
+          "prompt": "Bài 4. Tính độ dài đường gấp khúc ABCDE dưới đây.",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/poly_4_7_3_8_6.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Độ dài đường gấp khúc ABCDE là: 7 + 3 + 8 + 6 = 24 (cm). Đáp số: 24 cm."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Tìm một số, biết rằng lấy số đó cộng với 27 rồi trừ đi 16 thì được 35.",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc ABC là: 15 + 25 = 40 (cm). Đáp số: 40 cm."
+          "sampleAnswer": "Phân tích: đi ngược từ kết quả. Trước khi trừ 16, số đó là 35 + 16 = 51. Trước khi cộng 27, số cần tìm là 51 – 27 = 24. Đáp số: 24."
         }
       ]
     },
@@ -2482,119 +3035,123 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Câu 1",
-          "prompt": "Câu 1. Số lớn nhất có hai chữ số khác nhau là:",
+          "prompt": "Câu 1. Thùng sách nặng 16 kg, bao đỗ nhẹ hơn thùng sách 7 kg. Bao đỗ nặng:",
+          "lines": [],
+          "options": [
+            "A. 10 kg",
+            "B. 7 kg",
+            "C. 23 kg",
+            "D. 9 kg"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 16 – 7 = 9 (kg)."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Đồng hồ dưới đây chỉ:",
+          "lines": [],
+          "options": [
+            "A. 6 giờ 25 phút",
+            "B. 6 giờ 30 phút",
+            "C. 5 giờ 30 phút",
+            "D. 5 giờ"
+          ],
+          "images": [
+            "assets/exams/toan/clock_5_30.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Kim ngắn (kim giờ) chỉ giữa số 5 và số 6, kim dài (kim phút) chỉ số 6 nên đồng hồ chỉ 5 giờ 30 phút."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Số lớn nhất có hai chữ số là:",
           "lines": [],
           "options": [
             "A. 99",
             "B. 98",
-            "C. 89",
+            "C. 100",
             "D. 90"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. Hàng chục lớn nhất là 9, hàng đơn vị khác 9 lớn nhất là 8 → 98."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. Hiệu của 73 và 29 là:",
-          "lines": [],
-          "options": [
-            "A. 44",
-            "B. 54",
-            "C. 46",
-            "D. 56"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
           "answer": "A",
-          "sampleAnswer": "Đáp án A. 13 – 9 = 4 viết 4 nhớ 1; 7 – 2 – 1 = 4 → 44."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. 30 cm + 20 cm = ..... dm. Số thích hợp điền vào chỗ chấm là:",
-          "lines": [],
-          "options": [
-            "A. 50",
-            "B. 5",
-            "C. 10",
-            "D. 32"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 30 cm + 20 cm = 50 cm = 5 dm."
+          "sampleAnswer": "Đáp án A. Số lớn nhất có hai chữ số là 99."
         },
         {
           "id": 4,
           "label": "Câu 4",
-          "prompt": "Câu 4. Bao gạo cân nặng 25 kg, bao ngô nhẹ hơn bao gạo 7 kg. Bao ngô cân nặng là:",
+          "prompt": "Câu 4. Phép tính có kết quả bé nhất là:",
           "lines": [],
           "options": [
-            "A. 32 kg",
-            "B. 18 kg",
-            "C. 17 kg",
-            "D. 19 kg"
+            "A. 88 – 39",
+            "B. 24 + 67",
+            "C. 73 – 35",
+            "D. 60 – 35"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Ta có 73 – 35 = 38, 24 + 67 = 91, 60 – 35 = 25, 88 – 39 = 49. Bé nhất là 60 – 35."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Độ dài đường gấp khúc ABCD là:",
+          "lines": [],
+          "options": [
+            "A. 26 cm",
+            "B. 13 cm",
+            "C. 17 cm",
+            "D. 16 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_3_7_6_3.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 7 + 6 + 3 = 16 (cm)."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Số thích hợp điền vào ô trống: [[BOX]] + 29 = 96",
+          "lines": [],
+          "options": [
+            "A. 29",
+            "B. 67",
+            "C. 77",
+            "D. 125"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 25 – 7 = 18 (kg)."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Số liền trước của số 80 là:",
-          "lines": [],
-          "options": [
-            "A. 81",
-            "B. 70",
-            "C. 79",
-            "D. 78"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 80 – 1 = 79."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Quả bóng đá có dạng khối gì?",
-          "lines": [],
-          "options": [
-            "A. Khối lập phương",
-            "B. Khối trụ",
-            "C. Khối cầu",
-            "D. Khối hộp chữ nhật"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Quả bóng đá tròn đều nên có dạng khối cầu."
+          "sampleAnswer": "Đáp án B. Số hạng = tổng – số hạng kia: 96 – 29 = 67."
         }
       ],
       "part2": [
         {
           "id": 1,
           "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
           "lines": [
-            "a) 48 + 34  b) 64 – 27  c) 56 + 29  d) 100 – 35"
+            "a) 33 + 58  b) 88 + 4  c) 50 – 28  d) 90 – 3"
           ],
           "options": [],
           "images": [],
@@ -2602,26 +3159,26 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 48 + 34",
-            "b) 64 – 27",
-            "c) 56 + 29",
-            "d) 100 – 35"
+            "a) 33 + 58",
+            "b) 88 + 4",
+            "c) 50 – 28",
+            "d) 90 – 3"
           ],
           "isExpression": false,
           "answer": [
-            "82",
-            "37",
-            "85",
-            "65"
+            "91",
+            "92",
+            "22",
+            "87"
           ],
-          "sampleAnswer": "a) 48 + 34 = 82 ;  b) 64 – 27 = 37 ;  c) 56 + 29 = 85 ;  d) 100 – 35 = 65"
+          "sampleAnswer": "a) 33 + 58 = 91; b) 88 + 4 = 92; c) 50 – 28 = 22; d) 90 – 3 = 87"
         },
         {
           "id": 2,
           "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
+          "prompt": "Bài 2. Tính:",
           "lines": [
-            "a) 34 + 27 – 16  b) 81 – 35 + 19"
+            "a) 42 + 29 – 15  b) 47 + 18 – 23  c) 45 – 27 + 13  d) 36 – 29 + 6"
           ],
           "options": [],
           "images": [],
@@ -2629,39 +3186,72 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 34 + 27 – 16",
-            "b) 81 – 35 + 19"
+            "a) 42 + 29 – 15",
+            "b) 47 + 18 – 23",
+            "c) 45 – 27 + 13",
+            "d) 36 – 29 + 6"
           ],
-          "isExpression": false,
+          "isExpression": true,
           "answer": [
-            "45",
-            "65"
+            "56",
+            "42",
+            "31",
+            "13"
           ],
-          "sampleAnswer": "a) 34 + 27 – 16 = 61 – 16 = 45 ;  b) 81 – 35 + 19 = 46 + 19 = 65"
+          "stepAnswers": [
+            "71 – 15",
+            "65 – 23",
+            "18 + 13",
+            "7 + 6"
+          ],
+          "sampleAnswer": "a) 42 + 29 – 15 = 71 – 15 = 56; b) 47 + 18 – 23 = 65 – 23 = 42; c) 45 – 27 + 13 = 18 + 13 = 31; d) 36 – 29 + 6 = 7 + 6 = 13"
         },
         {
           "id": 3,
           "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Thùng thứ nhất có 36 l dầu, thùng thứ hai có ít hơn thùng thứ nhất 9 l dầu. Hỏi thùng thứ hai có bao nhiêu lít dầu?",
+          "prompt": "Bài 3. Thùng thứ nhất có 44 quả cam, thùng thứ hai có ít hơn thùng thứ nhất 7 quả cam. Hỏi thùng thứ hai có bao nhiêu quả cam?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Số lít dầu thùng thứ hai có là: 36 – 9 = 27 (l dầu). Đáp số: 27 l dầu."
+          "sampleAnswer": "Bài giải. Số quả cam ở thùng thứ hai là: 44 – 7 = 37 (quả cam). Đáp số: 37 quả cam."
         },
         {
           "id": 4,
           "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Tính độ dài đường gấp khúc MNPQ biết MN = 12 cm, NP = 18 cm, PQ = 20 cm.",
+          "prompt": "Bài 4. Số?",
+          "lines": [
+            "a) 4 dm = [[BOX]] cm",
+            "b) 50 cm = [[BOX]] dm",
+            "c) 4 dm + 13 cm = [[BOX]] cm",
+            "d) 33 cm – 1 dm = [[BOX]] cm"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "40",
+            "5",
+            "53",
+            "23"
+          ],
+          "sampleAnswer": "a) 4 dm = 40 cm; b) 50 cm = 5 dm; c) 4 dm + 13 cm = 40 cm + 13 cm = 53 cm; d) 33 cm – 1 dm = 33 cm – 10 cm = 23 cm."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Khôi có nhiều kẹo hơn Linh. Nếu Khôi cho Linh 6 cái kẹo thì số kẹo của hai bạn bằng nhau. Hỏi lúc đầu Khôi có nhiều hơn Linh bao nhiêu cái kẹo?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc MNPQ là: 12 + 18 + 20 = 50 (cm). Đáp số: 50 cm."
+          "sampleAnswer": "Phân tích: khi Khôi cho đi 6 cái, số kẹo của Khôi giảm 6 cái, còn số kẹo của Linh tăng 6 cái, sau đó hai bạn bằng nhau. Vậy lúc đầu Khôi nhiều hơn Linh: 6 + 6 = 12 (cái kẹo). Đáp số: 12 cái kẹo."
         }
       ]
     },
@@ -2673,119 +3263,123 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Câu 1",
-          "prompt": "Câu 1. Trong phép tính 45 + 17 = 62, số 62 được gọi là:",
+          "prompt": "Câu 1. Phép tính có kết quả lớn nhất là:",
           "lines": [],
           "options": [
-            "A. Số hạng",
-            "B. Tổng",
-            "C. Hiệu",
-            "D. Số trừ"
+            "A. 28 + 23",
+            "B. 90 – 43",
+            "C. 17 + 68",
+            "D. 37 + 45"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. Kết quả của phép cộng gọi là Tổng."
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Ta có 90 – 43 = 47, 37 + 45 = 82, 28 + 23 = 51, 17 + 68 = 85."
         },
         {
           "id": 2,
           "label": "Câu 2",
-          "prompt": "Câu 2. Tổng của 39 và 44 là:",
+          "prompt": "Câu 2. Trên hình bên có bao nhiêu đoạn thẳng?",
           "lines": [],
           "options": [
-            "A. 73",
-            "B. 83",
-            "C. 84",
-            "D. 93"
+            "A. 5",
+            "B. 4",
+            "C. 2",
+            "D. 3"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/seg_3.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 9 + 4 = 13 viết 3 nhớ 1; 3 + 4 + 1 = 8 → 83."
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Đếm các đoạn bắt đầu từ từng điểm (AB, AC, BC): được 3 đoạn thẳng."
         },
         {
           "id": 3,
           "label": "Câu 3",
-          "prompt": "Câu 3. 1 ngày có bao nhiêu giờ?",
+          "prompt": "Câu 3. Số gồm 7 chục và 8 đơn vị viết là:",
           "lines": [],
           "options": [
-            "A. 12 giờ",
-            "B. 20 giờ",
-            "C. 24 giờ",
-            "D. 60 giờ"
+            "A. 87",
+            "B. 708",
+            "C. 15",
+            "D. 78"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Một ngày đêm có 24 giờ."
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 7 chục và 8 đơn vị là 78."
         },
         {
           "id": 4,
           "label": "Câu 4",
-          "prompt": "Câu 4. Con lợn nặng 42 kg, con chó nhẹ hơn con lợn 28 kg. Con chó nặng là:",
+          "prompt": "Câu 4. Đồng hồ dưới đây chỉ:",
           "lines": [],
           "options": [
-            "A. 14 kg",
-            "B. 16 kg",
-            "C. 24 kg",
-            "D. 70 kg"
+            "A. 12 giờ 10 phút",
+            "B. 3 giờ",
+            "C. 2 giờ",
+            "D. 2 giờ 30 phút"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/clock_2_0.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "A",
-          "sampleAnswer": "Đáp án A. 42 – 28 = 14 (kg)."
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Kim ngắn (kim giờ) chỉ số 2, kim dài (kim phút) chỉ số 12 nên đồng hồ chỉ 2 giờ."
         },
         {
           "id": 5,
           "label": "Câu 5",
-          "prompt": "Câu 5. Số gồm 7 chục và 5 đơn vị là:",
+          "prompt": "Câu 5. Số bé nhất có hai chữ số giống nhau là:",
           "lines": [],
           "options": [
-            "A. 57",
-            "B. 70",
-            "C. 75",
-            "D. 50"
+            "A. 22",
+            "B. 10",
+            "C. 11",
+            "D. 99"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "C",
-          "sampleAnswer": "Đáp án C. 7 chục là 70, thêm 5 đơn vị được 75."
+          "sampleAnswer": "Đáp án C. Các số có hai chữ số giống nhau: 11, 22, …, 99 nên số bé nhất là 11."
         },
         {
           "id": 6,
           "label": "Câu 6",
-          "prompt": "Câu 6. Một tuần lễ có mấy ngày?",
+          "prompt": "Câu 6. Hôm nay là thứ Ba ngày 11 tháng 12. Thứ Ba tuần sau là ngày:",
           "lines": [],
           "options": [
-            "A. 5 ngày",
-            "B. 6 ngày",
-            "C. 7 ngày",
-            "D. 8 ngày"
+            "A. ngày 19",
+            "B. ngày 17",
+            "C. ngày 12",
+            "D. ngày 18"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Một tuần lễ có 7 ngày (Thứ Hai đến Chủ Nhật)."
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Một tuần có 7 ngày: 11 + 7 = 18."
         }
       ],
       "part2": [
         {
           "id": 1,
           "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
           "lines": [
-            "a) 29 + 45  b) 70 – 26  c) 67 + 28  d) 83 – 49"
+            "a) 62 + 28  b) 25 + 29  c) 81 – 55  d) 100 – 61"
           ],
           "options": [],
           "images": [],
@@ -2793,66 +3387,87 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 29 + 45",
-            "b) 70 – 26",
-            "c) 67 + 28",
-            "d) 83 – 49"
+            "a) 62 + 28",
+            "b) 25 + 29",
+            "c) 81 – 55",
+            "d) 100 – 61"
           ],
           "isExpression": false,
           "answer": [
-            "74",
-            "44",
-            "95",
-            "34"
+            "90",
+            "54",
+            "26",
+            "39"
           ],
-          "sampleAnswer": "a) 29 + 45 = 74 ;  b) 70 – 26 = 44 ;  c) 67 + 28 = 95 ;  d) 83 – 49 = 34"
+          "sampleAnswer": "a) 62 + 28 = 90; b) 25 + 29 = 54; c) 81 – 55 = 26; d) 100 – 61 = 39"
         },
         {
           "id": 2,
           "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
+          "prompt": "Bài 2. Điền dấu >, <, = thích hợp vào ô trống:",
           "lines": [
-            "a) 19 + 35 – 24  b) 90 – 42 + 17"
+            "a) 53 – 43 [[BOX]] 10",
+            "b) 59 – 28 [[BOX]] 28",
+            "c) 72 – 39 [[BOX]] 32",
+            "d) 60 + 34 [[BOX]] 93"
           ],
           "options": [],
           "images": [],
           "hasGrid": false,
           "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 19 + 35 – 24",
-            "b) 90 – 42 + 17"
-          ],
-          "isExpression": false,
+          "kind": "fill",
           "answer": [
-            "30",
-            "65"
+            "=",
+            ">",
+            ">",
+            ">"
           ],
-          "sampleAnswer": "a) 19 + 35 – 24 = 54 – 24 = 30 ;  b) 90 – 42 + 17 = 48 + 17 = 65"
+          "sampleAnswer": "a) 53 – 43 = 10 nên điền dấu =; b) 59 – 28 = 31 nên điền dấu >; c) 72 – 39 = 33 nên điền dấu >; d) 60 + 34 = 94 nên điền dấu >"
         },
         {
           "id": 3,
           "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Lớp 2A có 17 bạn nam và 16 bạn nữ. Hỏi lớp 2A có tất cả bao nhiêu bạn?",
+          "prompt": "Bài 3. Buổi sáng cửa hàng bán được 46 kg gạo, buổi chiều bán được 36 kg gạo. Hỏi cả ngày cửa hàng bán được bao nhiêu ki-lô-gam gạo?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Lớp 2A có tất cả số bạn là: 17 + 16 = 33 (bạn). Đáp số: 33 bạn."
+          "sampleAnswer": "Bài giải. Cả ngày cửa hàng bán được số ki-lô-gam gạo là: 46 + 36 = 82 (kg). Đáp số: 82 kg."
         },
         {
           "id": 4,
           "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Tính độ dài đường gấp khúc ABCD có ba đoạn thẳng dài lần lượt là 2 dm, 3 dm và 4 dm.",
+          "prompt": "Bài 4. Quan sát hình rồi trả lời câu hỏi:",
+          "lines": [
+            "a) Hình thứ nhất có [[BOX]] hình tứ giác.",
+            "b) Hình thứ hai có [[BOX]] hình tam giác."
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/quad3_and_tri2.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "6",
+            "3"
+          ],
+          "sampleAnswer": "a) Hình thứ nhất có 3 tứ giác đơn, 2 tứ giác ghép đôi, 1 tứ giác ghép ba: 3 + 2 + 1 = 6 hình tứ giác. b) Hình thứ hai có 2 tam giác đơn và 1 tam giác ghép đôi: 3 hình tam giác."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Có bao nhiêu số có hai chữ số mà tổng hai chữ số của số đó bằng 9? Viết các số đó.",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc ABCD là: 2 + 3 + 4 = 9 (dm). Đáp số: 9 dm."
+          "sampleAnswer": "Chữ số hàng chục có thể là 1, 2, …, 9. Ta được các số: 18, 27, 36, 45, 54, 63, 72, 81, 90. Có 9 số."
         }
       ]
     },
@@ -2864,119 +3479,123 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Câu 1",
-          "prompt": "Câu 1. Trong phép tính 65 – 28 = 37, số 28 được gọi là:",
+          "prompt": "Câu 1. Số thích hợp điền vào ô trống: [[BOX]] – 48 = 44",
           "lines": [],
           "options": [
-            "A. Số bị trừ",
-            "B. Số trừ",
-            "C. Hiệu",
-            "D. Số hạng"
+            "A. 48",
+            "B. 92",
+            "C. 82",
+            "D. 93"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. Trong phép trừ 65 – 28 = 37: 65 là số bị trừ, 28 là số trừ, 37 là hiệu."
+          "sampleAnswer": "Đáp án B. Số bị trừ = hiệu + số trừ: 44 + 48 = 92."
         },
         {
           "id": 2,
           "label": "Câu 2",
-          "prompt": "Câu 2. Số nào lớn nhất trong các số: 68, 86, 79, 91?",
+          "prompt": "Câu 2. Độ dài đường gấp khúc ABCD là:",
           "lines": [],
           "options": [
-            "A. 68",
-            "B. 86",
-            "C. 79",
-            "D. 91"
+            "A. 11 cm",
+            "B. 16 cm",
+            "C. 25 cm",
+            "D. 15 cm"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/poly_3_6_5_4.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "D",
-          "sampleAnswer": "Đáp án D. So sánh hàng chục: 9 chục lớn nhất nên 91 lớn nhất."
+          "sampleAnswer": "Đáp án D. 6 + 5 + 4 = 15 (cm)."
         },
         {
           "id": 3,
           "label": "Câu 3",
-          "prompt": "Câu 3. Lon sữa đặc có dạng khối gì?",
+          "prompt": "Câu 3. Số 96 gồm:",
           "lines": [],
           "options": [
-            "A. Khối cầu",
-            "B. Khối trụ",
-            "C. Khối lập phương",
-            "D. Hình tròn"
+            "A. 96 chục",
+            "B. 9 chục và 6 đơn vị",
+            "C. 6 chục và 9 đơn vị",
+            "D. 9 đơn vị"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. Lon sữa đặc có hai đáy hình tròn và thân thẳng nên là khối trụ."
+          "sampleAnswer": "Đáp án B. 96 = 9 chục và 6 đơn vị."
         },
         {
           "id": 4,
           "label": "Câu 4",
-          "prompt": "Câu 4. 47 kg + 18 kg = ..... kg. Số cần điền là:",
+          "prompt": "Câu 4. Thùng sách nặng 20 kg, túi đường nhẹ hơn thùng sách 5 kg. Túi đường nặng:",
           "lines": [],
           "options": [
-            "A. 55",
-            "B. 65",
-            "C. 64",
-            "D. 75"
+            "A. 25 kg",
+            "B. 15 kg",
+            "C. 5 kg",
+            "D. 16 kg"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 47 + 18 = 65 (kg)."
+          "sampleAnswer": "Đáp án B. 20 – 5 = 15 (kg)."
         },
         {
           "id": 5,
           "label": "Câu 5",
-          "prompt": "Câu 5. Tìm x biết: x + 15 = 42. Giá trị của x là:",
+          "prompt": "Câu 5. Đồng hồ dưới đây chỉ:",
           "lines": [],
           "options": [
-            "A. 57",
-            "B. 27",
-            "C. 37",
-            "D. 28"
+            "A. 4 giờ 15 phút",
+            "B. 4 giờ 30 phút",
+            "C. 3 giờ 20 phút",
+            "D. 5 giờ 15 phút"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/clock_4_15.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. Muốn tìm số hạng chưa biết, lấy tổng trừ số hạng kia: 42 – 15 = 27."
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Kim ngắn (kim giờ) chỉ qua số 4, kim dài (kim phút) chỉ số 3 nên đồng hồ chỉ 4 giờ 15 phút."
         },
         {
           "id": 6,
           "label": "Câu 6",
-          "prompt": "Câu 6. 3 giờ chiều còn gọi là mấy giờ?",
+          "prompt": "Câu 6. 1 giờ = … phút. Số thích hợp điền vào chỗ chấm là:",
           "lines": [],
           "options": [
-            "A. 13 giờ",
-            "B. 14 giờ",
-            "C. 15 giờ",
-            "D. 16 giờ"
+            "A. 60",
+            "B. 100",
+            "C. 30",
+            "D. 24"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 12 + 3 = 15 giờ."
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 1 giờ = 60 phút."
         }
       ],
       "part2": [
         {
           "id": 1,
           "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
           "lines": [
-            "a) 54 + 29  b) 92 – 38  c) 38 + 57  d) 61 – 24"
+            "a) 49 + 19  b) 34 + 27  c) 71 – 34  d) 43 – 17"
           ],
           "options": [],
           "images": [],
@@ -2984,26 +3603,26 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 54 + 29",
-            "b) 92 – 38",
-            "c) 38 + 57",
-            "d) 61 – 24"
+            "a) 49 + 19",
+            "b) 34 + 27",
+            "c) 71 – 34",
+            "d) 43 – 17"
           ],
           "isExpression": false,
           "answer": [
-            "83",
-            "54",
-            "95",
-            "37"
+            "68",
+            "61",
+            "37",
+            "26"
           ],
-          "sampleAnswer": "a) 54 + 29 = 83 ;  b) 92 – 38 = 54 ;  c) 38 + 57 = 95 ;  d) 61 – 24 = 37"
+          "sampleAnswer": "a) 49 + 19 = 68; b) 34 + 27 = 61; c) 71 – 34 = 37; d) 43 – 17 = 26"
         },
         {
           "id": 2,
           "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
+          "prompt": "Bài 2. Tính:",
           "lines": [
-            "a) 45 + 19 – 28  b) 63 – 18 + 25"
+            "a) 38 + 27 – 18  b) 34 + 56 – 17  c) 61 – 16 + 9  d) 75 – 67 + 25"
           ],
           "options": [],
           "images": [],
@@ -3011,39 +3630,66 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 45 + 19 – 28",
-            "b) 63 – 18 + 25"
+            "a) 38 + 27 – 18",
+            "b) 34 + 56 – 17",
+            "c) 61 – 16 + 9",
+            "d) 75 – 67 + 25"
           ],
-          "isExpression": false,
+          "isExpression": true,
           "answer": [
-            "36",
-            "70"
+            "47",
+            "73",
+            "54",
+            "33"
           ],
-          "sampleAnswer": "a) 45 + 19 – 28 = 64 – 28 = 36 ;  b) 63 – 18 + 25 = 45 + 25 = 70"
+          "stepAnswers": [
+            "65 – 18",
+            "90 – 17",
+            "45 + 9",
+            "8 + 25"
+          ],
+          "sampleAnswer": "a) 38 + 27 – 18 = 65 – 18 = 47; b) 34 + 56 – 17 = 90 – 17 = 73; c) 61 – 16 + 9 = 45 + 9 = 54; d) 75 – 67 + 25 = 8 + 25 = 33"
         },
         {
           "id": 3,
           "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Bà hái được 45 quả cam, bà biếu cô Lan 19 quả cam. Hỏi bà còn lại bao nhiêu quả cam?",
+          "prompt": "Bài 3. Đàn gà nhà Linh có 65 con, trong đó có 37 con gà trống. Hỏi đàn gà có bao nhiêu con gà mái?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Số quả cam bà còn lại là: 45 – 19 = 26 (quả cam). Đáp số: 26 quả cam."
+          "sampleAnswer": "Bài giải. Số con gà mái là: 65 – 37 = 28 (con). Đáp số: 28 con."
         },
         {
           "id": 4,
           "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Từ ba chữ số 2, 5, 8, viết số lớn nhất và số bé nhất có hai chữ số khác nhau rồi tính hiệu hai số đó.",
+          "prompt": "Bài 4. Buổi sáng, Ngọc đến trường lúc đồng hồ chỉ như hình dưới đây.",
+          "lines": [
+            "a) Bạn ấy đến trường lúc mấy giờ?",
+            "b) Sau đó 1 giờ, đồng hồ chỉ mấy giờ?"
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/clock_8_30.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "a) Đồng hồ chỉ 8 giờ 30 phút. b) Sau đó 1 giờ là 9 giờ 30 phút."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Năm nay mẹ 29 tuổi, con 8 tuổi. Hỏi 5 năm nữa mẹ hơn con bao nhiêu tuổi?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Số lớn nhất: 85; số bé nhất: 25. Hiệu là: 85 – 25 = 60."
+          "sampleAnswer": "Phân tích: mỗi năm mẹ và con đều thêm 1 tuổi nên mẹ luôn hơn con một số tuổi không đổi. Năm nay mẹ hơn con: 29 – 8 = 21 (tuổi). Vậy 5 năm nữa mẹ vẫn hơn con 21 tuổi."
         }
       ]
     },
@@ -3055,119 +3701,123 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Câu 1",
-          "prompt": "Câu 1. 5 dm + 25 cm = ..... cm. Số thích hợp là:",
+          "prompt": "Câu 1. Phép tính có kết quả lớn nhất là:",
           "lines": [],
           "options": [
-            "A. 30",
-            "B. 75",
-            "C. 52",
-            "D. 55"
+            "A. 46 – 17",
+            "B. 19 + 61",
+            "C. 33 + 57",
+            "D. 94 – 45"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. Đổi 5 dm = 50 cm; 50 cm + 25 cm = 75 cm."
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Ta có 19 + 61 = 80, 94 – 45 = 49, 46 – 17 = 29, 33 + 57 = 90."
         },
         {
           "id": 2,
           "label": "Câu 2",
-          "prompt": "Câu 2. Số bé nhất có hai chữ số giống nhau là:",
+          "prompt": "Câu 2. Đồng hồ dưới đây chỉ:",
           "lines": [],
           "options": [
-            "A. 10",
-            "B. 11",
-            "C. 22",
-            "D. 99"
+            "A. 12 giờ 20 phút",
+            "B. 5 giờ",
+            "C. 4 giờ 30 phút",
+            "D. 4 giờ"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/clock_4_0.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. Hai chữ số giống nhau bé nhất là 11."
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Kim ngắn (kim giờ) chỉ số 4, kim dài (kim phút) chỉ số 12 nên đồng hồ chỉ 4 giờ."
         },
         {
           "id": 3,
           "label": "Câu 3",
-          "prompt": "Câu 3. Kết quả của phép tính 100 – 47 là:",
+          "prompt": "Câu 3. Số thích hợp điền vào ô trống trong dãy số: 32, 36, 40, [[BOX]], 48 là:",
           "lines": [],
           "options": [
-            "A. 63",
-            "B. 53",
-            "C. 57",
-            "D. 43"
+            "A. 41",
+            "B. 44",
+            "C. 45",
+            "D. 48"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 100 – 47 = 53."
+          "sampleAnswer": "Đáp án B. Hai số liền nhau hơn kém nhau 4 đơn vị: 40 + 4 = 44."
         },
         {
           "id": 4,
           "label": "Câu 4",
-          "prompt": "Câu 4. Mỡ cân nặng 24 kg, anh Phong nặng hơn Mỡ 9 kg. Anh Phong cân nặng là:",
+          "prompt": "Câu 4. Độ dài đường gấp khúc ABCDE là:",
           "lines": [],
           "options": [
-            "A. 15 kg",
-            "B. 32 kg",
-            "C. 33 kg",
-            "D. 34 kg"
+            "A. 28 cm",
+            "B. 19 cm",
+            "C. 18 cm",
+            "D. 12 cm"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/poly_4_4_3_5_6.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "C",
-          "sampleAnswer": "Đáp án C. 24 + 9 = 33 (kg)."
+          "sampleAnswer": "Đáp án C. 4 + 3 + 5 + 6 = 18 (cm)."
         },
         {
           "id": 5,
           "label": "Câu 5",
-          "prompt": "Câu 5. Hôm nay là Thứ Ba ngày 14. Ngày mai là Thứ Tư ngày mấy?",
+          "prompt": "Câu 5. Số liền trước của số 28 là:",
           "lines": [],
           "options": [
-            "A. 13",
-            "B. 14",
-            "C. 15",
-            "D. 16"
+            "A. 29",
+            "B. 27",
+            "C. 28",
+            "D. 18"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Ngày mai là ngày 14 + 1 = 15."
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Số liền trước của 28 là 28 – 1 = 27."
         },
         {
           "id": 6,
           "label": "Câu 6",
-          "prompt": "Câu 6. 8 giờ tối hay còn gọi là mấy giờ?",
+          "prompt": "Câu 6. Số 45 gồm:",
           "lines": [],
           "options": [
-            "A. 18 giờ",
-            "B. 19 giờ",
-            "C. 20 giờ",
-            "D. 21 giờ"
+            "A. 4 chục và 5 đơn vị",
+            "B. 5 chục và 4 đơn vị",
+            "C. 45 chục",
+            "D. 4 đơn vị"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 12 + 8 = 20 giờ."
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 45 = 4 chục và 5 đơn vị."
         }
       ],
       "part2": [
         {
           "id": 1,
           "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
           "lines": [
-            "a) 63 + 19  b) 84 – 57  c) 47 + 36  d) 95 – 68"
+            "a) 38 + 12  b) 28 + 5  c) 65 – 36  d) 53 – 9"
           ],
           "options": [],
           "images": [],
@@ -3175,26 +3825,26 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 63 + 19",
-            "b) 84 – 57",
-            "c) 47 + 36",
-            "d) 95 – 68"
+            "a) 38 + 12",
+            "b) 28 + 5",
+            "c) 65 – 36",
+            "d) 53 – 9"
           ],
           "isExpression": false,
           "answer": [
-            "82",
-            "27",
-            "83",
-            "27"
+            "50",
+            "33",
+            "29",
+            "44"
           ],
-          "sampleAnswer": "a) 63 + 19 = 82 ;  b) 84 – 57 = 27 ;  c) 47 + 36 = 83 ;  d) 95 – 68 = 27"
+          "sampleAnswer": "a) 38 + 12 = 50; b) 28 + 5 = 33; c) 65 – 36 = 29; d) 53 – 9 = 44"
         },
         {
           "id": 2,
           "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
+          "prompt": "Bài 2. Tính:",
           "lines": [
-            "a) 28 + 34 – 15  b) 72 – 29 + 18"
+            "a) 29 + 26 – 8  b) 21 + 29 – 17  c) 72 – 45 + 27  d) 41 – 15 + 9"
           ],
           "options": [],
           "images": [],
@@ -3202,39 +3852,63 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 28 + 34 – 15",
-            "b) 72 – 29 + 18"
+            "a) 29 + 26 – 8",
+            "b) 21 + 29 – 17",
+            "c) 72 – 45 + 27",
+            "d) 41 – 15 + 9"
           ],
-          "isExpression": false,
+          "isExpression": true,
           "answer": [
             "47",
-            "61"
+            "33",
+            "54",
+            "35"
           ],
-          "sampleAnswer": "a) 28 + 34 – 15 = 62 – 15 = 47 ;  b) 72 – 29 + 18 = 43 + 18 = 61"
+          "stepAnswers": [
+            "55 – 8",
+            "50 – 17",
+            "27 + 27",
+            "26 + 9"
+          ],
+          "sampleAnswer": "a) 29 + 26 – 8 = 55 – 8 = 47; b) 21 + 29 – 17 = 50 – 17 = 33; c) 72 – 45 + 27 = 27 + 27 = 54; d) 41 – 15 + 9 = 26 + 9 = 35"
         },
         {
           "id": 3,
           "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Trên sân có 29 con gà mái và 14 con gà trống. Hỏi trên sân có tất cả bao nhiêu con gà?",
+          "prompt": "Bài 3. Minh cao 67 cm, Quân cao hơn Minh 15 cm. Hỏi Quân cao bao nhiêu xăng-ti-mét?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Số con gà trên sân có tất cả là: 29 + 14 = 43 (con gà). Đáp số: 43 con gà."
+          "sampleAnswer": "Bài giải. Quân cao số xăng-ti-mét là: 67 + 15 = 82 (cm). Đáp số: 82 cm."
         },
         {
           "id": 4,
           "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Tính độ dài đường gấp khúc ABCD có AB = 16 cm, BC = 24 cm, CD = 15 cm.",
+          "prompt": "Bài 4. Tính độ dài đường gấp khúc ABCDE dưới đây.",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/poly_4_7_9_4_6.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Độ dài đường gấp khúc ABCDE là: 7 + 9 + 4 + 6 = 26 (cm). Đáp số: 26 cm."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Hiệu của hai số là 32. Nếu giữ nguyên số bị trừ và tăng số trừ thêm 6 đơn vị thì hiệu mới bằng bao nhiêu?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc ABCD là: 16 + 24 + 15 = 55 (cm). Đáp số: 55 cm."
+          "sampleAnswer": "Phân tích: trừ đi nhiều hơn 6 đơn vị thì hiệu bớt đi 6. Hiệu mới: 32 – 6 = 26. Đáp số: 26."
         }
       ]
     },
@@ -3246,119 +3920,121 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Câu 1",
-          "prompt": "Câu 1. Số thích hợp điền vào ô trống: [[BOX]] – 24 = 38 là:",
+          "prompt": "Câu 1. Can thứ nhất đựng 40 l nước, can thứ hai đựng nhiều hơn can thứ nhất 8 l nước. Can thứ hai đựng:",
           "lines": [],
           "options": [
-            "A. 14",
-            "B. 52",
-            "C. 62",
-            "D. 64"
+            "A. 58 l",
+            "B. 8 l",
+            "C. 48 l",
+            "D. 32 l"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "C",
-          "sampleAnswer": "Đáp án C. Số bị trừ = Hiệu + Số trừ = 38 + 24 = 62."
+          "sampleAnswer": "Đáp án C. 40 + 8 = 48 (l)."
         },
         {
           "id": 2,
           "label": "Câu 2",
-          "prompt": "Câu 2. Trong các phép tính sau, phép tính có kết quả bé nhất là:",
+          "prompt": "Câu 2. Phép tính có kết quả bé nhất là:",
           "lines": [],
           "options": [
-            "A. 28 + 15",
-            "B. 60 – 19",
-            "C. 17 + 22",
-            "D. 85 – 47"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "D",
-          "sampleAnswer": "Đáp án D. 28+15=43; 60–19=41; 17+22=39; 85–47=38 → bé nhất là 38."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. 1 m bằng bao nhiêu đề-xi-mét?",
-          "lines": [],
-          "options": [
-            "A. 1 dm",
-            "B. 10 dm",
-            "C. 100 dm",
-            "D. 50 dm"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 1 m = 10 dm (và 1 m = 100 cm)."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Vườn nhà bà có 32 cây cam, số cây bưởi ít hơn số cây cam 8 cây. Số cây bưởi là:",
-          "lines": [],
-          "options": [
-            "A. 40 cây",
-            "B. 24 cây",
-            "C. 26 cây",
-            "D. 22 cây"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 32 – 8 = 24 (cây)."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Dãy số 15, 20, 25, ....., 35. Số còn thiếu là:",
-          "lines": [],
-          "options": [
-            "A. 26",
-            "B. 28",
-            "C. 30",
-            "D. 32"
+            "A. 62 – 34",
+            "B. 90 – 71",
+            "C. 73 – 57",
+            "D. 55 – 19"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "C",
-          "sampleAnswer": "Đáp án C. Mỗi số tăng thêm 5 đơn vị: 25 + 5 = 30."
+          "sampleAnswer": "Đáp án C. Ta có 55 – 19 = 36, 62 – 34 = 28, 73 – 57 = 16, 90 – 71 = 19."
         },
         {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Khi kim ngắn chỉ đúng số 9, kim dài chỉ đúng số 12 là mấy giờ?",
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. 5 dm = … cm. Số thích hợp điền vào chỗ chấm là:",
           "lines": [],
           "options": [
-            "A. 12 giờ",
-            "B. 9 giờ",
-            "C. 9 giờ 30 phút",
-            "D. 6 giờ"
+            "A. 5",
+            "B. 50",
+            "C. 500",
+            "D. 15"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. Kim dài chỉ 12 là giờ đúng, kim ngắn chỉ 9 → 9 giờ."
+          "sampleAnswer": "Đáp án B. 1 dm = 10 cm nên 5 dm = 50 cm."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. 1 giờ = … phút. Số thích hợp điền vào chỗ chấm là:",
+          "lines": [],
+          "options": [
+            "A. 30",
+            "B. 100",
+            "C. 60",
+            "D. 24"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. 1 giờ = 60 phút."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Hình bên có bao nhiêu hình tam giác?",
+          "lines": [],
+          "options": [
+            "A. 6",
+            "B. 7",
+            "C. 3",
+            "D. 5"
+          ],
+          "images": [
+            "assets/exams/toan/tri_3.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Đếm hình đơn (3) rồi đến hình ghép đôi (2) và ghép ba (1): 3 + 2 + 1 = 6 hình tam giác."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Số thích hợp điền vào ô trống trong dãy số: 32, 36, [[BOX]], 44, 48 là:",
+          "lines": [],
+          "options": [
+            "A. 41",
+            "B. 40",
+            "C. 37",
+            "D. 44"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Hai số liền nhau hơn kém nhau 4 đơn vị: 36 + 4 = 40."
         }
       ],
       "part2": [
         {
           "id": 1,
           "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
           "lines": [
-            "a) 36 + 48  b) 71 – 35  c) 58 + 25  d) 80 – 43"
+            "a) 27 + 53  b) 75 + 15  c) 42 – 35  d) 55 – 37"
           ],
           "options": [],
           "images": [],
@@ -3366,26 +4042,26 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 36 + 48",
-            "b) 71 – 35",
-            "c) 58 + 25",
-            "d) 80 – 43"
+            "a) 27 + 53",
+            "b) 75 + 15",
+            "c) 42 – 35",
+            "d) 55 – 37"
           ],
           "isExpression": false,
           "answer": [
-            "84",
-            "36",
-            "83",
-            "37"
+            "80",
+            "90",
+            "7",
+            "18"
           ],
-          "sampleAnswer": "a) 36 + 48 = 84 ;  b) 71 – 35 = 36 ;  c) 58 + 25 = 83 ;  d) 80 – 43 = 37"
+          "sampleAnswer": "a) 27 + 53 = 80; b) 75 + 15 = 90; c) 42 – 35 = 7; d) 55 – 37 = 18"
         },
         {
           "id": 2,
           "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
+          "prompt": "Bài 2. Tính:",
           "lines": [
-            "a) 37 + 25 – 18  b) 94 – 38 + 16"
+            "a) 45 + 45 – 29  b) 27 + 33 – 5  c) 61 – 24 + 17  d) 65 – 36 + 13"
           ],
           "options": [],
           "images": [],
@@ -3393,39 +4069,72 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 37 + 25 – 18",
-            "b) 94 – 38 + 16"
+            "a) 45 + 45 – 29",
+            "b) 27 + 33 – 5",
+            "c) 61 – 24 + 17",
+            "d) 65 – 36 + 13"
           ],
-          "isExpression": false,
+          "isExpression": true,
           "answer": [
-            "44",
-            "72"
+            "61",
+            "55",
+            "54",
+            "42"
           ],
-          "sampleAnswer": "a) 37 + 25 – 18 = 62 – 18 = 44 ;  b) 94 – 38 + 16 = 56 + 16 = 72"
+          "stepAnswers": [
+            "90 – 29",
+            "60 – 5",
+            "37 + 17",
+            "29 + 13"
+          ],
+          "sampleAnswer": "a) 45 + 45 – 29 = 90 – 29 = 61; b) 27 + 33 – 5 = 60 – 5 = 55; c) 61 – 24 + 17 = 37 + 17 = 54; d) 65 – 36 + 13 = 29 + 13 = 42"
         },
         {
           "id": 3,
           "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Cửa hàng buổi sáng bán được 52 kg gạo, buổi chiều bán ít hơn buổi sáng 16 kg gạo. Hỏi buổi chiều bán được bao nhiêu ki-lô-gam gạo?",
+          "prompt": "Bài 3. Bể thứ nhất chứa 72 l nước, bể thứ hai chứa ít hơn bể thứ nhất 13 l nước. Hỏi bể thứ hai chứa bao nhiêu lít nước?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Buổi chiều cửa hàng bán được số ki-lô-gam gạo là: 52 – 16 = 36 (kg gạo). Đáp số: 36 kg gạo."
+          "sampleAnswer": "Bài giải. Bể thứ hai chứa số lít nước là: 72 – 13 = 59 (l). Đáp số: 59 l."
         },
         {
           "id": 4,
           "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Tính độ dài đường gấp khúc MNP gồm hai đoạn: MN = 28 cm, NP = 32 cm.",
+          "prompt": "Bài 4. Số?",
+          "lines": [
+            "a) 3 dm = [[BOX]] cm",
+            "b) 40 cm = [[BOX]] dm",
+            "c) 3 dm + 15 cm = [[BOX]] cm",
+            "d) 35 cm – 1 dm = [[BOX]] cm"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "30",
+            "4",
+            "45",
+            "25"
+          ],
+          "sampleAnswer": "a) 3 dm = 30 cm; b) 40 cm = 4 dm; c) 3 dm + 15 cm = 30 cm + 15 cm = 45 cm; d) 35 cm – 1 dm = 35 cm – 10 cm = 25 cm."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Các bạn xếp thành một hàng dọc. Mai đứng thứ 9 tính từ đầu hàng và đứng thứ 8 tính từ cuối hàng. Hỏi hàng đó có bao nhiêu bạn?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc MNP là: 28 + 32 = 60 (cm). Đáp số: 60 cm."
+          "sampleAnswer": "Phân tích: đếm từ đầu hàng đến Mai được 9 bạn, đếm từ Mai đến cuối hàng được 8 bạn; Mai được đếm hai lần. Số bạn trong hàng: 9 + 8 – 1 = 16 (bạn). Đáp số: 16 bạn."
         }
       ]
     },
@@ -3437,92 +4146,987 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Câu 1",
-          "prompt": "Câu 1. Phép tính nào có tổng bằng 100?",
+          "prompt": "Câu 1. Tổng của 17 và 68 là:",
           "lines": [],
           "options": [
-            "A. 45 + 45",
-            "B. 53 + 47",
-            "C. 62 + 28",
-            "D. 39 + 51"
+            "A. 75",
+            "B. 85",
+            "C. 95",
+            "D. 51"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 53 + 47 = 100."
+          "sampleAnswer": "Đáp án B. 17 + 68 = 85."
         },
         {
           "id": 2,
           "label": "Câu 2",
-          "prompt": "Câu 2. 78 – 19 = .....",
+          "prompt": "Câu 2. 20 giờ còn gọi là:",
           "lines": [],
           "options": [
-            "A. 69",
-            "B. 59",
-            "C. 58",
-            "D. 61"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 18 – 9 = 9 viết 9 nhớ 1; 7 – 1 – 1 = 5 → 59."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. Mỡ có 18 quyển truyện, Mỡ cho bạn 6 quyển. Hỏi Mỡ còn bao nhiêu quyển truyện?",
-          "lines": [],
-          "options": [
-            "A. 24 quyển",
-            "B. 12 quyển",
-            "C. 13 quyển",
-            "D. 14 quyển"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 18 – 6 = 12 (quyển)."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. 40 l – 15 l + 8 l = ..... l. Số điền là:",
-          "lines": [],
-          "options": [
-            "A. 33",
-            "B. 25",
-            "C. 35",
-            "D. 23"
+            "A. 8 giờ tối",
+            "B. 2 giờ chiều",
+            "C. 8 giờ sáng",
+            "D. 10 giờ tối"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "A",
-          "sampleAnswer": "Đáp án A. 40 – 15 = 25; 25 + 8 = 33 (l)."
+          "sampleAnswer": "Đáp án A. 20 giờ = 8 giờ tối."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Đồng hồ dưới đây chỉ:",
+          "lines": [],
+          "options": [
+            "A. 6 giờ 10 phút",
+            "B. 3 giờ 30 phút",
+            "C. 2 giờ",
+            "D. 2 giờ 30 phút"
+          ],
+          "images": [
+            "assets/exams/toan/clock_2_30.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Kim ngắn (kim giờ) chỉ giữa số 2 và số 3, kim dài (kim phút) chỉ số 6 nên đồng hồ chỉ 2 giờ 30 phút."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Số gồm 9 chục và 5 đơn vị viết là:",
+          "lines": [],
+          "options": [
+            "A. 59",
+            "B. 905",
+            "C. 14",
+            "D. 95"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 9 chục và 5 đơn vị là 95."
         },
         {
           "id": 5,
           "label": "Câu 5",
-          "prompt": "Câu 5. Số có chữ số hàng chục là 6, chữ số hàng đơn vị là 0 là:",
+          "prompt": "Câu 5. Phép tính có kết quả lớn nhất là:",
           "lines": [],
           "options": [
-            "A. 6",
-            "B. 60",
-            "C. 66",
-            "D. 16"
+            "A. 62 – 39",
+            "B. 57 + 13",
+            "C. 42 – 25",
+            "D. 19 + 22"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 6 chục và 0 đơn vị là số 60."
+          "sampleAnswer": "Đáp án B. Ta có 42 – 25 = 17, 62 – 39 = 23, 57 + 13 = 70, 19 + 22 = 41."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Độ dài đường gấp khúc ABCDE là:",
+          "lines": [],
+          "options": [
+            "A. 32 cm",
+            "B. 23 cm",
+            "C. 17 cm",
+            "D. 22 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_4_6_5_6_5.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 6 + 5 + 6 + 5 = 22 (cm)."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 36 + 57  b) 79 + 9  c) 73 – 19  d) 75 – 67"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 36 + 57",
+            "b) 79 + 9",
+            "c) 73 – 19",
+            "d) 75 – 67"
+          ],
+          "isExpression": false,
+          "answer": [
+            "93",
+            "88",
+            "54",
+            "8"
+          ],
+          "sampleAnswer": "a) 36 + 57 = 93; b) 79 + 9 = 88; c) 73 – 19 = 54; d) 75 – 67 = 8"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Tính:",
+          "lines": [
+            "a) 28 + 19 – 14  b) 55 + 28 – 39  c) 95 – 36 + 13  d) 40 – 25 + 23"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 28 + 19 – 14",
+            "b) 55 + 28 – 39",
+            "c) 95 – 36 + 13",
+            "d) 40 – 25 + 23"
+          ],
+          "isExpression": true,
+          "answer": [
+            "33",
+            "44",
+            "72",
+            "38"
+          ],
+          "stepAnswers": [
+            "47 – 14",
+            "83 – 39",
+            "59 + 13",
+            "15 + 23"
+          ],
+          "sampleAnswer": "a) 28 + 19 – 14 = 47 – 14 = 33; b) 55 + 28 – 39 = 83 – 39 = 44; c) 95 – 36 + 13 = 59 + 13 = 72; d) 40 – 25 + 23 = 15 + 23 = 38"
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Thư viện lớp em có 45 quyển truyện tranh và 38 quyển truyện chữ. Hỏi thư viện lớp em có tất cả bao nhiêu quyển truyện?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Thư viện lớp em có tất cả số quyển truyện là: 45 + 38 = 83 (quyển). Đáp số: 83 quyển."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Quan sát hình rồi trả lời câu hỏi:",
+          "lines": [
+            "a) Hình thứ nhất có [[BOX]] hình tứ giác.",
+            "b) Hình thứ hai có [[BOX]] hình tam giác."
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/quad3_and_tri2.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "6",
+            "3"
+          ],
+          "sampleAnswer": "a) Hình thứ nhất có 3 tứ giác đơn, 2 tứ giác ghép đôi, 1 tứ giác ghép ba: 3 + 2 + 1 = 6 hình tứ giác. b) Hình thứ hai có 2 tam giác đơn và 1 tam giác ghép đôi: 3 hình tam giác."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Từ ba chữ số 5, 6, 0, hãy viết số lớn nhất và số bé nhất có hai chữ số khác nhau. Tính hiệu của hai số đó.",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Số lớn nhất là 65, số bé nhất là 50 (chữ số 0 không đứng ở hàng chục). Hiệu: 65 – 50 = 15. Đáp số: 15."
+        }
+      ]
+    },
+    {
+      "id": "toan-8",
+      "num": 8,
+      "title": "Đề số 8",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. Độ dài đường gấp khúc ABCDE là:",
+          "lines": [],
+          "options": [
+            "A. 14 cm",
+            "B. 23 cm",
+            "C. 24 cm",
+            "D. 33 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_4_2_5_7_9.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. 2 + 5 + 7 + 9 = 23 (cm)."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Số liền sau của số 81 là:",
+          "lines": [],
+          "options": [
+            "A. 82",
+            "B. 91",
+            "C. 81",
+            "D. 80"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Số liền sau của 81 là 81 + 1 = 82."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. 2 dm 9 cm = … cm. Số thích hợp điền vào chỗ chấm là:",
+          "lines": [],
+          "options": [
+            "A. 92",
+            "B. 29",
+            "C. 11",
+            "D. 209"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. 2 dm = 20 cm; 20 cm + 9 cm = 29 cm."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Số thích hợp điền vào ô trống trong dãy số: 4, 6, 8, [[BOX]], 12 là:",
+          "lines": [],
+          "options": [
+            "A. 11",
+            "B. 12",
+            "C. 9",
+            "D. 10"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Hai số liền nhau hơn kém nhau 2 đơn vị: 8 + 2 = 10."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. 20 giờ còn gọi là:",
+          "lines": [],
+          "options": [
+            "A. 8 giờ tối",
+            "B. 10 giờ tối",
+            "C. 8 giờ sáng",
+            "D. 2 giờ chiều"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 20 giờ = 8 giờ tối."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Hình bên có bao nhiêu hình tam giác?",
+          "lines": [],
+          "options": [
+            "A. 4",
+            "B. 2",
+            "C. 5",
+            "D. 3"
+          ],
+          "images": [
+            "assets/exams/toan/tri_2.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Đếm hình đơn (2) rồi đến hình ghép (1): được 3 hình tam giác."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 69 + 22  b) 89 + 8  c) 61 – 28  d) 57 – 29"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 69 + 22",
+            "b) 89 + 8",
+            "c) 61 – 28",
+            "d) 57 – 29"
+          ],
+          "isExpression": false,
+          "answer": [
+            "91",
+            "97",
+            "33",
+            "28"
+          ],
+          "sampleAnswer": "a) 69 + 22 = 91; b) 89 + 8 = 97; c) 61 – 28 = 33; d) 57 – 29 = 28"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Tính:",
+          "lines": [
+            "a) 46 + 29 – 6  b) 16 + 19 – 29  c) 88 – 19 + 30  d) 50 – 42 + 25"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 46 + 29 – 6",
+            "b) 16 + 19 – 29",
+            "c) 88 – 19 + 30",
+            "d) 50 – 42 + 25"
+          ],
+          "isExpression": true,
+          "answer": [
+            "69",
+            "6",
+            "99",
+            "33"
+          ],
+          "stepAnswers": [
+            "75 – 6",
+            "35 – 29",
+            "69 + 30",
+            "8 + 25"
+          ],
+          "sampleAnswer": "a) 46 + 29 – 6 = 75 – 6 = 69; b) 16 + 19 – 29 = 35 – 29 = 6; c) 88 – 19 + 30 = 69 + 30 = 99; d) 50 – 42 + 25 = 8 + 25 = 33"
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Một cửa hàng có 90 chiếc xe đạp, đã bán 32 chiếc. Hỏi cửa hàng còn lại bao nhiêu chiếc xe đạp?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Cửa hàng còn lại số chiếc xe đạp là: 90 – 32 = 58 (chiếc xe đạp). Đáp số: 58 chiếc xe đạp."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Buổi sáng, Tú đến trường lúc đồng hồ chỉ như hình dưới đây.",
+          "lines": [
+            "a) Bạn ấy đến trường lúc mấy giờ?",
+            "b) Sau đó 1 giờ, đồng hồ chỉ mấy giờ?"
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/clock_7_30.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "a) Đồng hồ chỉ 7 giờ 30 phút. b) Sau đó 1 giờ là 8 giờ 30 phút."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Bao gạo nặng 22 kg, bao ngô nặng hơn bao gạo 7 kg. Hỏi cả hai bao nặng bao nhiêu ki-lô-gam?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Phân tích: phải tìm cân nặng bao ngô trước. Bao ngô nặng: 22 + 7 = 29 (kg). Cả hai bao nặng: 22 + 29 = 51 (kg). Đáp số: 51 kg."
+        }
+      ]
+    },
+    {
+      "id": "toan-9",
+      "num": 9,
+      "title": "Đề số 9",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. Đồng hồ dưới đây chỉ:",
+          "lines": [],
+          "options": [
+            "A. 9 giờ",
+            "B. 9 giờ 30 phút",
+            "C. 10 giờ 30 phút",
+            "D. 6 giờ 45 phút"
+          ],
+          "images": [
+            "assets/exams/toan/clock_9_30.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Kim ngắn (kim giờ) chỉ giữa số 9 và số 10, kim dài (kim phút) chỉ số 6 nên đồng hồ chỉ 9 giờ 30 phút."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Số 25 gồm:",
+          "lines": [],
+          "options": [
+            "A. 2 chục và 5 đơn vị",
+            "B. 5 chục và 2 đơn vị",
+            "C. 25 chục",
+            "D. 2 đơn vị"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 25 = 2 chục và 5 đơn vị."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Trên hình bên có bao nhiêu đoạn thẳng?",
+          "lines": [],
+          "options": [
+            "A. 3",
+            "B. 7",
+            "C. 6",
+            "D. 4"
+          ],
+          "images": [
+            "assets/exams/toan/seg_4.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Đếm các đoạn bắt đầu từ từng điểm (AB, AC, AD, BC, BD, CD): được 6 đoạn thẳng."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Phép tính có kết quả lớn nhất là:",
+          "lines": [],
+          "options": [
+            "A. 25 + 45",
+            "B. 49 + 25",
+            "C. 56 – 37",
+            "D. 56 + 27"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Ta có 56 + 27 = 83, 25 + 45 = 70, 56 – 37 = 19, 49 + 25 = 74."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Số thích hợp điền vào ô trống: [[BOX]] – 49 = 32",
+          "lines": [],
+          "options": [
+            "A. 71",
+            "B. 49",
+            "C. 82",
+            "D. 81"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Số bị trừ = hiệu + số trừ: 32 + 49 = 81."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Hiệu của 81 và 22 là:",
+          "lines": [],
+          "options": [
+            "A. 49",
+            "B. 103",
+            "C. 69",
+            "D. 59"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Số bị trừ là 81, số trừ là 22: 81 – 22 = 59."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 38 + 38  b) 59 + 6  c) 83 – 27  d) 32 – 25"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 38 + 38",
+            "b) 59 + 6",
+            "c) 83 – 27",
+            "d) 32 – 25"
+          ],
+          "isExpression": false,
+          "answer": [
+            "76",
+            "65",
+            "56",
+            "7"
+          ],
+          "sampleAnswer": "a) 38 + 38 = 76; b) 59 + 6 = 65; c) 83 – 27 = 56; d) 32 – 25 = 7"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Tính:",
+          "lines": [
+            "a) 29 + 14 – 16  b) 29 + 55 – 21  c) 90 – 69 + 24  d) 94 – 25 + 27"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 29 + 14 – 16",
+            "b) 29 + 55 – 21",
+            "c) 90 – 69 + 24",
+            "d) 94 – 25 + 27"
+          ],
+          "isExpression": true,
+          "answer": [
+            "27",
+            "63",
+            "45",
+            "96"
+          ],
+          "stepAnswers": [
+            "43 – 16",
+            "84 – 21",
+            "21 + 24",
+            "69 + 27"
+          ],
+          "sampleAnswer": "a) 29 + 14 – 16 = 43 – 16 = 27; b) 29 + 55 – 21 = 84 – 21 = 63; c) 90 – 69 + 24 = 21 + 24 = 45; d) 94 – 25 + 27 = 69 + 27 = 96"
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Hùng gấp được 29 ngôi sao, Vy gấp được nhiều hơn Hùng 16 ngôi sao. Hỏi Vy gấp được bao nhiêu ngôi sao?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Vy gấp được số ngôi sao là: 29 + 16 = 45 (ngôi sao). Đáp số: 45 ngôi sao."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Tính độ dài đường gấp khúc ABCDE dưới đây.",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/poly_4_8_8_4_3.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Độ dài đường gấp khúc ABCDE là: 8 + 8 + 4 + 3 = 23 (cm). Đáp số: 23 cm."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Bác thợ mộc cưa một khúc gỗ thành 8 đoạn. Mỗi lần cưa mất 5 phút. Hỏi bác cưa xong khúc gỗ hết bao nhiêu phút?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Phân tích: cưa 1 lần được 2 đoạn, cưa 2 lần được 3 đoạn, … Số lần cưa luôn ít hơn số đoạn 1. Số lần cưa: 8 – 1 = 7 (lần). Thời gian: 5 + 5 + 5 + 5 + 5 + 5 + 5 = 35 (phút). Đáp số: 35 phút."
+        }
+      ]
+    },
+    {
+      "id": "toan-10",
+      "num": 10,
+      "title": "Đề số 10",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. Đồng hồ dưới đây chỉ:",
+          "lines": [],
+          "options": [
+            "A. 9 giờ",
+            "B. 12 giờ 45 phút",
+            "C. 9 giờ 30 phút",
+            "D. 10 giờ"
+          ],
+          "images": [
+            "assets/exams/toan/clock_9_0.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Kim ngắn (kim giờ) chỉ số 9, kim dài (kim phút) chỉ số 12 nên đồng hồ chỉ 9 giờ."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Số thích hợp điền vào ô trống: [[BOX]] + 37 = 61",
+          "lines": [],
+          "options": [
+            "A. 24",
+            "B. 98",
+            "C. 37",
+            "D. 34"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Số hạng = tổng – số hạng kia: 61 – 37 = 24."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Số lẻ lớn nhất có hai chữ số là:",
+          "lines": [],
+          "options": [
+            "A. 97",
+            "B. 99",
+            "C. 89",
+            "D. 98"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. 99 là số lẻ và là số lớn nhất có hai chữ số."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Hiệu của 45 và 39 là:",
+          "lines": [],
+          "options": [
+            "A. 6",
+            "B. 16",
+            "C. 84",
+            "D. 7"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Số bị trừ là 45, số trừ là 39: 45 – 39 = 6."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Bao gạo nặng 44 kg, túi đường nhẹ hơn bao gạo 8 kg. Túi đường nặng:",
+          "lines": [],
+          "options": [
+            "A. 52 kg",
+            "B. 37 kg",
+            "C. 36 kg",
+            "D. 8 kg"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. 44 – 8 = 36 (kg)."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Số liền trước của số 30 là:",
+          "lines": [],
+          "options": [
+            "A. 20",
+            "B. 29",
+            "C. 30",
+            "D. 31"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Số liền trước của 30 là 30 – 1 = 29."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 37 + 24  b) 48 + 25  c) 63 – 56  d) 63 – 24"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 37 + 24",
+            "b) 48 + 25",
+            "c) 63 – 56",
+            "d) 63 – 24"
+          ],
+          "isExpression": false,
+          "answer": [
+            "61",
+            "73",
+            "7",
+            "39"
+          ],
+          "sampleAnswer": "a) 37 + 24 = 61; b) 48 + 25 = 73; c) 63 – 56 = 7; d) 63 – 24 = 39"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Tính:",
+          "lines": [
+            "a) 68 + 29 – 7  b) 19 + 67 – 16  c) 53 – 24 + 28  d) 81 – 74 + 25"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 68 + 29 – 7",
+            "b) 19 + 67 – 16",
+            "c) 53 – 24 + 28",
+            "d) 81 – 74 + 25"
+          ],
+          "isExpression": true,
+          "answer": [
+            "90",
+            "70",
+            "57",
+            "32"
+          ],
+          "stepAnswers": [
+            "97 – 7",
+            "86 – 16",
+            "29 + 28",
+            "7 + 25"
+          ],
+          "sampleAnswer": "a) 68 + 29 – 7 = 97 – 7 = 90; b) 19 + 67 – 16 = 86 – 16 = 70; c) 53 – 24 + 28 = 29 + 28 = 57; d) 81 – 74 + 25 = 7 + 25 = 32"
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Bao ngô cân nặng 33 kg, bao đỗ nhẹ hơn bao ngô 18 kg. Hỏi bao đỗ cân nặng bao nhiêu ki-lô-gam?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Bao đỗ cân nặng là: 33 – 18 = 15 (kg). Đáp số: 15 kg."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Số?",
+          "lines": [
+            "a) 5 dm = [[BOX]] cm",
+            "b) 60 cm = [[BOX]] dm",
+            "c) 5 dm + 13 cm = [[BOX]] cm",
+            "d) 33 cm – 1 dm = [[BOX]] cm"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "50",
+            "6",
+            "63",
+            "23"
+          ],
+          "sampleAnswer": "a) 5 dm = 50 cm; b) 60 cm = 6 dm; c) 5 dm + 13 cm = 50 cm + 13 cm = 63 cm; d) 33 cm – 1 dm = 33 cm – 10 cm = 23 cm."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Can to đựng 23 l nước, can bé đựng ít hơn can to 6 l nước. Hỏi cả hai can đựng bao nhiêu lít nước?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Phân tích: tìm số nước ở can bé trước. Can bé đựng: 23 – 6 = 17 (l). Cả hai can: 23 + 17 = 40 (l). Đáp số: 40 l."
+        }
+      ]
+    },
+    {
+      "id": "toan-11",
+      "num": 11,
+      "title": "Đề số 11",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. Số tròn chục lớn nhất có hai chữ số là:",
+          "lines": [],
+          "options": [
+            "A. 99",
+            "B. 80",
+            "C. 90",
+            "D. 100"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Các số tròn chục có hai chữ số: 10, 20, …, 90 nên lớn nhất là 90."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Độ dài đường gấp khúc ABCDE là:",
+          "lines": [],
+          "options": [
+            "A. 13 cm",
+            "B. 14 cm",
+            "C. 10 cm",
+            "D. 23 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_4_2_6_2_3.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 2 + 6 + 2 + 3 = 13 (cm)."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Hôm nay là thứ Sáu ngày 12 tháng 12. Thứ Sáu tuần trước là ngày:",
+          "lines": [],
+          "options": [
+            "A. ngày 11",
+            "B. ngày 5",
+            "C. ngày 6",
+            "D. ngày 19"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Một tuần có 7 ngày: 12 – 7 = 5 (ngày 5)."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Số liền trước của số 68 là:",
+          "lines": [],
+          "options": [
+            "A. 68",
+            "B. 69",
+            "C. 67",
+            "D. 58"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Số liền trước của 68 là 68 – 1 = 67."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Tổng của 57 và 28 là:",
+          "lines": [],
+          "options": [
+            "A. 29",
+            "B. 95",
+            "C. 75",
+            "D. 85"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 57 + 28 = 85."
         },
         {
           "id": 6,
@@ -3530,10 +5134,1505 @@ window.EXAMS_DATA = {
           "prompt": "Câu 6. Tháng 12 có bao nhiêu ngày?",
           "lines": [],
           "options": [
-            "A. 28 ngày",
+            "A. 31 ngày",
+            "B. 29 ngày",
+            "C. 28 ngày",
+            "D. 30 ngày"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Tháng 12 có 31 ngày."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 63 + 17  b) 35 + 7  c) 81 – 54  d) 100 – 24"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 63 + 17",
+            "b) 35 + 7",
+            "c) 81 – 54",
+            "d) 100 – 24"
+          ],
+          "isExpression": false,
+          "answer": [
+            "80",
+            "42",
+            "27",
+            "76"
+          ],
+          "sampleAnswer": "a) 63 + 17 = 80; b) 35 + 7 = 42; c) 81 – 54 = 27; d) 100 – 24 = 76"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Điền dấu >, <, = thích hợp vào ô trống:",
+          "lines": [
+            "a) 54 + 36 [[BOX]] 90",
+            "b) 18 – 16 [[BOX]] 3",
+            "c) 56 – 38 [[BOX]] 15",
+            "d) 43 – 25 [[BOX]] 19"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "=",
+            "<",
+            ">",
+            "<"
+          ],
+          "sampleAnswer": "a) 54 + 36 = 90 nên điền dấu =; b) 18 – 16 = 2 nên điền dấu <; c) 56 – 38 = 18 nên điền dấu >; d) 43 – 25 = 18 nên điền dấu <"
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Khối lớp 2 có 26 bạn nam và 68 bạn nữ tham gia đồng diễn. Hỏi có tất cả bao nhiêu bạn tham gia đồng diễn?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Số bạn tham gia đồng diễn là: 26 + 68 = 94 (bạn). Đáp số: 94 bạn."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Quan sát hình rồi trả lời câu hỏi:",
+          "lines": [
+            "a) Hình thứ nhất có [[BOX]] hình tứ giác.",
+            "b) Hình thứ hai có [[BOX]] hình tam giác."
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/quad3_and_tri2.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "6",
+            "3"
+          ],
+          "sampleAnswer": "a) Hình thứ nhất có 3 tứ giác đơn, 2 tứ giác ghép đôi, 1 tứ giác ghép ba: 3 + 2 + 1 = 6 hình tứ giác. b) Hình thứ hai có 2 tam giác đơn và 1 tam giác ghép đôi: 3 hình tam giác."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Hôm nay là thứ Tư ngày 21 tháng 12. Hỏi thứ Tư tuần sau và thứ Tư tuần trước nữa (trước 2 tuần) là những ngày nào?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Mỗi tuần có 7 ngày. Thứ Tư tuần sau: 21 + 7 = 28, tức ngày 28 tháng 12. Hai tuần trước: 21 – 7 – 7 = 7, tức ngày 7 tháng 12."
+        }
+      ]
+    },
+    {
+      "id": "toan-12",
+      "num": 12,
+      "title": "Đề số 12",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. 15 giờ còn gọi là:",
+          "lines": [],
+          "options": [
+            "A. 1 giờ chiều",
+            "B. 5 giờ chiều",
+            "C. 3 giờ chiều",
+            "D. 3 giờ sáng"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. 15 giờ = 3 giờ chiều."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Hình bên có bao nhiêu hình tam giác?",
+          "lines": [],
+          "options": [
+            "A. 3",
+            "B. 7",
+            "C. 5",
+            "D. 6"
+          ],
+          "images": [
+            "assets/exams/toan/tri_3.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Đếm hình đơn rồi đến hình ghép: được 6 hình tam giác."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Số thích hợp điền vào ô trống trong dãy số: 29, 34, 39, [[BOX]], 49 là:",
+          "lines": [],
+          "options": [
+            "A. 45",
+            "B. 49",
+            "C. 44",
+            "D. 40"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Hai số liền nhau hơn kém nhau 5 đơn vị: 39 + 5 = 44."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. 30 cm = … dm. Số thích hợp điền vào chỗ chấm là:",
+          "lines": [],
+          "options": [
+            "A. 300",
+            "B. 4",
+            "C. 3",
+            "D. 30"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. 10 cm = 1 dm nên 30 cm = 3 dm."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Hiệu của 74 và 59 là:",
+          "lines": [],
+          "options": [
+            "A. 133",
+            "B. 25",
+            "C. 15",
+            "D. 5"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Số bị trừ là 74, số trừ là 59: 74 – 59 = 15."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Độ dài đường gấp khúc ABCD là:",
+          "lines": [],
+          "options": [
+            "A. 21 cm",
+            "B. 13 cm",
+            "C. 20 cm",
+            "D. 30 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_3_7_6_7.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. 7 + 6 + 7 = 20 (cm)."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 45 + 46  b) 76 + 7  c) 56 – 28  d) 52 – 25"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 45 + 46",
+            "b) 76 + 7",
+            "c) 56 – 28",
+            "d) 52 – 25"
+          ],
+          "isExpression": false,
+          "answer": [
+            "91",
+            "83",
+            "28",
+            "27"
+          ],
+          "sampleAnswer": "a) 45 + 46 = 91; b) 76 + 7 = 83; c) 56 – 28 = 28; d) 52 – 25 = 27"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Số? (18 → + 38 → Ô 1 → - 9 → Ô 2 → + 7 → Ô 3)",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/flow_d12.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "flow-fill",
+          "slotLabels": [
+            "Ô 1 (18 + 38)",
+            "Ô 2 (- 9)",
+            "Ô 3 (+ 7)"
+          ],
+          "answer": [
+            "56",
+            "47",
+            "54"
+          ],
+          "sampleAnswer": "18 + 38 = 56; 56 - 9 = 47; 47 + 7 = 54. Các số cần điền: 56, 47, 54."
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Sợi dây dài 93 dm, bố cắt đi 38 dm. Hỏi sợi dây còn lại dài bao nhiêu đề-xi-mét?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Sợi dây còn lại dài là: 93 – 38 = 55 (dm). Đáp số: 55 dm."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Buổi sáng, Phúc đến trường lúc đồng hồ chỉ như hình dưới đây.",
+          "lines": [
+            "a) Bạn ấy đến trường lúc mấy giờ?",
+            "b) Sau đó 1 giờ, đồng hồ chỉ mấy giờ?"
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/clock_7_30.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "a) Đồng hồ chỉ 7 giờ 30 phút. b) Sau đó 1 giờ là 8 giờ 30 phút."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Tìm các số tròn chục, biết rằng khi cộng số đó với 14 thì được kết quả lớn hơn 40 và bé hơn 60.",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Thử các số tròn chục: 30 + 14 = 44; 40 + 14 = 54. Vậy các số cần tìm là 30 hoặc 40."
+        }
+      ]
+    },
+    {
+      "id": "toan-13",
+      "num": 13,
+      "title": "Đề số 13",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. Phép tính có kết quả lớn nhất là:",
+          "lines": [],
+          "options": [
+            "A. 73 – 46",
+            "B. 45 + 46",
+            "C. 15 + 45",
+            "D. 72 – 29"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Ta có 45 + 46 = 91, 15 + 45 = 60, 72 – 29 = 43, 73 – 46 = 27."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Độ dài đường gấp khúc ABCD là:",
+          "lines": [],
+          "options": [
+            "A. 15 cm",
+            "B. 25 cm",
+            "C. 16 cm",
+            "D. 11 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_3_9_2_4.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 9 + 2 + 4 = 15 (cm)."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Số lớn nhất có hai chữ số khác nhau là:",
+          "lines": [],
+          "options": [
+            "A. 98",
+            "B. 89",
+            "C. 90",
+            "D. 99"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Chữ số hàng chục lớn nhất là 9, hàng đơn vị lớn nhất khác 9 là 8 → 98."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Đồng hồ dưới đây chỉ:",
+          "lines": [],
+          "options": [
+            "A. 2 giờ",
+            "B. 6 giờ 10 phút",
+            "C. 3 giờ 30 phút",
+            "D. 2 giờ 30 phút"
+          ],
+          "images": [
+            "assets/exams/toan/clock_2_30.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Kim ngắn (kim giờ) chỉ giữa số 2 và số 3, kim dài (kim phút) chỉ số 6 nên đồng hồ chỉ 2 giờ 30 phút."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Một ngày có bao nhiêu giờ?",
+          "lines": [],
+          "options": [
+            "A. 24 giờ",
+            "B. 60 giờ",
+            "C. 12 giờ",
+            "D. 7 giờ"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Một ngày có 24 giờ."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Số 95 gồm:",
+          "lines": [],
+          "options": [
+            "A. 95 chục",
+            "B. 9 đơn vị",
+            "C. 5 chục và 9 đơn vị",
+            "D. 9 chục và 5 đơn vị"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 95 = 9 chục và 5 đơn vị."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 15 + 39  b) 28 + 5  c) 81 – 74  d) 92 – 49"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 15 + 39",
+            "b) 28 + 5",
+            "c) 81 – 74",
+            "d) 92 – 49"
+          ],
+          "isExpression": false,
+          "answer": [
+            "54",
+            "33",
+            "7",
+            "43"
+          ],
+          "sampleAnswer": "a) 15 + 39 = 54; b) 28 + 5 = 33; c) 81 – 74 = 7; d) 92 – 49 = 43"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Số? (27 → + 29 → Ô 1 → - 14 → Ô 2 → + 7 → Ô 3)",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/flow_d13.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "flow-fill",
+          "slotLabels": [
+            "Ô 1 (27 + 29)",
+            "Ô 2 (- 14)",
+            "Ô 3 (+ 7)"
+          ],
+          "answer": [
+            "56",
+            "42",
+            "49"
+          ],
+          "sampleAnswer": "27 + 29 = 56; 56 - 14 = 42; 42 + 7 = 49. Các số cần điền: 56, 42, 49."
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Năm nay An 77 tuổi, bố hơn An 17 tuổi. Hỏi năm nay bố bao nhiêu tuổi?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Năm nay tuổi của bố là: 77 + 17 = 94 (tuổi). Đáp số: 94 tuổi."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Tính độ dài đường gấp khúc ABCDE dưới đây.",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/poly_4_4_9_6_7.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Độ dài đường gấp khúc ABCDE là: 4 + 9 + 6 + 7 = 26 (cm). Đáp số: 26 cm."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Tổng của hai số là 49. Nếu thêm vào số hạng thứ nhất 7 đơn vị và giữ nguyên số hạng thứ hai thì tổng mới bằng bao nhiêu?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Một số hạng tăng thêm 7, số hạng kia giữ nguyên thì tổng tăng thêm 7. Tổng mới: 49 + 7 = 56. Đáp số: 56."
+        }
+      ]
+    },
+    {
+      "id": "toan-14",
+      "num": 14,
+      "title": "Đề số 14",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. Độ dài đường gấp khúc ABCD là:",
+          "lines": [],
+          "options": [
+            "A. 10 cm",
+            "B. 20 cm",
+            "C. 6 cm",
+            "D. 11 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_3_2_4_4.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 2 + 4 + 4 = 10 (cm)."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. 1 giờ = … phút. Số thích hợp điền vào chỗ chấm là:",
+          "lines": [],
+          "options": [
+            "A. 60",
+            "B. 100",
+            "C. 30",
+            "D. 24"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 1 giờ = 60 phút."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Hôm nay là thứ Năm ngày 14 tháng 12. Thứ Năm tuần sau là ngày:",
+          "lines": [],
+          "options": [
+            "A. ngày 20",
+            "B. ngày 21",
+            "C. ngày 22",
+            "D. ngày 15"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Một tuần có 7 ngày: 14 + 7 = 21."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Số thích hợp điền vào ô trống: [[BOX]] – 16 = 24",
+          "lines": [],
+          "options": [
+            "A. 40",
+            "B. 8",
+            "C. 30",
+            "D. 16"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Số bị trừ = hiệu + số trừ: 24 + 16 = 40."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Số thích hợp điền vào ô trống trong dãy số: 38, 42, [[BOX]], 50, 54 là:",
+          "lines": [],
+          "options": [
+            "A. 47",
+            "B. 50",
+            "C. 46",
+            "D. 43"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Hai số liền nhau hơn kém nhau 4 đơn vị: 42 + 4 = 46."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Phép tính có kết quả lớn nhất là:",
+          "lines": [],
+          "options": [
+            "A. 45 – 37",
+            "B. 84 – 77",
+            "C. 17 + 28",
+            "D. 53 – 27"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Ta có 53 – 27 = 26, 84 – 77 = 7, 45 – 37 = 8, 17 + 28 = 45."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 47 + 37  b) 23 + 29  c) 80 – 14  d) 85 – 37"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 47 + 37",
+            "b) 23 + 29",
+            "c) 80 – 14",
+            "d) 85 – 37"
+          ],
+          "isExpression": false,
+          "answer": [
+            "84",
+            "52",
+            "66",
+            "48"
+          ],
+          "sampleAnswer": "a) 47 + 37 = 84; b) 23 + 29 = 52; c) 80 – 14 = 66; d) 85 – 37 = 48"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Điền dấu >, <, = thích hợp vào ô trống:",
+          "lines": [
+            "a) 81 – 72 [[BOX]] 8",
+            "b) 68 – 58 [[BOX]] 10",
+            "c) 26 + 66 [[BOX]] 93",
+            "d) 62 – 18 [[BOX]] 48"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            ">",
+            "=",
+            "<",
+            "<"
+          ],
+          "sampleAnswer": "a) 81 – 72 = 9 nên điền dấu >; b) 68 – 58 = 10 nên điền dấu =; c) 26 + 66 = 92 nên điền dấu <; d) 62 – 18 = 44 nên điền dấu <"
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Mẹ hái được 63 quả na, chị hái được ít hơn mẹ 7 quả. Hỏi chị hái được bao nhiêu quả na?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Chị hái được số quả na là: 63 – 7 = 56 (quả). Đáp số: 56 quả."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Số?",
+          "lines": [
+            "a) 6 dm = [[BOX]] cm",
+            "b) 70 cm = [[BOX]] dm",
+            "c) 6 dm + 23 cm = [[BOX]] cm",
+            "d) 43 cm – 1 dm = [[BOX]] cm"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "60",
+            "7",
+            "83",
+            "33"
+          ],
+          "sampleAnswer": "a) 6 dm = 60 cm; b) 70 cm = 7 dm; c) 6 dm + 23 cm = 60 cm + 23 cm = 83 cm; d) 43 cm – 1 dm = 43 cm – 10 cm = 33 cm."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Tìm một số, biết rằng lấy số đó cộng với 22 rồi trừ đi 21 thì được 60.",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Phân tích: đi ngược từ kết quả. Trước khi trừ 21, số đó là 60 + 21 = 81. Trước khi cộng 22, số cần tìm là 81 – 22 = 59. Đáp số: 59."
+        }
+      ]
+    },
+    {
+      "id": "toan-15",
+      "num": 15,
+      "title": "Đề số 15",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. 7 dm = … cm. Số thích hợp điền vào chỗ chấm là:",
+          "lines": [],
+          "options": [
+            "A. 7",
+            "B. 700",
+            "C. 17",
+            "D. 70"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 1 dm = 10 cm nên 7 dm = 70 cm."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Hình bên có bao nhiêu hình tứ giác?",
+          "lines": [],
+          "options": [
+            "A. 4",
+            "B. 2",
+            "C. 3",
+            "D. 5"
+          ],
+          "images": [
+            "assets/exams/toan/quad_2.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Tứ giác đơn: 2; tứ giác ghép: 1. Tổng: 3."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Hiệu của 41 và 27 là:",
+          "lines": [],
+          "options": [
+            "A. 68",
+            "B. 24",
+            "C. 14",
+            "D. 4"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Số bị trừ là 41, số trừ là 27: 41 – 27 = 14."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Số thích hợp điền vào ô trống: [[BOX]] + 13 = 42",
+          "lines": [],
+          "options": [
+            "A. 29",
+            "B. 13",
+            "C. 39",
+            "D. 55"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Số hạng = tổng – số hạng kia: 42 – 13 = 29."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Độ dài đường gấp khúc ABCD là:",
+          "lines": [],
+          "options": [
+            "A. 19 cm",
+            "B. 18 cm",
+            "C. 10 cm",
+            "D. 28 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_3_8_2_8.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. 8 + 2 + 8 = 18 (cm)."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Can thứ nhất đựng 40 l nước, can thứ hai đựng nhiều hơn can thứ nhất 9 l nước. Can thứ hai đựng:",
+          "lines": [],
+          "options": [
+            "A. 9 l",
+            "B. 59 l",
+            "C. 49 l",
+            "D. 31 l"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. 40 + 9 = 49 (l)."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 56 + 35  b) 29 + 28  c) 61 – 55  d) 92 – 8"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 56 + 35",
+            "b) 29 + 28",
+            "c) 61 – 55",
+            "d) 92 – 8"
+          ],
+          "isExpression": false,
+          "answer": [
+            "91",
+            "57",
+            "6",
+            "84"
+          ],
+          "sampleAnswer": "a) 56 + 35 = 91; b) 29 + 28 = 57; c) 61 – 55 = 6; d) 92 – 8 = 84"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Số? (27 → + 17 → Ô 1 → - 23 → Ô 2 → + 12 → Ô 3)",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/flow_d15.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "flow-fill",
+          "slotLabels": [
+            "Ô 1 (27 + 17)",
+            "Ô 2 (- 23)",
+            "Ô 3 (+ 12)"
+          ],
+          "answer": [
+            "44",
+            "21",
+            "33"
+          ],
+          "sampleAnswer": "27 + 17 = 44; 44 - 23 = 21; 21 + 12 = 33. Các số cần điền: 44, 21, 33."
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Can thứ nhất có 69 l dầu, can thứ hai có 23 l dầu. Hỏi cả hai can có bao nhiêu lít dầu?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Cả hai can có số lít dầu là: 69 + 23 = 92 (l). Đáp số: 92 l."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Quan sát hình rồi trả lời câu hỏi:",
+          "lines": [
+            "a) Hình thứ nhất có [[BOX]] hình tứ giác.",
+            "b) Hình thứ hai có [[BOX]] hình tam giác."
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/quad3_and_tri2.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "6",
+            "3"
+          ],
+          "sampleAnswer": "a) Hình thứ nhất có 3 tứ giác đơn, 2 tứ giác ghép đôi, 1 tứ giác ghép ba: 3 + 2 + 1 = 6 hình tứ giác. b) Hình thứ hai có 2 tam giác đơn và 1 tam giác ghép đôi: 3 hình tam giác."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Từ ba chữ số 0, 3, 2, hãy viết số lớn nhất và số bé nhất có hai chữ số khác nhau. Tính hiệu của hai số đó.",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Số lớn nhất là 32, số bé nhất là 20 (chữ số 0 không đứng ở hàng chục). Hiệu: 32 – 20 = 12. Đáp số: 12."
+        }
+      ]
+    },
+    {
+      "id": "toan-16",
+      "num": 16,
+      "title": "Đề số 16",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. Số thích hợp điền vào ô trống: 81 – [[BOX]] = 18",
+          "lines": [],
+          "options": [
+            "A. 99",
+            "B. 62",
+            "C. 73",
+            "D. 63"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Số trừ = số bị trừ – hiệu: 81 – 18 = 63."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Độ dài đường gấp khúc ABCD là:",
+          "lines": [],
+          "options": [
+            "A. 14 cm",
+            "B. 24 cm",
+            "C. 6 cm",
+            "D. 15 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_3_4_2_8.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 4 + 2 + 8 = 14 (cm)."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Phép tính có kết quả lớn nhất là:",
+          "lines": [],
+          "options": [
+            "A. 46 + 14",
+            "B. 61 – 25",
+            "C. 83 – 56",
+            "D. 19 + 65"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Ta có 46 + 14 = 60, 19 + 65 = 84, 83 – 56 = 27, 61 – 25 = 36."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Trong hình bên, ba điểm thẳng hàng là:",
+          "lines": [],
+          "options": [
+            "A. A, C, E",
+            "B. B, D, E",
+            "C. A, B, D",
+            "D. A, B, C"
+          ],
+          "images": [
+            "assets/exams/toan/pts_abcde.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Ba điểm A, B, C cùng nằm trên một đường thẳng."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Bao gạo nặng 37 kg, bao đỗ nhẹ hơn bao gạo 5 kg. Bao đỗ nặng:",
+          "lines": [],
+          "options": [
+            "A. 32 kg",
+            "B. 42 kg",
+            "C. 33 kg",
+            "D. 5 kg"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 37 – 5 = 32 (kg)."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Đồng hồ dưới đây chỉ:",
+          "lines": [],
+          "options": [
+            "A. 10 giờ 30 phút",
+            "B. 10 giờ",
+            "C. 12 giờ 50 phút",
+            "D. 11 giờ"
+          ],
+          "images": [
+            "assets/exams/toan/clock_10_0.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Kim ngắn (kim giờ) chỉ số 10, kim dài (kim phút) chỉ số 12 nên đồng hồ chỉ 10 giờ."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 58 + 23  b) 89 + 8  c) 63 – 35  d) 46 – 8"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 58 + 23",
+            "b) 89 + 8",
+            "c) 63 – 35",
+            "d) 46 – 8"
+          ],
+          "isExpression": false,
+          "answer": [
+            "81",
+            "97",
+            "28",
+            "38"
+          ],
+          "sampleAnswer": "a) 58 + 23 = 81; b) 89 + 8 = 97; c) 63 – 35 = 28; d) 46 – 8 = 38"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Số? (39 → + 29 → Ô 1 → - 12 → Ô 2 → + 7 → Ô 3)",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/flow_d16.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "flow-fill",
+          "slotLabels": [
+            "Ô 1 (39 + 29)",
+            "Ô 2 (- 12)",
+            "Ô 3 (+ 7)"
+          ],
+          "answer": [
+            "68",
+            "56",
+            "63"
+          ],
+          "sampleAnswer": "39 + 29 = 68; 68 - 12 = 56; 56 + 7 = 63. Các số cần điền: 68, 56, 63."
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Trên sân có 33 con chim, có 25 con bay đi. Hỏi trên sân còn lại bao nhiêu con chim?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Trên sân còn lại số con chim là: 33 – 25 = 8 (con). Đáp số: 8 con."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Buổi sáng, Phúc đến trường lúc đồng hồ chỉ như hình dưới đây.",
+          "lines": [
+            "a) Bạn ấy đến trường lúc mấy giờ?",
+            "b) Sau đó 1 giờ, đồng hồ chỉ mấy giờ?"
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/clock_7_15.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "a) Đồng hồ chỉ 7 giờ 15 phút. b) Sau đó 1 giờ là 8 giờ 15 phút."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Các bạn xếp thành một hàng dọc. Quân đứng thứ 5 tính từ đầu hàng và đứng thứ 9 tính từ cuối hàng. Hỏi hàng đó có bao nhiêu bạn?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Phân tích: đếm từ đầu hàng đến Quân được 5 bạn, đếm từ Quân đến cuối hàng được 9 bạn; Quân được đếm hai lần. Số bạn trong hàng: 5 + 9 – 1 = 13 (bạn). Đáp số: 13 bạn."
+        }
+      ]
+    },
+    {
+      "id": "toan-17",
+      "num": 17,
+      "title": "Đề số 17",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. Độ dài đường gấp khúc ABCD là:",
+          "lines": [],
+          "options": [
+            "A. 21 cm",
+            "B. 30 cm",
+            "C. 17 cm",
+            "D. 20 cm"
+          ],
+          "images": [
+            "assets/exams/toan/poly_3_9_8_3.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 9 + 8 + 3 = 20 (cm)."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. Số thích hợp điền vào ô trống trong dãy số: 27, 37, [[BOX]], 57, 67 là:",
+          "lines": [],
+          "options": [
+            "A. 47",
+            "B. 38",
+            "C. 57",
+            "D. 48"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Hai số liền nhau hơn kém nhau 10 đơn vị: 37 + 10 = 47."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Tháng 12 có bao nhiêu ngày?",
+          "lines": [],
+          "options": [
+            "A. 30 ngày",
+            "B. 31 ngày",
+            "C. 29 ngày",
+            "D. 28 ngày"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Tháng 12 có 31 ngày."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Hiệu của 66 và 29 là:",
+          "lines": [],
+          "options": [
+            "A. 95",
+            "B. 37",
+            "C. 27",
+            "D. 47"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Số bị trừ là 66, số trừ là 29: 66 – 29 = 37."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Hôm nay là thứ Hai ngày 28 tháng 12. Thứ Hai tuần trước là ngày:",
+          "lines": [],
+          "options": [
+            "A. ngày 35",
+            "B. ngày 21",
+            "C. ngày 27",
+            "D. ngày 22"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Một tuần có 7 ngày: 28 – 7 = 21."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Số thích hợp điền vào ô trống: [[BOX]] + 39 = 96",
+          "lines": [],
+          "options": [
+            "A. 57",
+            "B. 39",
+            "C. 67",
+            "D. 135"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Số hạng = tổng – số hạng kia: 96 – 39 = 57."
+        }
+      ],
+      "part2": [
+        {
+          "id": 1,
+          "label": "Bài 1",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
+          "lines": [
+            "a) 18 + 15  b) 53 + 7  c) 75 – 69  d) 83 – 5"
+          ],
+          "options": [],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "compute",
+          "subItems": [
+            "a) 18 + 15",
+            "b) 53 + 7",
+            "c) 75 – 69",
+            "d) 83 – 5"
+          ],
+          "isExpression": false,
+          "answer": [
+            "33",
+            "60",
+            "6",
+            "78"
+          ],
+          "sampleAnswer": "a) 18 + 15 = 33; b) 53 + 7 = 60; c) 75 – 69 = 6; d) 83 – 5 = 78"
+        },
+        {
+          "id": 2,
+          "label": "Bài 2",
+          "prompt": "Bài 2. Số? (17 → + 34 → Ô 1 → - 18 → Ô 2 → + 6 → Ô 3)",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/flow_d17.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "flow-fill",
+          "slotLabels": [
+            "Ô 1 (17 + 34)",
+            "Ô 2 (- 18)",
+            "Ô 3 (+ 6)"
+          ],
+          "answer": [
+            "51",
+            "33",
+            "39"
+          ],
+          "sampleAnswer": "17 + 34 = 51; 51 - 18 = 33; 33 + 6 = 39. Các số cần điền: 51, 33, 39."
+        },
+        {
+          "id": 3,
+          "label": "Bài 3",
+          "prompt": "Bài 3. Tổ Một làm được 49 bông hoa giấy, tổ Hai làm được nhiều hơn tổ Một 15 bông. Hỏi tổ Hai làm được bao nhiêu bông hoa giấy?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Bài giải. Tổ Hai làm được số bông hoa giấy là: 49 + 15 = 64 (bông hoa). Đáp số: 64 bông hoa."
+        },
+        {
+          "id": 4,
+          "label": "Bài 4",
+          "prompt": "Bài 4. Tính độ dài đường gấp khúc ABCDE dưới đây.",
+          "lines": [],
+          "options": [],
+          "images": [
+            "assets/exams/toan/poly_4_9_6_4_5.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Độ dài đường gấp khúc ABCDE là: 9 + 6 + 4 + 5 = 24 (cm). Đáp số: 24 cm."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Minh có nhiều kẹo hơn Linh. Nếu Minh cho Linh 5 cái kẹo thì số kẹo của hai bạn bằng nhau. Hỏi lúc đầu Minh có nhiều hơn Linh bao nhiêu cái kẹo?",
+          "lines": [],
+          "options": [],
+          "images": [],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "Phân tích: khi Minh cho đi 5 cái, số kẹo của Minh giảm 5 cái, còn số kẹo của Linh tăng 5 cái, sau đó hai bạn bằng nhau. Vậy lúc đầu Minh nhiều hơn Linh: 5 + 5 = 10 (cái kẹo). Đáp số: 10 cái kẹo."
+        }
+      ]
+    },
+    {
+      "id": "toan-18",
+      "num": 18,
+      "title": "Đề số 18",
+      "part1": [
+        {
+          "id": 1,
+          "label": "Câu 1",
+          "prompt": "Câu 1. Phép tính có kết quả lớn nhất là:",
+          "lines": [],
+          "options": [
+            "A. 44 + 46",
+            "B. 52 – 38",
+            "C. 59 + 37",
+            "D. 19 + 27"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "C",
+          "sampleAnswer": "Đáp án C. Ta có 44 + 46 = 90, 52 – 38 = 14, 59 + 37 = 96, 19 + 27 = 46."
+        },
+        {
+          "id": 2,
+          "label": "Câu 2",
+          "prompt": "Câu 2. 8 dm 1 cm = … cm. Số thích hợp điền vào chỗ chấm là:",
+          "lines": [],
+          "options": [
+            "A. 81",
+            "B. 18",
+            "C. 9",
+            "D. 801"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 8 dm = 80 cm; 80 cm + 1 cm = 81 cm."
+        },
+        {
+          "id": 3,
+          "label": "Câu 3",
+          "prompt": "Câu 3. Đồng hồ dưới đây chỉ:",
+          "lines": [],
+          "options": [
+            "A. 3 giờ 30 phút",
+            "B. 4 giờ 15 phút",
+            "C. 2 giờ 15 phút",
+            "D. 3 giờ 15 phút"
+          ],
+          "images": [
+            "assets/exams/toan/clock_3_15.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Kim ngắn (kim giờ) chỉ giữa số 3 và số 4, kim dài (kim phút) chỉ số 3 nên đồng hồ chỉ 3 giờ 15 phút."
+        },
+        {
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Hình bên có bao nhiêu hình tứ giác?",
+          "lines": [],
+          "options": [
+            "A. 4",
+            "B. 5",
+            "C. 8",
+            "D. 9"
+          ],
+          "images": [
+            "assets/exams/toan/quad_2x2.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. 4 hình nhỏ, 4 hình ghép đôi và 1 hình lớn: 4 + 4 + 1 = 9 hình tứ giác."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Can thứ nhất đựng 20 l nước, can thứ hai đựng nhiều hơn can thứ nhất 7 l nước. Can thứ hai đựng:",
+          "lines": [],
+          "options": [
+            "A. 27 l",
+            "B. 7 l",
+            "C. 37 l",
+            "D. 13 l"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. 20 + 7 = 27 (l)."
+        },
+        {
+          "id": 6,
+          "label": "Câu 6",
+          "prompt": "Câu 6. Tháng 12 có bao nhiêu ngày?",
+          "lines": [],
+          "options": [
+            "A. 29 ngày",
             "B. 30 ngày",
             "C. 31 ngày",
-            "D. 29 ngày"
+            "D. 28 ngày"
           ],
           "images": [],
           "hasGrid": false,
@@ -3547,9 +6646,9 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
           "lines": [
-            "a) 45 + 38  b) 93 – 46  c) 69 + 24  d) 74 – 29"
+            "a) 26 + 45  b) 58 + 4  c) 74 – 56  d) 100 – 34"
           ],
           "options": [],
           "images": [],
@@ -3557,26 +6656,26 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 45 + 38",
-            "b) 93 – 46",
-            "c) 69 + 24",
-            "d) 74 – 29"
+            "a) 26 + 45",
+            "b) 58 + 4",
+            "c) 74 – 56",
+            "d) 100 – 34"
           ],
           "isExpression": false,
           "answer": [
-            "83",
-            "47",
-            "93",
-            "45"
+            "71",
+            "62",
+            "18",
+            "66"
           ],
-          "sampleAnswer": "a) 45 + 38 = 83 ;  b) 93 – 46 = 47 ;  c) 69 + 24 = 93 ;  d) 74 – 29 = 45"
+          "sampleAnswer": "a) 26 + 45 = 71; b) 58 + 4 = 62; c) 74 – 56 = 18; d) 100 – 34 = 66"
         },
         {
           "id": 2,
           "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
+          "prompt": "Bài 2. Tính:",
           "lines": [
-            "a) 25 + 46 – 19  b) 82 – 34 + 27"
+            "a) 16 + 46 – 37  b) 33 + 17 – 6  c) 43 – 36 + 11  d) 92 – 54 + 21"
           ],
           "options": [],
           "images": [],
@@ -3584,2152 +6683,72 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 25 + 46 – 19",
-            "b) 82 – 34 + 27"
-          ],
-          "isExpression": false,
-          "answer": [
-            "52",
-            "75"
-          ],
-          "sampleAnswer": "a) 25 + 46 – 19 = 71 – 19 = 52 ;  b) 82 – 34 + 27 = 48 + 27 = 75"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Bác An nuôi 38 con thỏ trắng và 27 con thỏ nâu. Hỏi bác An nuôi tất cả bao nhiêu con thỏ?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Bác An nuôi tất cả số con thỏ là: 38 + 27 = 65 (con thỏ). Đáp số: 65 con thỏ."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Đường gấp khúc ABCD có AB = 14 dm, BC = 16 dm, CD = 20 dm. Tính độ dài đường gấp khúc ABCD.",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc ABCD là: 14 + 16 + 20 = 50 (dm). Đáp số: 50 dm."
-        }
-      ]
-    },
-    {
-      "id": "toan-8",
-      "num": 8,
-      "title": "Đề số 8",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. Số nào nằm giữa 49 và 51?",
-          "lines": [],
-          "options": [
-            "A. 48",
-            "B. 50",
-            "C. 52",
-            "D. 40"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 49, 50, 51 → số ở giữa là 50."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. 65 + 27 = .....",
-          "lines": [],
-          "options": [
-            "A. 82",
-            "B. 92",
-            "C. 93",
-            "D. 83"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 5 + 7 = 12 viết 2 nhớ 1; 6 + 2 + 1 = 9 → 92."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. Đổi 60 cm = ..... dm.",
-          "lines": [],
-          "options": [
-            "A. 6",
-            "B. 60",
-            "C. 600",
-            "D. 16"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "A",
-          "sampleAnswer": "Đáp án A. 10 cm = 1 dm nên 60 cm = 6 dm."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Lớp 2B trồng được 25 cây hoa, lớp 2A trồng được nhiều hơn lớp 2B 7 cây hoa. Lớp 2A trồng được:",
-          "lines": [],
-          "options": [
-            "A. 18 cây",
-            "B. 31 cây",
-            "C. 32 cây",
-            "D. 33 cây"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 25 + 7 = 32 (cây)."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Tìm số biết lấy số đó cộng với 19 thì bằng 54:",
-          "lines": [],
-          "options": [
-            "A. 73",
-            "B. 35",
-            "C. 45",
-            "D. 36"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 54 – 19 = 35."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Đồng hồ chỉ 10 giờ 30 phút còn gọi là:",
-          "lines": [],
-          "options": [
-            "A. 10 giờ kém",
-            "B. 10 giờ rưỡi",
-            "C. 11 giờ rưỡi",
-            "D. 10 giờ đúng"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 30 phút thường gọi là giờ rưỡi → 10 giờ rưỡi."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 38 + 47  b) 85 – 39  c) 54 + 28  d) 91 – 65"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 38 + 47",
-            "b) 85 – 39",
-            "c) 54 + 28",
-            "d) 91 – 65"
-          ],
-          "isExpression": false,
-          "answer": [
-            "85",
-            "46",
-            "82",
-            "26"
-          ],
-          "sampleAnswer": "a) 38 + 47 = 85 ;  b) 85 – 39 = 46 ;  c) 54 + 28 = 82 ;  d) 91 – 65 = 26"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 42 + 19 – 25  b) 76 – 28 + 14"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 42 + 19 – 25",
-            "b) 76 – 28 + 14"
-          ],
-          "isExpression": false,
-          "answer": [
-            "36",
-            "62"
-          ],
-          "sampleAnswer": "a) 42 + 19 – 25 = 61 – 25 = 36 ;  b) 76 – 28 + 14 = 48 + 14 = 62"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Can lớn có 42 l nước, can bé ít hơn can lớn 15 l nước. Hỏi can bé có bao nhiêu lít nước?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Can bé có số lít nước là: 42 – 15 = 27 (l nước). Đáp số: 27 l nước."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Từ ba chữ số 1, 4, 7, lập số lớn nhất và số bé nhất có hai chữ số khác nhau rồi tính tổng của chúng.",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Số lớn nhất: 74; số bé nhất: 14. Tổng là: 74 + 14 = 88."
-        }
-      ]
-    },
-    {
-      "id": "toan-9",
-      "num": 9,
-      "title": "Đề số 9",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. Kết quả của phép tính 90 – 34 là:",
-          "lines": [],
-          "options": [
-            "A. 66",
-            "B. 56",
-            "C. 54",
-            "D. 64"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 90 – 34 = 56."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. Phép so sánh nào đúng?",
-          "lines": [],
-          "options": [
-            "A. 48 + 15 > 65",
-            "B. 72 – 18 = 54",
-            "C. 39 + 22 < 60",
-            "D. 80 – 25 = 65"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 72 – 18 = 54 là phép so sánh đúng."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. Một đoạn dây dài 1 m, cắt đi 4 dm. Đoạn dây còn lại dài:",
-          "lines": [],
-          "options": [
-            "A. 6 cm",
-            "B. 6 dm",
-            "C. 14 dm",
-            "D. 96 cm"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 1 m = 10 dm; 10 dm – 4 dm = 6 dm."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Bố hái 34 quả bưởi, mẹ hái 28 quả bưởi. Cả hai người hái được:",
-          "lines": [],
-          "options": [
-            "A. 62 quả",
-            "B. 52 quả",
-            "C. 61 quả",
-            "D. 54 quả"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "A",
-          "sampleAnswer": "Đáp án A. 34 + 28 = 62 (quả)."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Số bé nhất có hai chữ số là:",
-          "lines": [],
-          "options": [
-            "A. 0",
-            "B. 1",
-            "C. 10",
-            "D. 11"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Số có hai chữ số bé nhất là 10."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Chủ Nhật tuần này là ngày 5. Chủ Nhật tuần sau là ngày:",
-          "lines": [],
-          "options": [
-            "A. 10",
-            "B. 11",
-            "C. 12",
-            "D. 13"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Một tuần có 7 ngày: 5 + 7 = 12."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 27 + 56  b) 83 – 47  c) 49 + 35  d) 100 – 52"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 27 + 56",
-            "b) 83 – 47",
-            "c) 49 + 35",
-            "d) 100 – 52"
-          ],
-          "isExpression": false,
-          "answer": [
-            "83",
-            "36",
-            "84",
-            "48"
-          ],
-          "sampleAnswer": "a) 27 + 56 = 83 ;  b) 83 – 47 = 36 ;  c) 49 + 35 = 84 ;  d) 100 – 52 = 48"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 38 + 24 – 17  b) 85 – 39 + 26"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 38 + 24 – 17",
-            "b) 85 – 39 + 26"
-          ],
-          "isExpression": false,
-          "answer": [
-            "45",
-            "72"
-          ],
-          "sampleAnswer": "a) 38 + 24 – 17 = 62 – 17 = 45 ;  b) 85 – 39 + 26 = 46 + 26 = 72"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Vườn trường có 28 cây bàng và 19 cây phượng. Hỏi vườn trường có tất cả bao nhiêu cây?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Vườn trường có tất cả số cây là: 28 + 19 = 47 (cây). Đáp số: 47 cây."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Tính độ dài đường gấp khúc ABCD với AB = 21 cm, BC = 19 cm, CD = 25 cm.",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc ABCD là: 21 + 19 + 25 = 65 (cm). Đáp số: 65 cm."
-        }
-      ]
-    },
-    {
-      "id": "toan-10",
-      "num": 10,
-      "title": "Đề số 10",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. Tổng của số lớn nhất có một chữ số và số bé nhất có hai chữ số là:",
-          "lines": [],
-          "options": [
-            "A. 10",
-            "B. 19",
-            "C. 20",
-            "D. 91"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 9 + 10 = 19."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. 67 – 29 = .....",
-          "lines": [],
-          "options": [
-            "A. 48",
-            "B. 38",
-            "C. 42",
-            "D. 39"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 17 – 9 = 8 viết 8 nhớ 1; 6 – 2 – 1 = 3 → 38."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. Cân nặng 1 con mèo là 3 kg. 2 con mèo như vậy cân nặng:",
-          "lines": [],
-          "options": [
-            "A. 5 kg",
-            "B. 6 kg",
-            "C. 4 kg",
-            "D. 3 kg"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 3 kg + 3 kg = 6 kg."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. 5 giờ chiều là mấy giờ?",
-          "lines": [],
-          "options": [
-            "A. 15 giờ",
-            "B. 16 giờ",
-            "C. 17 giờ",
-            "D. 18 giờ"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 12 + 5 = 17 giờ."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Điền số thích hợp: 45 + ..... = 82",
-          "lines": [],
-          "options": [
-            "A. 37",
-            "B. 47",
-            "C. 36",
-            "D. 27"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "A",
-          "sampleAnswer": "Đáp án A. 82 – 45 = 37."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Trong các hình sau, hình nào có 3 cạnh?",
-          "lines": [],
-          "options": [
-            "A. Hình vuông",
-            "B. Hình chữ nhật",
-            "C. Hình tam giác",
-            "D. Hình tròn"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Hình tam giác có 3 cạnh và 3 đỉnh."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 58 + 27  b) 74 – 38  c) 39 + 46  d) 92 – 45"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 58 + 27",
-            "b) 74 – 38",
-            "c) 39 + 46",
-            "d) 92 – 45"
-          ],
-          "isExpression": false,
-          "answer": [
-            "85",
-            "36",
-            "85",
-            "47"
-          ],
-          "sampleAnswer": "a) 58 + 27 = 85 ;  b) 74 – 38 = 36 ;  c) 39 + 46 = 85 ;  d) 92 – 45 = 47"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 44 + 28 – 35  b) 68 – 29 + 23"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 44 + 28 – 35",
-            "b) 68 – 29 + 23"
-          ],
-          "isExpression": false,
-          "answer": [
-            "37",
-            "62"
-          ],
-          "sampleAnswer": "a) 44 + 28 – 35 = 72 – 35 = 37 ;  b) 68 – 29 + 23 = 39 + 23 = 62"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Trên xe buýt có 41 hành khách, tới bến có 16 người xuống xe. Hỏi trên xe buýt còn lại bao nhiêu hành khách?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Số hành khách còn lại trên xe buýt là: 41 – 16 = 25 (hành khách). Đáp số: 25 hành khách."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Đoạn thẳng AB dài 35 cm, đoạn thẳng BC dài 45 cm. Tính tổng độ dài đường gấp khúc ABC theo đơn vị đề-xi-mét.",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc ABC là: 35 + 45 = 80 (cm) = 8 dm. Đáp số: 8 dm."
-        }
-      ]
-    },
-    {
-      "id": "toan-11",
-      "num": 11,
-      "title": "Đề số 11",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. Số liền trước của 100 là:",
-          "lines": [],
-          "options": [
-            "A. 98",
-            "B. 99",
-            "C. 101",
-            "D. 90"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 100 – 1 = 99."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. 49 + 34 = .....",
-          "lines": [],
-          "options": [
-            "A. 73",
-            "B. 83",
-            "C. 84",
-            "D. 74"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 9 + 4 = 13 viết 3 nhớ 1; 4 + 3 + 1 = 8 → 83."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. 3 dm 5 cm = ..... cm. Số cần điền là:",
-          "lines": [],
-          "options": [
-            "A. 8",
-            "B. 35",
-            "C. 53",
-            "D. 305"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 3 dm = 30 cm; 30 cm + 5 cm = 35 cm."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Mỡ gấp được 26 ngôi sao, chị Lan gấp được nhiều hơn Mỡ 14 ngôi sao. Chị Lan gấp được:",
-          "lines": [],
-          "options": [
-            "A. 12 ngôi sao",
-            "B. 30 ngôi sao",
-            "C. 40 ngôi sao",
-            "D. 42 ngôi sao"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 26 + 14 = 40 (ngôi sao)."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Hiệu của 81 và 45 là:",
-          "lines": [],
-          "options": [
-            "A. 36",
-            "B. 46",
-            "C. 34",
-            "D. 44"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "A",
-          "sampleAnswer": "Đáp án A. 11 – 5 = 6 viết 6 nhớ 1; 8 – 4 – 1 = 3 → 36."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Tháng có 28 hoặc 29 ngày là tháng mấy?",
-          "lines": [],
-          "options": [
-            "A. Tháng 1",
-            "B. Tháng 2",
-            "C. Tháng 3",
-            "D. Tháng 4"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. Tháng 2 thường có 28 ngày, năm nhuận có 29 ngày."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 46 + 37  b) 80 – 28  c) 64 + 29  d) 94 – 58"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 46 + 37",
-            "b) 80 – 28",
-            "c) 64 + 29",
-            "d) 94 – 58"
-          ],
-          "isExpression": false,
-          "answer": [
-            "83",
-            "52",
-            "93",
-            "36"
-          ],
-          "sampleAnswer": "a) 46 + 37 = 83 ;  b) 80 – 28 = 52 ;  c) 64 + 29 = 93 ;  d) 94 – 58 = 36"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 27 + 38 – 19  b) 91 – 46 + 25"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 27 + 38 – 19",
-            "b) 91 – 46 + 25"
-          ],
-          "isExpression": false,
-          "answer": [
-            "46",
-            "70"
-          ],
-          "sampleAnswer": "a) 27 + 38 – 19 = 65 – 19 = 46 ;  b) 91 – 46 + 25 = 45 + 25 = 70"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Bác Ba thu hoạch được 64 kg khoai tây, bác bán đi 27 kg. Hỏi bác Ba còn lại bao nhiêu ki-lô-gam khoai tây?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Bác Ba còn lại số ki-lô-gam khoai tây là: 64 – 27 = 37 (kg khoai tây). Đáp số: 37 kg khoai tây."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Tính độ dài đường gấp khúc MNPQ có MN = 15 dm, NP = 12 dm, PQ = 13 dm.",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc MNPQ là: 15 + 12 + 13 = 40 (dm). Đáp số: 40 dm."
-        }
-      ]
-    },
-    {
-      "id": "toan-12",
-      "num": 12,
-      "title": "Đề số 12",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. 82 – 37 = .....",
-          "lines": [],
-          "options": [
-            "A. 55",
-            "B. 45",
-            "C. 46",
-            "D. 54"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 12 – 7 = 5 viết 5 nhớ 1; 8 – 3 – 1 = 4 → 45."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. Số có hàng chục bằng 4, hàng đơn vị bằng 9 là:",
-          "lines": [],
-          "options": [
-            "A. 94",
-            "B. 49",
-            "C. 40",
-            "D. 90"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 4 chục và 9 đơn vị là 49."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. 28 l + 17 l = ..... l.",
-          "lines": [],
-          "options": [
-            "A. 35",
-            "B. 45",
-            "C. 44",
-            "D. 55"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 28 + 17 = 45 (l)."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Em đi ngủ lúc 9 giờ tối, tức là lúc mấy giờ?",
-          "lines": [],
-          "options": [
-            "A. 19 giờ",
-            "B. 20 giờ",
-            "C. 21 giờ",
-            "D. 22 giờ"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 12 + 9 = 21 giờ."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Dãy số 40, 36, 32, ....., 24. Số thích hợp là:",
-          "lines": [],
-          "options": [
-            "A. 30",
-            "B. 29",
-            "C. 28",
-            "D. 26"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Mỗi số giảm đi 4 đơn vị: 32 – 4 = 28."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Chiếc hộp phấn có dạng khối gì?",
-          "lines": [],
-          "options": [
-            "A. Khối cầu",
-            "B. Khối trụ",
-            "C. Khối lập phương",
-            "D. Hình vuông"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Hộp phấn có 6 mặt hình vuông bằng nhau nên là khối lập phương."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 39 + 44  b) 75 – 39  c) 57 + 28  d) 86 – 48"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 39 + 44",
-            "b) 75 – 39",
-            "c) 57 + 28",
-            "d) 86 – 48"
-          ],
-          "isExpression": false,
-          "answer": [
-            "83",
-            "36",
-            "85",
-            "38"
-          ],
-          "sampleAnswer": "a) 39 + 44 = 83 ;  b) 75 – 39 = 36 ;  c) 57 + 28 = 85 ;  d) 86 – 48 = 38"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 35 + 29 – 18  b) 70 – 24 + 19"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 35 + 29 – 18",
-            "b) 70 – 24 + 19"
-          ],
-          "isExpression": false,
-          "answer": [
-            "46",
-            "65"
-          ],
-          "sampleAnswer": "a) 35 + 29 – 18 = 64 – 18 = 46 ;  b) 70 – 24 + 19 = 46 + 19 = 65"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Sợi dây xanh dài 48 cm, sợi dây đỏ dài hơn sợi dây xanh 17 cm. Hỏi sợi dây đỏ dài bao nhiêu xăng-ti-mét?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Sợi dây đỏ dài số xăng-ti-mét là: 48 + 17 = 65 (cm). Đáp số: 65 cm."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Từ ba chữ số 3, 6, 9, viết số lớn nhất và số bé nhất có hai chữ số khác nhau rồi tính hiệu hai số đó.",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Số lớn nhất: 96; số bé nhất: 36. Hiệu là: 96 – 36 = 60."
-        }
-      ]
-    },
-    {
-      "id": "toan-13",
-      "num": 13,
-      "title": "Đề số 13",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. Kết quả của phép nhân 2 × 7 là:",
-          "lines": [],
-          "options": [
-            "A. 9",
-            "B. 12",
-            "C. 14",
-            "D. 16"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Theo bảng nhân 2: 2 × 7 = 14."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. 5 × 6 = .....",
-          "lines": [],
-          "options": [
-            "A. 11",
-            "B. 25",
-            "C. 30",
-            "D. 35"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Theo bảng nhân 5: 5 × 6 = 30."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. 16 : 2 = .....",
-          "lines": [],
-          "options": [
-            "A. 6",
-            "B. 7",
-            "C. 8",
-            "D. 9"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Theo bảng chia 2: 16 : 2 = 8."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Số 425 đọc là:",
-          "lines": [],
-          "options": [
-            "A. Bốn hai năm",
-            "B. Bốn trăm hai mươi lăm",
-            "C. Bốn trăm hai năm",
-            "D. Bốn mươi hai năm"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 425 đọc là Bốn trăm hai mươi lăm."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. 1 km bằng bao nhiêu mét?",
-          "lines": [],
-          "options": [
-            "A. 10 m",
-            "B. 100 m",
-            "C. 500 m",
-            "D. 1000 m"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "D",
-          "sampleAnswer": "Đáp án D. 1 km = 1000 m."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Mỗi túi có 5 quả táo. 4 túi như vậy có tất cả bao nhiêu quả táo?",
-          "lines": [],
-          "options": [
-            "A. 9 quả",
-            "B. 15 quả",
-            "C. 20 quả",
-            "D. 25 quả"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 5 × 4 = 20 (quả)."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 234 + 145  b) 568 – 243  c) 315 + 452  d) 879 – 324"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 234 + 145",
-            "b) 568 – 243",
-            "c) 315 + 452",
-            "d) 879 – 324"
-          ],
-          "isExpression": false,
-          "answer": [
-            "379",
-            "325",
-            "767",
-            "555"
-          ],
-          "sampleAnswer": "a) 234 + 145 = 379 ;  b) 568 – 243 = 325 ;  c) 315 + 452 = 767 ;  d) 879 – 324 = 555"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 2 × 8  b) 35 : 5  c) 5 × 7"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 2 × 8",
-            "b) 35 : 5",
-            "c) 5 × 7"
-          ],
-          "isExpression": false,
-          "answer": [
-            "16",
-            "7",
-            "35"
-          ],
-          "sampleAnswer": "a) 2 × 8 = 16 ;  b) 35 : 5 = 7 ;  c) 5 × 7 = 35"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Mỗi bình hoa cắm 5 bông hoa hồng. Hỏi 6 bình như vậy cắm được bao nhiêu bông hoa hồng?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Số bông hoa hồng cắm được tất cả là: 5 × 6 = 30 (bông hoa). Đáp số: 30 bông hoa."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Cô giáo có 18 quyển vở, cô chia đều cho 2 tổ. Hỏi mỗi tổ được mấy quyển vở?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Mỗi tổ được số quyển vở là: 18 : 2 = 9 (quyển vở). Đáp số: 9 quyển vở."
-        }
-      ]
-    },
-    {
-      "id": "toan-14",
-      "num": 14,
-      "title": "Đề số 14",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. 2 × 9 = .....",
-          "lines": [],
-          "options": [
-            "A. 11",
-            "B. 16",
-            "C. 18",
-            "D. 20"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 2 × 9 = 18."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. 45 : 5 = .....",
-          "lines": [],
-          "options": [
-            "A. 7",
-            "B. 8",
-            "C. 9",
-            "D. 10"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 45 : 5 = 9."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. Số gồm 6 trăm, 0 chục và 8 đơn vị viết là:",
-          "lines": [],
-          "options": [
-            "A. 680",
-            "B. 608",
-            "C. 806",
-            "D. 68"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 6 trăm, 0 chục, 8 đơn vị viết là 608."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Kết quả của 300 + 400 là:",
-          "lines": [],
-          "options": [
-            "A. 600",
-            "B. 700",
-            "C. 800",
-            "D. 100"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 3 trăm + 4 trăm = 7 trăm = 700."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Có 14 chiếc bánh chia đều vào 2 đĩa. Mỗi đĩa có mấy chiếc bánh?",
-          "lines": [],
-          "options": [
-            "A. 6 chiếc",
-            "B. 7 chiếc",
-            "C. 8 chiếc",
-            "D. 12 chiếc"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 14 : 2 = 7 (chiếc)."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Đồng hồ có kim ngắn qua số 4, kim dài chỉ số 3 là:",
-          "lines": [],
-          "options": [
-            "A. 4 giờ 3 phút",
-            "B. 4 giờ 15 phút",
-            "C. 3 giờ 20 phút",
-            "D. 4 giờ 30 phút"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. Kim dài chỉ số 3 là 15 phút → 4 giờ 15 phút."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 412 + 365  b) 786 – 452  c) 524 + 243  d) 958 – 615"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 412 + 365",
-            "b) 786 – 452",
-            "c) 524 + 243",
-            "d) 958 – 615"
-          ],
-          "isExpression": false,
-          "answer": [
-            "777",
-            "334",
-            "767",
-            "343"
-          ],
-          "sampleAnswer": "a) 412 + 365 = 777 ;  b) 786 – 452 = 334 ;  c) 524 + 243 = 767 ;  d) 958 – 615 = 343"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 2 × 6  b) 40 : 5  c) 12 : 2"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 2 × 6",
-            "b) 40 : 5",
-            "c) 12 : 2"
-          ],
-          "isExpression": false,
-          "answer": [
-            "12",
-            "8",
-            "6"
-          ],
-          "sampleAnswer": "a) 2 × 6 = 12 ;  b) 40 : 5 = 8 ;  c) 12 : 2 = 6"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Mỗi hàng có 2 bạn học sinh. Hỏi 8 hàng như thế có tất cả bao nhiêu bạn học sinh?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Số bạn học sinh của 8 hàng là: 2 × 8 = 16 (bạn học sinh). Đáp số: 16 bạn học sinh."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Có 25 cái kẹo chia đều cho 5 bạn. Hỏi mỗi bạn được mấy cái kẹo?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Mỗi bạn được số cái kẹo là: 25 : 5 = 5 (cái kẹo). Đáp số: 5 cái kẹo."
-        }
-      ]
-    },
-    {
-      "id": "toan-15",
-      "num": 15,
-      "title": "Đề số 15",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. 5 × 9 = .....",
-          "lines": [],
-          "options": [
-            "A. 14",
-            "B. 40",
-            "C. 45",
-            "D. 50"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 5 × 9 = 45."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. 20 : 2 = .....",
-          "lines": [],
-          "options": [
-            "A. 5",
-            "B. 10",
-            "C. 12",
-            "D. 18"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 20 : 2 = 10."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. Trong các số 512, 498, 521, 399, số lớn nhất là:",
-          "lines": [],
-          "options": [
-            "A. 512",
-            "B. 498",
-            "C. 521",
-            "D. 399"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Cùng có 5 trăm thì 521 > 512 nên 521 lớn nhất."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Số liền sau của 799 là:",
-          "lines": [],
-          "options": [
-            "A. 798",
-            "B. 700",
-            "C. 800",
-            "D. 801"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 799 + 1 = 800."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Một con vịt có 2 chân. 5 con vịt có tất cả mấy chân?",
-          "lines": [],
-          "options": [
-            "A. 7 chân",
-            "B. 8 chân",
-            "C. 10 chân",
-            "D. 12 chân"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 2 × 5 = 10 (chân)."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. 1 m = ..... cm.",
-          "lines": [],
-          "options": [
-            "A. 10",
-            "B. 50",
-            "C. 100",
-            "D. 1000"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 1 m = 100 cm."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 326 + 451  b) 895 – 341  c) 614 + 275  d) 769 – 426"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 326 + 451",
-            "b) 895 – 341",
-            "c) 614 + 275",
-            "d) 769 – 426"
-          ],
-          "isExpression": false,
-          "answer": [
-            "777",
-            "554",
-            "889",
-            "343"
-          ],
-          "sampleAnswer": "a) 326 + 451 = 777 ;  b) 895 – 341 = 554 ;  c) 614 + 275 = 889 ;  d) 769 – 426 = 343"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 5 × 8  b) 14 : 2  c) 50 : 5"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 5 × 8",
-            "b) 14 : 2",
-            "c) 50 : 5"
-          ],
-          "isExpression": false,
-          "answer": [
-            "40",
-            "7",
-            "10"
-          ],
-          "sampleAnswer": "a) 5 × 8 = 40 ;  b) 14 : 2 = 7 ;  c) 50 : 5 = 10"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Mẹ mua 5 túi cam, mỗi túi cân nặng 2 kg. Hỏi 5 túi cam cân nặng bao nhiêu ki-lô-gam?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Cân nặng của 5 túi cam là: 2 × 5 = 10 (kg). Đáp số: 10 kg."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Có 30 bông hoa cắm đều vào 5 lọ. Hỏi mỗi lọ có mấy bông hoa?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Mỗi lọ có số bông hoa là: 30 : 5 = 6 (bông hoa). Đáp số: 6 bông hoa."
-        }
-      ]
-    },
-    {
-      "id": "toan-16",
-      "num": 16,
-      "title": "Đề số 16",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. 2 × 5 = .....",
-          "lines": [],
-          "options": [
-            "A. 7",
-            "B. 8",
-            "C. 10",
-            "D. 12"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 2 × 5 = 10."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. 30 : 5 = .....",
-          "lines": [],
-          "options": [
-            "A. 5",
-            "B. 6",
-            "C. 7",
-            "D. 25"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 30 : 5 = 6."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. Số 870 đọc là:",
-          "lines": [],
-          "options": [
-            "A. Tám bảy không",
-            "B. Tám trăm linh bảy",
-            "C. Tám trăm bảy mươi",
-            "D. Bảy trăm tám mươi"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 870 đọc là Tám trăm bảy mươi."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. 800 – 300 = .....",
-          "lines": [],
-          "options": [
-            "A. 400",
-            "B. 500",
-            "C. 600",
-            "D. 1100"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 8 trăm – 3 trăm = 5 trăm = 500."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Có 10 quả bóng xếp đều vào 2 hộp. Mỗi hộp có mấy quả bóng?",
-          "lines": [],
-          "options": [
-            "A. 4 quả",
-            "B. 5 quả",
-            "C. 8 quả",
-            "D. 12 quả"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 10 : 2 = 5 (quả)."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Bố đi làm lúc 7 giờ 15 phút và về nhà lúc 17 giờ 15 phút. Số giờ bố đi làm là:",
-          "lines": [],
-          "options": [
-            "A. 8 giờ",
-            "B. 9 giờ",
-            "C. 10 giờ",
-            "D. 11 giờ"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 17 – 7 = 10 giờ."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 245 + 534  b) 678 – 254  c) 431 + 358  d) 987 – 542"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 245 + 534",
-            "b) 678 – 254",
-            "c) 431 + 358",
-            "d) 987 – 542"
-          ],
-          "isExpression": false,
-          "answer": [
-            "779",
-            "424",
-            "789",
-            "445"
-          ],
-          "sampleAnswer": "a) 245 + 534 = 779 ;  b) 678 – 254 = 424 ;  c) 431 + 358 = 789 ;  d) 987 – 542 = 445"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 2 × 7  b) 20 : 5  c) 16 : 2"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 2 × 7",
-            "b) 20 : 5",
-            "c) 16 : 2"
-          ],
-          "isExpression": false,
-          "answer": [
-            "14",
-            "4",
-            "8"
-          ],
-          "sampleAnswer": "a) 2 × 7 = 14 ;  b) 20 : 5 = 4 ;  c) 16 : 2 = 8"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Mỗi ngày Mỡ đọc 5 trang sách. Hỏi trong 7 ngày Mỡ đọc được tất cả bao nhiêu trang sách?",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Trong 7 ngày Mỡ đọc được số trang sách là: 5 × 7 = 35 (trang sách). Đáp số: 35 trang sách."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Đường gấp khúc ABCD có độ dài ba đoạn lần lượt là 120 cm, 230 cm và 150 cm. Tính độ dài đường gấp khúc ABCD.",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc ABCD là: 120 + 230 + 150 = 500 (cm). Đáp số: 500 cm."
-        }
-      ]
-    },
-    {
-      "id": "toan-17",
-      "num": 17,
-      "title": "Đề số 17",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. 5 × 4 = .....",
-          "lines": [],
-          "options": [
-            "A. 9",
-            "B. 15",
-            "C. 20",
-            "D. 25"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 5 × 4 = 20."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. 18 : 2 = .....",
-          "lines": [],
-          "options": [
-            "A. 7",
-            "B. 8",
-            "C. 9",
-            "D. 16"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 18 : 2 = 9."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. Số bé nhất trong các số 345, 354, 435, 299 là:",
-          "lines": [],
-          "options": [
-            "A. 345",
-            "B. 354",
-            "C. 435",
-            "D. 299"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "D",
-          "sampleAnswer": "Đáp án D. Hàng trăm bé nhất là 2 trăm nên 299 bé nhất."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Số liền trước của 500 là:",
-          "lines": [],
-          "options": [
-            "A. 490",
-            "B. 499",
-            "C. 501",
-            "D. 400"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 500 – 1 = 499."
-        },
-        {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Mỗi chiếc xe đạp có 2 bánh xe. 9 chiếc xe đạp có tất cả mấy bánh xe?",
-          "lines": [],
-          "options": [
-            "A. 11 bánh",
-            "B. 16 bánh",
-            "C. 18 bánh",
-            "D. 20 bánh"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 2 × 9 = 18 (bánh xe)."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. 300 + 50 + 6 = .....",
-          "lines": [],
-          "options": [
-            "A. 365",
-            "B. 356",
-            "C. 536",
-            "D. 653"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 3 trăm + 5 chục + 6 đơn vị = 356."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 452 + 327  b) 864 – 521  c) 368 + 219  d) 745 – 318"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 452 + 327",
-            "b) 864 – 521",
-            "c) 368 + 219",
-            "d) 745 – 318"
-          ],
-          "isExpression": false,
-          "answer": [
-            "779",
-            "343",
-            "587",
-            "427"
-          ],
-          "sampleAnswer": "a) 452 + 327 = 779 ;  b) 864 – 521 = 343 ;  c) 368 + 219 = 587 ;  d) 745 – 318 = 427"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 5 × 5  b) 35 : 5  c) 2 × 10"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 5 × 5",
-            "b) 35 : 5",
-            "c) 2 × 10"
-          ],
-          "isExpression": false,
+            "a) 16 + 46 – 37",
+            "b) 33 + 17 – 6",
+            "c) 43 – 36 + 11",
+            "d) 92 – 54 + 21"
+          ],
+          "isExpression": true,
           "answer": [
             "25",
-            "7",
-            "20"
+            "44",
+            "18",
+            "59"
           ],
-          "sampleAnswer": "a) 5 × 5 = 25 ;  b) 35 : 5 = 7 ;  c) 2 × 10 = 20"
+          "stepAnswers": [
+            "62 – 37",
+            "50 – 6",
+            "7 + 11",
+            "38 + 21"
+          ],
+          "sampleAnswer": "a) 16 + 46 – 37 = 62 – 37 = 25; b) 33 + 17 – 6 = 50 – 6 = 44; c) 43 – 36 + 11 = 7 + 11 = 18; d) 92 – 54 + 21 = 38 + 21 = 59"
         },
         {
           "id": 3,
           "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Thư viện nhận về 325 quyển sách giáo khoa và 240 quyển truyện thiếu nhi. Hỏi thư viện nhận về tất cả bao nhiêu quyển sách và truyện?",
+          "prompt": "Bài 3. Đoạn đường thứ nhất dài 75 m, đoạn đường thứ hai ngắn hơn đoạn đường thứ nhất 9 m. Hỏi đoạn đường thứ hai dài bao nhiêu mét?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Thư viện nhận về tất cả số quyển là: 325 + 240 = 565 (quyển). Đáp số: 565 quyển."
+          "sampleAnswer": "Bài giải. Đoạn đường thứ hai dài là: 75 – 9 = 66 (m). Đáp số: 66 m."
         },
         {
           "id": 4,
           "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Có 40 chiếc bút sáp màu chia đều vào 5 hộp. Hỏi mỗi hộp có mấy chiếc bút sáp?",
-          "lines": [],
+          "prompt": "Bài 4. Số?",
+          "lines": [
+            "a) 5 dm = [[BOX]] cm",
+            "b) 60 cm = [[BOX]] dm",
+            "c) 5 dm + 25 cm = [[BOX]] cm",
+            "d) 45 cm – 1 dm = [[BOX]] cm"
+          ],
           "options": [],
           "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Mỗi hộp có số chiếc bút sáp là: 40 : 5 = 8 (chiếc bút). Đáp số: 8 chiếc bút."
-        }
-      ]
-    },
-    {
-      "id": "toan-18",
-      "num": 18,
-      "title": "Đề số 18",
-      "part1": [
-        {
-          "id": 1,
-          "label": "Câu 1",
-          "prompt": "Câu 1. 2 × 8 = .....",
-          "lines": [],
-          "options": [
-            "A. 10",
-            "B. 14",
-            "C. 16",
-            "D. 18"
-          ],
-          "images": [],
           "hasGrid": false,
           "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 2 × 8 = 16."
-        },
-        {
-          "id": 2,
-          "label": "Câu 2",
-          "prompt": "Câu 2. 15 : 5 = .....",
-          "lines": [],
-          "options": [
-            "A. 2",
-            "B. 3",
-            "C. 4",
-            "D. 5"
+          "kind": "fill",
+          "answer": [
+            "50",
+            "6",
+            "75",
+            "35"
           ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 15 : 5 = 3."
-        },
-        {
-          "id": 3,
-          "label": "Câu 3",
-          "prompt": "Câu 3. Viết số thích hợp: 600 + 20 + 9 = .....",
-          "lines": [],
-          "options": [
-            "A. 692",
-            "B. 629",
-            "C. 269",
-            "D. 926"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 629."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. 500 m + 500 m = ..... km.",
-          "lines": [],
-          "options": [
-            "A. 1000",
-            "B. 100",
-            "C. 10",
-            "D. 1"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "D",
-          "sampleAnswer": "Đáp án D. 500 m + 500 m = 1000 m = 1 km."
+          "sampleAnswer": "a) 5 dm = 50 cm; b) 60 cm = 6 dm; c) 5 dm + 25 cm = 50 cm + 25 cm = 75 cm; d) 45 cm – 1 dm = 45 cm – 10 cm = 35 cm."
         },
         {
           "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Có 12 cái bánh xếp đều vào 2 đĩa. Mỗi đĩa có mấy cái bánh?",
-          "lines": [],
-          "options": [
-            "A. 5 cái",
-            "B. 6 cái",
-            "C. 7 cái",
-            "D. 10 cái"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 12 : 2 = 6 (cái)."
-        },
-        {
-          "id": 6,
-          "label": "Câu 6",
-          "prompt": "Câu 6. Số thích hợp điền vào ô trống: 2 × [[BOX]] = 12 là:",
-          "lines": [],
-          "options": [
-            "A. 4",
-            "B. 5",
-            "C. 6",
-            "D. 10"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 12 : 2 = 6."
-        }
-      ],
-      "part2": [
-        {
-          "id": 1,
-          "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
-          "lines": [
-            "a) 341 + 438  b) 956 – 423  c) 527 + 248  d) 872 – 346"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 341 + 438",
-            "b) 956 – 423",
-            "c) 527 + 248",
-            "d) 872 – 346"
-          ],
-          "isExpression": false,
-          "answer": [
-            "779",
-            "533",
-            "775",
-            "526"
-          ],
-          "sampleAnswer": "a) 341 + 438 = 779 ;  b) 956 – 423 = 533 ;  c) 527 + 248 = 775 ;  d) 872 – 346 = 526"
-        },
-        {
-          "id": 2,
-          "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 5 × 6  b) 18 : 2  c) 45 : 5"
-          ],
-          "options": [],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 5 × 6",
-            "b) 18 : 2",
-            "c) 45 : 5"
-          ],
-          "isExpression": false,
-          "answer": [
-            "30",
-            "9",
-            "9"
-          ],
-          "sampleAnswer": "a) 5 × 6 = 30 ;  b) 18 : 2 = 9 ;  c) 45 : 5 = 9"
-        },
-        {
-          "id": 3,
-          "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Quãng đường từ nhà đến trường dài 650 m, Mỡ đã đi được 230 m. Hỏi Mỡ còn phải đi bao nhiêu mét nữa mới tới trường?",
+          "label": "Bài 5",
+          "prompt": "Bài 5. Bác thợ mộc cưa một khúc gỗ thành 6 đoạn. Mỗi lần cưa mất 5 phút. Hỏi bác cưa xong khúc gỗ hết bao nhiêu phút?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Mỡ còn phải đi số mét là: 650 – 230 = 420 (m). Đáp số: 420 m."
-        },
-        {
-          "id": 4,
-          "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Từ ba chữ số 2, 5, 9, lập số lớn nhất và số bé nhất có ba chữ số khác nhau rồi tính hiệu của hai số đó.",
-          "lines": [],
-          "options": [],
-          "images": [],
-          "hasGrid": true,
-          "table": null,
-          "kind": "word-problem",
-          "sampleAnswer": "Số lớn nhất: 952; số bé nhất: 259. Hiệu là: 952 – 259 = 693."
+          "sampleAnswer": "Phân tích: cưa 1 lần được 2 đoạn, cưa 2 lần được 3 đoạn, … Số lần cưa luôn ít hơn số đoạn 1. Số lần cưa: 6 – 1 = 5 (lần). Thời gian: 5 + 5 + 5 + 5 + 5 = 25 (phút). Đáp số: 25 phút."
         }
       ]
     },
@@ -5741,119 +6760,121 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Câu 1",
-          "prompt": "Câu 1. 5 × 3 = .....",
+          "prompt": "Câu 1. Đồng hồ dưới đây chỉ:",
           "lines": [],
           "options": [
-            "A. 8",
-            "B. 10",
-            "C. 15",
-            "D. 20"
+            "A. 7 giờ 30 phút",
+            "B. 7 giờ",
+            "C. 8 giờ 30 phút",
+            "D. 6 giờ 35 phút"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/clock_7_30.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 5 × 3 = 15."
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Kim ngắn (kim giờ) chỉ giữa số 7 và số 8, kim dài (kim phút) chỉ số 6 nên đồng hồ chỉ 7 giờ 30 phút."
         },
         {
           "id": 2,
           "label": "Câu 2",
-          "prompt": "Câu 2. 10 : 2 = .....",
+          "prompt": "Câu 2. Tổng của 28 và 17 là:",
           "lines": [],
           "options": [
-            "A. 2",
-            "B. 5",
-            "C. 8",
-            "D. 12"
+            "A. 55",
+            "B. 45",
+            "C. 11",
+            "D. 35"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 10 : 2 = 5."
+          "sampleAnswer": "Đáp án B. 28 + 17 = 45."
         },
         {
           "id": 3,
           "label": "Câu 3",
-          "prompt": "Câu 3. Trong số 743, chữ số 7 có giá trị là:",
+          "prompt": "Câu 3. Thùng sách nặng 20 kg, túi đường nhẹ hơn thùng sách 9 kg. Túi đường nặng:",
           "lines": [],
           "options": [
-            "A. 7",
-            "B. 70",
-            "C. 700",
-            "D. 74"
-          ],
-          "images": [],
-          "hasGrid": false,
-          "table": null,
-          "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. Chữ số 7 ở hàng trăm nên có giá trị là 700."
-        },
-        {
-          "id": 4,
-          "label": "Câu 4",
-          "prompt": "Câu 4. Phép tính 420 + 350 có kết quả là:",
-          "lines": [],
-          "options": [
-            "A. 770",
-            "B. 760",
-            "C. 870",
-            "D. 750"
+            "A. 11 kg",
+            "B. 9 kg",
+            "C. 29 kg",
+            "D. 12 kg"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "A",
-          "sampleAnswer": "Đáp án A. 420 + 350 = 770."
+          "sampleAnswer": "Đáp án A. 20 – 9 = 11 (kg)."
         },
         {
-          "id": 5,
-          "label": "Câu 5",
-          "prompt": "Câu 5. Một bàn tay có 5 ngón tay. Hai bàn tay có tất cả mấy ngón tay?",
+          "id": 4,
+          "label": "Câu 4",
+          "prompt": "Câu 4. Số thích hợp điền vào ô trống: [[BOX]] – 37 = 37",
           "lines": [],
           "options": [
-            "A. 7 ngón",
-            "B. 10 ngón",
-            "C. 15 ngón",
-            "D. 20 ngón"
+            "A. 64",
+            "B. 74",
+            "C. 75",
+            "D. 37"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 5 × 2 = 10 (ngón tay)."
+          "sampleAnswer": "Đáp án B. Số bị trừ = hiệu + số trừ: 37 + 37 = 74."
+        },
+        {
+          "id": 5,
+          "label": "Câu 5",
+          "prompt": "Câu 5. Số gồm 8 chục và 9 đơn vị viết là:",
+          "lines": [],
+          "options": [
+            "A. 809",
+            "B. 89",
+            "C. 17",
+            "D. 98"
+          ],
+          "images": [],
+          "hasGrid": false,
+          "table": null,
+          "kind": "mcq",
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. 8 chục và 9 đơn vị là 89."
         },
         {
           "id": 6,
           "label": "Câu 6",
-          "prompt": "Câu 6. Số tròn trăm lớn hơn 400 và bé hơn 600 là:",
+          "prompt": "Câu 6. Số lẻ lớn nhất có hai chữ số là:",
           "lines": [],
           "options": [
-            "A. 300",
-            "B. 450",
-            "C. 500",
-            "D. 700"
+            "A. 97",
+            "B. 89",
+            "C. 99",
+            "D. 98"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "C",
-          "sampleAnswer": "Đáp án C. Số tròn trăm nằm giữa 400 và 600 là 500."
+          "sampleAnswer": "Đáp án C. 99 là số lẻ và là số lớn nhất có hai chữ số."
         }
       ],
       "part2": [
         {
           "id": 1,
           "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
           "lines": [
-            "a) 218 + 561  b) 794 – 462  c) 456 + 327  d) 863 – 529"
+            "a) 27 + 47  b) 29 + 33  c) 81 – 68  d) 100 – 54"
           ],
           "options": [],
           "images": [],
@@ -5861,68 +6882,88 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 218 + 561",
-            "b) 794 – 462",
-            "c) 456 + 327",
-            "d) 863 – 529"
+            "a) 27 + 47",
+            "b) 29 + 33",
+            "c) 81 – 68",
+            "d) 100 – 54"
           ],
           "isExpression": false,
           "answer": [
-            "779",
-            "332",
-            "783",
-            "334"
+            "74",
+            "62",
+            "13",
+            "46"
           ],
-          "sampleAnswer": "a) 218 + 561 = 779 ;  b) 794 – 462 = 332 ;  c) 456 + 327 = 783 ;  d) 863 – 529 = 334"
+          "sampleAnswer": "a) 27 + 47 = 74; b) 29 + 33 = 62; c) 81 – 68 = 13; d) 100 – 54 = 46"
         },
         {
           "id": 2,
           "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
-          "lines": [
-            "a) 2 × 9  b) 25 : 5  c) 5 × 10"
-          ],
+          "prompt": "Bài 2. Số? (18 → + 22 → Ô 1 → - 16 → Ô 2 → + 7 → Ô 3)",
+          "lines": [],
           "options": [],
-          "images": [],
+          "images": [
+            "assets/exams/toan/flow_d19.svg"
+          ],
           "hasGrid": false,
           "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 2 × 9",
-            "b) 25 : 5",
-            "c) 5 × 10"
+          "kind": "flow-fill",
+          "slotLabels": [
+            "Ô 1 (18 + 22)",
+            "Ô 2 (- 16)",
+            "Ô 3 (+ 7)"
           ],
-          "isExpression": false,
           "answer": [
-            "18",
-            "5",
-            "50"
+            "40",
+            "24",
+            "31"
           ],
-          "sampleAnswer": "a) 2 × 9 = 18 ;  b) 25 : 5 = 5 ;  c) 5 × 10 = 50"
+          "sampleAnswer": "18 + 22 = 40; 40 - 16 = 24; 24 + 7 = 31. Các số cần điền: 40, 24, 31."
         },
         {
           "id": 3,
           "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Đàn gà có 215 con gà mái và 134 con gà trống. Hỏi đàn gà có tất cả bao nhiêu con?",
+          "prompt": "Bài 3. Mai có 66 viên bi, Lan có 15 viên bi. Hỏi cả hai bạn có bao nhiêu viên bi?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Đàn gà có tất cả số con là: 215 + 134 = 349 (con gà). Đáp số: 349 con gà."
+          "sampleAnswer": "Bài giải. Cả hai bạn có số viên bi là: 66 + 15 = 81 (viên bi). Đáp số: 81 viên bi."
         },
         {
           "id": 4,
           "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Có 16 lít mật ong rót đều vào 2 can. Hỏi mỗi can có mấy lít mật ong?",
+          "prompt": "Bài 4. Quan sát hình rồi trả lời câu hỏi:",
+          "lines": [
+            "a) Hình thứ nhất có [[BOX]] hình tứ giác.",
+            "b) Hình thứ hai có [[BOX]] hình tam giác."
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/quad3_and_tri2.svg"
+          ],
+          "hasGrid": false,
+          "table": null,
+          "kind": "fill",
+          "answer": [
+            "6",
+            "3"
+          ],
+          "sampleAnswer": "a) Hình thứ nhất có 3 tứ giác đơn, 2 tứ giác ghép đôi, 1 tứ giác ghép ba: 3 + 2 + 1 = 6 hình tứ giác. b) Hình thứ hai có 2 tam giác đơn và 1 tam giác ghép đôi: 3 hình tam giác."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Có bao nhiêu số có hai chữ số mà tổng hai chữ số của số đó bằng 7? Viết các số đó.",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Mỗi can có số lít mật ong là: 16 : 2 = 8 (lít mật ong). Đáp số: 8 lít mật ong."
+          "sampleAnswer": "Chữ số hàng chục có thể là 1, 2, …, 7. Ta được các số: 16, 25, 34, 43, 52, 61, 70. Có 7 số."
         }
       ]
     },
@@ -5934,119 +6975,125 @@ window.EXAMS_DATA = {
         {
           "id": 1,
           "label": "Câu 1",
-          "prompt": "Câu 1. 5 × 10 = .....",
+          "prompt": "Câu 1. Số thích hợp điền vào ô trống: [[BOX]] + 46 = 92",
           "lines": [],
           "options": [
-            "A. 15",
-            "B. 45",
-            "C. 50",
-            "D. 55"
+            "A. 56",
+            "B. 138",
+            "C. 47",
+            "D. 46"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 5 × 10 = 50."
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Số hạng = tổng – số hạng kia: 92 – 46 = 46."
         },
         {
           "id": 2,
           "label": "Câu 2",
-          "prompt": "Câu 2. 50 : 5 = .....",
+          "prompt": "Câu 2. Độ dài đường gấp khúc ABCD là:",
           "lines": [],
           "options": [
-            "A. 5",
-            "B. 10",
-            "C. 15",
-            "D. 25"
+            "A. 30 cm",
+            "B. 20 cm",
+            "C. 21 cm",
+            "D. 15 cm"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/poly_3_8_7_5.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 50 : 5 = 10."
+          "sampleAnswer": "Đáp án B. 8 + 7 + 5 = 20 (cm)."
         },
         {
           "id": 3,
           "label": "Câu 3",
-          "prompt": "Câu 3. Số chín trăm linh tư viết là:",
+          "prompt": "Câu 3. Trong hình bên, ba điểm thẳng hàng là:",
           "lines": [],
           "options": [
-            "A. 940",
-            "B. 904",
-            "C. 409",
-            "D. 914"
+            "A. A, B, C",
+            "B. A, B, D",
+            "C. B, D, E",
+            "D. A, C, E"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/pts_abcde.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "B",
-          "sampleAnswer": "Đáp án B. 9 trăm, 0 chục, 4 đơn vị → 904."
+          "answer": "A",
+          "sampleAnswer": "Đáp án A. Ba điểm A, B, C cùng nằm trên một đường thẳng."
         },
         {
           "id": 4,
           "label": "Câu 4",
-          "prompt": "Câu 4. 860 – 240 = .....",
+          "prompt": "Câu 4. Số tròn chục lớn nhất có hai chữ số là:",
           "lines": [],
           "options": [
-            "A. 520",
-            "B. 620",
-            "C. 640",
-            "D. 600"
+            "A. 99",
+            "B. 90",
+            "C. 80",
+            "D. 100"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
           "answer": "B",
-          "sampleAnswer": "Đáp án B. 860 – 240 = 620."
+          "sampleAnswer": "Đáp án B. Các số tròn chục có hai chữ số: 10, 20, …, 90."
         },
         {
           "id": 5,
           "label": "Câu 5",
-          "prompt": "Câu 5. Một đôi đũa có 2 chiếc đũa. 6 đôi đũa có tất cả mấy chiếc đũa?",
+          "prompt": "Câu 5. Hôm nay là thứ Năm ngày 15 tháng 12. Thứ Năm tuần sau là ngày:",
           "lines": [],
           "options": [
-            "A. 8 chiếc",
-            "B. 10 chiếc",
-            "C. 12 chiếc",
-            "D. 14 chiếc"
+            "A. ngày 16",
+            "B. ngày 22",
+            "C. ngày 23",
+            "D. ngày 21"
           ],
           "images": [],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 2 × 6 = 12 (chiếc)."
+          "answer": "B",
+          "sampleAnswer": "Đáp án B. Một tuần có 7 ngày: 15 + 7 = 22."
         },
         {
           "id": 6,
           "label": "Câu 6",
-          "prompt": "Câu 6. 25 cm + 75 cm = ..... m. Số thích hợp điền là:",
+          "prompt": "Câu 6. Đồng hồ dưới đây chỉ:",
           "lines": [],
           "options": [
-            "A. 100",
-            "B. 10",
-            "C. 1",
-            "D. 50"
+            "A. 7 giờ",
+            "B. 6 giờ 35 phút",
+            "C. 8 giờ 30 phút",
+            "D. 7 giờ 30 phút"
           ],
-          "images": [],
+          "images": [
+            "assets/exams/toan/clock_7_30.svg"
+          ],
           "hasGrid": false,
           "table": null,
           "kind": "mcq",
-          "answer": "C",
-          "sampleAnswer": "Đáp án C. 25 cm + 75 cm = 100 cm = 1 m."
+          "answer": "D",
+          "sampleAnswer": "Đáp án D. Kim ngắn (kim giờ) chỉ giữa số 7 và số 8, kim dài (kim phút) chỉ số 6 nên đồng hồ chỉ 7 giờ 30 phút."
         }
       ],
       "part2": [
         {
           "id": 1,
           "label": "Bài 1",
-          "prompt": "Bài 1 (2 điểm). Đặt tính rồi tính:",
+          "prompt": "Bài 1. Đặt tính rồi tính:",
           "lines": [
-            "a) 354 + 425  b) 986 – 543  c) 475 + 218  d) 835 – 419"
+            "a) 25 + 39  b) 39 + 5  c) 60 – 32  d) 72 – 8"
           ],
           "options": [],
           "images": [],
@@ -6054,68 +7101,83 @@ window.EXAMS_DATA = {
           "table": null,
           "kind": "compute",
           "subItems": [
-            "a) 354 + 425",
-            "b) 986 – 543",
-            "c) 475 + 218",
-            "d) 835 – 419"
+            "a) 25 + 39",
+            "b) 39 + 5",
+            "c) 60 – 32",
+            "d) 72 – 8"
           ],
           "isExpression": false,
           "answer": [
-            "779",
-            "443",
-            "693",
-            "416"
+            "64",
+            "44",
+            "28",
+            "64"
           ],
-          "sampleAnswer": "a) 354 + 425 = 779 ;  b) 986 – 543 = 443 ;  c) 475 + 218 = 693 ;  d) 835 – 419 = 416"
+          "sampleAnswer": "a) 25 + 39 = 64; b) 39 + 5 = 44; c) 60 – 32 = 28; d) 72 – 8 = 64"
         },
         {
           "id": 2,
           "label": "Bài 2",
-          "prompt": "Bài 2 (1,5 điểm). Tính nhẩm hoặc tính giá trị:",
+          "prompt": "Bài 2. Điền dấu >, <, = thích hợp vào ô trống:",
           "lines": [
-            "a) 2 × 4  b) 30 : 5  c) 5 × 8"
+            "a) 38 – 33 [[BOX]] 5",
+            "b) 57 – 47 [[BOX]] 10",
+            "c) 83 – 69 [[BOX]] 14",
+            "d) 91 – 24 [[BOX]] 66"
           ],
           "options": [],
           "images": [],
           "hasGrid": false,
           "table": null,
-          "kind": "compute",
-          "subItems": [
-            "a) 2 × 4",
-            "b) 30 : 5",
-            "c) 5 × 8"
-          ],
-          "isExpression": false,
+          "kind": "fill",
           "answer": [
-            "8",
-            "6",
-            "40"
+            "=",
+            "=",
+            "=",
+            ">"
           ],
-          "sampleAnswer": "a) 2 × 4 = 8 ;  b) 30 : 5 = 6 ;  c) 5 × 8 = 40"
+          "sampleAnswer": "a) 38 – 33 = 5 nên điền dấu =; b) 57 – 47 = 10 nên điền dấu =; c) 83 – 69 = 14 nên điền dấu =; d) 91 – 24 = 67 nên điền dấu >"
         },
         {
           "id": 3,
           "label": "Bài 3",
-          "prompt": "Bài 3 (1,5 điểm). Kho có 580 kg thóc, đã xuất đi 250 kg thóc. Hỏi trong kho còn lại bao nhiêu ki-lô-gam thóc?",
+          "prompt": "Bài 3. Trường em có 32 bạn học bơi, trong đó có 15 bạn đã biết bơi. Hỏi còn bao nhiêu bạn chưa biết bơi?",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Trong kho còn lại số ki-lô-gam thóc là: 580 – 250 = 330 (kg thóc). Đáp số: 330 kg thóc."
+          "sampleAnswer": "Bài giải. Số bạn chưa biết bơi là: 32 – 15 = 17 (bạn). Đáp số: 17 bạn."
         },
         {
           "id": 4,
           "label": "Bài 4",
-          "prompt": "Bài 4 (1 điểm). Tính độ dài đường gấp khúc ABCD có độ dài các đoạn thẳng lần lượt là 24 dm, 36 dm và 40 dm.",
+          "prompt": "Bài 4. Buổi sáng, Ngọc đến trường lúc đồng hồ chỉ như hình dưới đây.",
+          "lines": [
+            "a) Bạn ấy đến trường lúc mấy giờ?",
+            "b) Sau đó 1 giờ, đồng hồ chỉ mấy giờ?"
+          ],
+          "options": [],
+          "images": [
+            "assets/exams/toan/clock_6_15.svg"
+          ],
+          "hasGrid": true,
+          "table": null,
+          "kind": "word-problem",
+          "sampleAnswer": "a) Đồng hồ chỉ 6 giờ 15 phút. b) Sau đó 1 giờ là 7 giờ 15 phút."
+        },
+        {
+          "id": 5,
+          "label": "Bài 5",
+          "prompt": "Bài 5. Tìm các số tròn chục, biết rằng khi cộng số đó với 10 thì được kết quả lớn hơn 32 và bé hơn 52.",
           "lines": [],
           "options": [],
           "images": [],
           "hasGrid": true,
           "table": null,
           "kind": "word-problem",
-          "sampleAnswer": "Độ dài đường gấp khúc ABCD là: 24 + 36 + 40 = 100 (dm). Đáp số: 100 dm."
+          "sampleAnswer": "Thử các số tròn chục: 30 + 10 = 40; 40 + 10 = 50. Vậy các số cần tìm là 30 hoặc 40."
         }
       ]
     }

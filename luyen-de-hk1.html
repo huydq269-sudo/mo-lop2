@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bé Mỡ Lớp 2 - Luyện Đề Toán &amp; Tiếng Việt (40 Đề)</title>
+  <title>Bé Mỡ Lớp 2 - Luyện Đề Toán &amp; Tiếng Việt (43 Đề)</title>
   <link rel="manifest" href="manifest.json" />
   <meta name="theme-color" content="#EC4899" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/core.css?v=1.0" />
+  <link rel="stylesheet" href="assets/core.css?v=1.1" />
   <style>
     :root {
       --bg: #FFF5F8;
@@ -1697,7 +1697,7 @@
         <span class="brand-badge" style="background:linear-gradient(135deg,#EC4899,#8B5CF6)">LỚP 2</span>
         <div>
           <h1>Luyện Đề Lớp 2</h1>
-          <p>20 Đề Tiếng Việt + 20 Đề Toán</p>
+          <p>23 Đề Tiếng Việt + 20 Đề Toán</p>
         </div>
       </div>
 
@@ -1713,7 +1713,7 @@
         <input id="student-class" type="text" placeholder="Lớp" class="input-class" aria-label="Lớp" />
       </div>
       <div class="pill-info" title="Số đề đã có bài làm">
-        <span id="overall-progress">0 / 40 đề</span>
+        <span id="overall-progress">0 / 43 đề</span>
       </div>
       <div class="pill-info" title="Đồng hồ làm bài theo từng đề (40 phút đếm ngược hoặc đếm lên)">
         <span id="timer-display">40:00</span>
@@ -1739,7 +1739,7 @@
   <div class="main-layout">
     <aside id="sidebar" class="sidebar">
       <div class="sidebar-head">
-        <h2 id="sidebar-title">20 Đề Tiếng Việt</h2>
+        <h2 id="sidebar-title">23 Đề Tiếng Việt</h2>
         <div class="overall-bar-wrap">
           <div id="subject-bar" class="overall-bar" style="width: 0%"></div>
         </div>
@@ -1806,13 +1806,13 @@
     <canvas id="math-scratch-canvas" class="scratch-canvas"></canvas>
   </div>
 
-  <script src="assets/v3/media/manifest-media.js?v=1.0"></script>
+  <script src="assets/v3/media/manifest-media.js?v=1.1"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" crossorigin="anonymous"></script>
-  <script src="assets/core.js?v=1.0"></script>
+  <script src="assets/core.js?v=1.1"></script>
   <script src="https://cdn.jsdelivr.net/npm/diff@7.0.0/dist/diff.min.js" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" crossorigin="anonymous"></script>
-  <script src="read-aloud-data.js?v=1.0"></script>
-  <script src="exams-data.js?v=1.0"></script>
+  <script src="read-aloud-data.js?v=1.1"></script>
+  <script src="exams-data.js?v=1.1"></script>
   <script>
     'use strict';
 
@@ -2063,7 +2063,8 @@
             className: isBox ? 'inline-box' : ('inline-dots' + (forceWide || tok.length > 10 ? ' wide' : '')),
             placeholder: isBox ? '?' : 'Gõ vào đây...'
           };
-          if (subj === 'toan' && (isBox || !/dư|viết/i.test(text))) {
+          const isCmpBox = /\d\s*\[\[BOX\]\]\s*\d/.test(text) || /dấu|>|<|=/i.test(text);
+          if (subj === 'toan' && !isCmpBox && (isBox || !/dư|viết/i.test(text))) {
             inpProps.inputMode = 'decimal';
           }
           const inp = el('input', inpProps);
@@ -3114,7 +3115,7 @@
 
       // Part I
       const sec1 = el('section', { className: 'section-card' });
-      sec1.append(el('h3', { className: 'section-title', text: 'PHẦN I. TRẮC NGHIỆM (4 điểm)' }));
+      sec1.append(el('h3', { className: 'section-title', text: 'PHẦN I. TRẮC NGHIỆM (3 điểm)' }));
 
       for (const q of exam.part1) {
         const qCard = el('div', { className: 'q-card' });
@@ -3148,7 +3149,7 @@
 
       // Part II
       const sec2 = el('section', { className: 'section-card' });
-      sec2.append(el('h3', { className: 'section-title', text: 'PHẦN II. TỰ LUẬN (6 điểm)' }));
+      sec2.append(el('h3', { className: 'section-title', text: 'PHẦN II. TỰ LUẬN (7 điểm)' }));
 
       for (const q of exam.part2) {
         const qCard = el('div', { className: 'q-card' });

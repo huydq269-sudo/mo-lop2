@@ -1,19 +1,19 @@
-const CACHE_NAME = 'mo-lop2-v1.0';
+const CACHE_NAME = 'mo-lop2-v1.1';
 const SHELL_ASSETS = [
   './',
   './index.html',
   './luyen-de-hk1.html',
   './b_t_p_l_i_luy_n_g_10_ng_n.html',
-  './styles.css?v=1.0',
-  './assets/core.css?v=1.0',
-  './assets/core.js?v=1.0',
-  './assets/v3/media/manifest-media.js?v=1.0',
-  './config.js?v=1.0',
-  './data.js?v=1.0',
-  './ioe-parent-guide.js?v=1.0',
-  './app.js?v=1.0',
-  './read-aloud-data.js?v=1.0',
-  './exams-data.js?v=1.0',
+  './styles.css?v=1.1',
+  './assets/core.css?v=1.1',
+  './assets/core.js?v=1.1',
+  './assets/v3/media/manifest-media.js?v=1.1',
+  './config.js?v=1.1',
+  './data.js?v=1.1',
+  './ioe-parent-guide.js?v=1.1',
+  './app.js?v=1.1',
+  './read-aloud-data.js?v=1.1',
+  './exams-data.js?v=1.1',
   './manifest.json'
 ];
 
@@ -34,7 +34,7 @@ self.addEventListener('activate', event => {
 });
 
 function isMediaAsset(pathname) {
-  return /\.(webp|png|jpg|jpeg|mp3|mp4)$/i.test(pathname);
+  return /\.(webp|png|jpg|jpeg|svg|mp3|mp4)$/i.test(pathname);
 }
 
 self.addEventListener('fetch', event => {
