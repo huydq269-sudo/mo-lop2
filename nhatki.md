@@ -58,3 +58,8 @@
   - Toán Đề 12 & Đề 16: tải đủ SVG sơ đồ mũi tên, tam giác, 3 điểm thẳng hàng, đồng hồ `7:15`; chấm đúng `3/3 ý` `flow-fill`.
   - Mobile (`mob-en`, `mob-hk1`, `mob-typing`): không tràn ngang (`overflowX === False`), không ảnh lỗi (`brokenImgs === []`).
   - `CONSOLE_ERRORS: []`, `HTTP_ERRORS: []`.
+
+## 5. Rà soát 4 chốt kỹ thuật cuối (`15/12/2026`)
+- Đã thêm `Mỡ/` vào `D:\Phong\.gitignore` để tách an toàn kho Git lồng nhau mà không chạm vào code của `D:\Phong`.
+- Đã bổ sung `*.pdf`, `*.py`, `*.docx` vào `.gitignore` của `mo-lop2` và dùng `git rm --cached` gỡ 2 file `.pdf` gốc khỏi GitHub công khai (vẫn giữ bản gốc trên ổ đĩa).
+- Kiểm tra `node --check` đạt `0` lỗi trên tất cả `9` tệp `.js`; xác nhận toàn bộ 5 key `localStorage` dùng tiền tố riêng `mo_` (`mo_hub_v3_state`, `mo_en_grade2_v1`, `mo_en_grade2_mock_draft_v1`, `mo_lop2_exams_v1`, `mo_tap_go_v1`).
