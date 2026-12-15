@@ -1,0 +1,1411 @@
+/* Shared V2 & V3 Cross-App Navigation, Coins, Missions, Shop, Boss HUD & Modals */
+.hub-v2-ribbon {
+  position: sticky;
+  top: 0;
+  z-index: 35;
+  width: 100%;
+  background: linear-gradient(90deg, #FFE4F0 0%, #FFF4FA 58%, #FFF9E6 100%);
+  border-bottom: 1.5px solid #F7B8D4;
+  padding: 5px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hub-v2-ribbon ~ .topbar,
+.hub-v2-ribbon ~ .app-shell .topbar {
+  position: relative;
+  top: auto;
+}
+
+.hub-v2-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+
+.hub-nav-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.hub-ico {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.hub-ico-sm {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.hub-ico-lg {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.hub-rank-ico {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.hub-nav-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1.5px solid #F4B8D4;
+  border-bottom-width: 3px;
+  background: #FFFFFF;
+  color: #1A3550;
+  font-family: "Baloo 2", "Nunito", "Be Vietnam Pro", system-ui, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 120ms ease, border-color 120ms ease, transform 100ms ease;
+}
+
+.hub-nav-pill:hover {
+  background: #EAF4FE;
+  border-color: #7CBDE5;
+  transform: translateY(-1px);
+}
+
+.hub-nav-pill:active {
+  transform: translateY(1px);
+  border-bottom-width: 1.5px;
+}
+
+.hub-nav-pill.active {
+  background: linear-gradient(180deg, #FFE47A 0%, #FFCA3A 100%);
+  border-color: #C98A00;
+  color: #16324F;
+  font-weight: 800;
+}
+
+.hub-v2-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.hub-coins-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #FFF7D6;
+  border: 1.5px solid #E2A914;
+  color: #7C4D00;
+  font-size: 0.78rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* V3 Profile + Streak Pill */
+.hub-profile-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px 2px 3px;
+  border-radius: 999px;
+  border: 1.5px solid #93C5FD;
+  background: #FFFFFF;
+  color: #1A3550;
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+  font-size: 0.76rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.hub-profile-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.16);
+}
+
+.hub-avatar-ring {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--rank-ring, #60A5FA);
+  box-shadow: 0 0 0 2px rgba(255, 202, 58, 0.35);
+  background: #E0F2FE;
+  flex-shrink: 0;
+}
+
+.hub-streak-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: #C2410C;
+  font-weight: 800;
+}
+
+/* V3 Shop Button */
+.hub-shop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1.5px solid #D97706;
+  border-bottom-width: 3px;
+  background: linear-gradient(180deg, #FDE047 0%, #F59E0B 100%);
+  color: #451A03;
+  font-family: "Baloo 2", "Nunito", "Be Vietnam Pro", system-ui, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.38);
+  animation: hubShopGlow 2.4s ease-in-out infinite;
+}
+
+.hub-shop-btn:hover {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+}
+
+.hub-shop-btn:active {
+  transform: translateY(1px);
+  border-bottom-width: 1.5px;
+}
+
+@keyframes hubShopGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.32); }
+  50% { box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.12); }
+}
+
+.hub-backup-wrap {
+  position: relative;
+}
+
+.hub-backup-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid #9ECAE8;
+  background: #FFFFFF;
+  color: #1A3550;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.hub-backup-btn:hover {
+  background: #EFF7FF;
+}
+
+.hub-backup-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  min-width: 225px;
+  background: #FFFFFF;
+  border: 1.5px solid #8ECAE6;
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 12px 28px rgba(22, 50, 79, 0.18);
+  display: grid;
+  gap: 4px;
+  z-index: 95;
+}
+
+.hub-backup-menu button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #1A3550;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hub-backup-menu button:hover {
+  background: #EFF7FF;
+}
+
+.hub-v2-toast {
+  position: fixed;
+  bottom: 18px;
+  left: 18px;
+  z-index: 140;
+  background: #16324F;
+  color: #FFFFFF;
+  padding: 9px 15px;
+  border-radius: 12px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.28);
+  pointer-events: none;
+}
+
+/* Inline sizing inside typing app slim header (must fit 1366x768 single screen) */
+.hub-v2-inline .hub-nav-pill {
+  padding: 0 7px;
+  height: 29px;
+  font-size: 0.72rem;
+  border-bottom-width: 2px;
+}
+.hub-v2-inline .hub-ico {
+  width: 15px;
+  height: 15px;
+}
+.hub-v2-inline .hub-ico-sm {
+  width: 13px;
+  height: 13px;
+}
+.hub-v2-inline .hub-rank-ico {
+  width: 18px;
+  height: 18px;
+}
+.hub-v2-inline .hub-coins-badge,
+.hub-v2-inline .hub-backup-btn,
+.hub-v2-inline .hub-shop-btn {
+  padding: 0 7px;
+  height: 29px;
+  font-size: 0.72rem;
+}
+.hub-v2-inline .hub-profile-btn {
+  height: 29px;
+  padding: 1px 7px 1px 2px;
+  font-size: 0.72rem;
+}
+.hub-v2-inline .hub-avatar-ring {
+  width: 21px;
+  height: 21px;
+}
+
+/* Floating Combo Badge */
+.hub-v3-combo {
+  position: fixed;
+  top: 76px;
+  right: 22px;
+  z-index: 125;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #F97316 0%, #EF4444 100%);
+  color: #FFFFFF;
+  font-family: "Baloo 2", "Be Vietnam Pro", sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.35);
+  pointer-events: none;
+  animation: hubComboPop 1.2s ease forwards;
+}
+
+@keyframes hubComboPop {
+  0% { opacity: 0; transform: scale(0.6) translateY(10px); }
+  18% { opacity: 1; transform: scale(1.12) translateY(0); }
+  80% { opacity: 1; transform: scale(1) translateY(0); }
+  100% { opacity: 0; transform: scale(0.92) translateY(-10px); }
+}
+
+/* ==================== V3 MODALS & CUTSCENES ==================== */
+.hub-v3-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 115;
+  background: rgba(15, 23, 42, 0.62);
+  backdrop-filter: blur(3px);
+  display: grid;
+  place-items: center;
+  padding: 14px;
+}
+
+.hub-v3-backdrop[hidden] {
+  display: none !important;
+}
+
+.hub-v3-dialog {
+  width: min(860px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #FFFFFF;
+  border: 2.5px solid #93C5FD;
+  border-radius: 24px;
+  box-shadow: 0 24px 56px rgba(15, 23, 42, 0.35);
+  padding: 18px 20px;
+  font-family: "Nunito", "Be Vietnam Pro", system-ui, sans-serif;
+  color: #16324F;
+  display: grid;
+  gap: 14px;
+}
+
+.hub-v3-dialog.hub-arcade {
+  background: linear-gradient(165deg, #0F172A 0%, #1E1B4B 52%, #172554 100%);
+  border: 2.5px solid #60A5FA;
+  color: #F8FAFC;
+  box-shadow: 0 28px 72px rgba(2, 6, 23, 0.72), 0 0 0 1px rgba(147, 197, 253, 0.25) inset;
+}
+
+.hub-v3-dialog.hub-shop-dialog {
+  padding: 13px 16px;
+  gap: 9px;
+}
+
+.hub-arcade-banner {
+  border-radius: 16px;
+  border: 2px solid rgba(250, 204, 21, 0.45);
+  padding: 9px 14px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+.hub-banner-kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #FDE047;
+  text-transform: uppercase;
+}
+
+.hub-arcade-banner h2 {
+  margin: 2px 0 0;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.hub-banner-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hub-arcade-coin-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #FEF08A 0%, #F59E0B 100%);
+  border: 2px solid #B45309;
+  color: #451A03;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+}
+
+.hub-v3-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1.5px solid #E2EEF8;
+  padding-bottom: 10px;
+}
+
+.hub-arcade .hub-v3-dialog-head {
+  border-bottom-color: rgba(148, 163, 184, 0.28);
+}
+
+.hub-v3-dialog-head h2 {
+  margin: 0;
+  font-family: "Baloo 2", "Be Vietnam Pro", sans-serif;
+  font-size: 1.32rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hub-v3-close {
+  border: 1.5px solid #CBD5E1;
+  border-bottom-width: 3px;
+  background: #F8FAFC;
+  color: #1E293B;
+  border-radius: 999px;
+  padding: 5px 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hub-arcade .hub-v3-close {
+  background: rgba(15, 23, 42, 0.85);
+  border-color: #64748B;
+  color: #F8FAFC;
+}
+
+.hub-v3-close:active {
+  transform: translateY(2px);
+  border-bottom-width: 1.5px;
+}
+
+.hub-v3-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hub-v3-tab {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1.5px solid #475569;
+  border-bottom-width: 4px;
+  background: #1E293B;
+  color: #CBD5E1;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: transform 110ms ease, filter 120ms ease;
+}
+
+.hub-v3-tab:hover {
+  filter: brightness(1.12);
+}
+
+.hub-v3-tab:active {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.hub-v3-tab.active {
+  background: linear-gradient(180deg, #38BDF8 0%, #2563EB 100%);
+  border-color: #1D4ED8;
+  color: #FFFFFF;
+}
+
+.hub-v3-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.hub-cars-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 740px) {
+  .hub-cars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 490px) {
+  .hub-cars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hub-v3-card {
+  border: 2px solid #334155;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #1E293B 0%, #0F172A 100%);
+  color: #F8FAFC;
+  padding: 9px 10px;
+  display: grid;
+  gap: 6px;
+  align-content: space-between;
+  box-shadow: 0 10px 22px rgba(2, 6, 23, 0.42);
+}
+
+.hub-v3-card.rarity-rare { border-color: #38BDF8; }
+.hub-v3-card.rarity-epic { border-color: #A855F7; }
+.hub-v3-card.rarity-legendary {
+  border-color: #F59E0B;
+  box-shadow: 0 10px 26px rgba(245, 158, 11, 0.25);
+}
+
+.hub-v3-card.equipped {
+  border-color: #22C55E;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.4), 0 12px 26px rgba(34, 197, 94, 0.25);
+}
+
+.hub-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.hub-rarity-pill {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hub-rarity-pill.common { background: #475569; color: #F1F5F9; }
+.hub-rarity-pill.rare { background: #0284C7; color: #E0F2FE; }
+.hub-rarity-pill.epic { background: #7E22CE; color: #F3E8FF; }
+.hub-rarity-pill.legendary {
+  background: linear-gradient(135deg, #F59E0B 0%, #EF4444 100%);
+  color: #FFFBEB;
+}
+
+.hub-rarity-pill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.42) 50%, transparent 75%);
+  transform: translateX(-100%);
+  animation: hubShimmer 3.2s infinite;
+}
+
+@keyframes hubShimmer {
+  0%, 55% { transform: translateX(-120%); }
+  100% { transform: translateX(130%); }
+}
+
+.hub-equipped-tag {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: #4ADE80;
+}
+
+.hub-v3-preview {
+  position: relative;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 62%, rgba(56, 189, 248, 0.34) 0%, rgba(15, 23, 42, 0.92) 74%);
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  overflow: hidden;
+  padding: 5px;
+}
+
+.hub-car-stage .hub-spotlight {
+  position: absolute;
+  bottom: 6px;
+  width: 82%;
+  height: 18px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(250, 204, 21, 0.45) 0%, transparent 72%);
+  pointer-events: none;
+}
+
+.hub-car-preview-img {
+  position: relative;
+  z-index: 1;
+  width: 90%;
+  max-height: 64px;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.45));
+  transition: transform 200ms ease;
+}
+
+.hub-car-card:hover .hub-car-preview-img {
+  transform: translateY(-3px) scale(1.04);
+}
+
+.hub-avatar-stage img {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid #60A5FA;
+  box-shadow: 0 0 18px rgba(96, 165, 250, 0.45);
+}
+
+.hub-card-info strong {
+  display: block;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-size: 1rem;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+
+.hub-card-desc {
+  font-size: 0.77rem;
+  color: #CBD5E1;
+  margin-top: 2px;
+}
+
+.hub-car-stats {
+  display: grid;
+  gap: 5px;
+  font-size: 0.72rem;
+  color: #CBD5E1;
+}
+
+.hub-stat-row {
+  display: grid;
+  grid-template-columns: 52px 1fr 24px;
+  align-items: center;
+  gap: 6px;
+}
+
+.hub-stat-track {
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  overflow: hidden;
+}
+
+.hub-stat-track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #38BDF8 0%, #22C55E 100%);
+}
+
+.hub-stat-track.cool i {
+  background: linear-gradient(90deg, #F59E0B 0%, #EC4899 100%);
+}
+
+.hub-v3-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 11px;
+  border: 1.5px solid #1D4ED8;
+  border-bottom-width: 4px;
+  background: linear-gradient(180deg, #3B82F6 0%, #2563EB 100%);
+  color: #FFFFFF;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: transform 90ms ease, filter 120ms ease;
+}
+
+.hub-v3-btn:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.hub-v3-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  border-bottom-width: 2px;
+}
+
+.hub-v3-btn.gold {
+  background: linear-gradient(180deg, #FDE047 0%, #F59E0B 100%);
+  border-color: #B45309;
+  color: #451A03;
+}
+
+.hub-v3-btn.green {
+  background: linear-gradient(180deg, #4ADE80 0%, #16A34A 100%);
+  border-color: #15803D;
+  color: #FFFFFF;
+}
+
+.hub-v3-btn.soft {
+  background: #EFF6FF;
+  border-color: #93C5FD;
+  color: #1E3A8A;
+}
+
+.hub-v3-btn.danger {
+  background: #FEF2F2;
+  border-color: #FCA5A5;
+  color: #B91C1C;
+}
+
+.hub-v3-btn:disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+
+.hub-reward-note { font-size: 0.85rem; color: #CBD5E1; }
+.hub-reward-icon { font-size: 2.2rem; text-align: center; }
+.hub-reward-price {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.9rem;
+  color: #FDE047;
+  font-weight: 800;
+  margin-top: 4px;
+}
+.hub-redeem-hist { margin-top: 12px; font-size: 0.85rem; color: #CBD5E1; }
+.hub-redeem-hist ul { margin: 6px 0 0; padding-left: 18px; font-size: 0.82rem; color: #94A3B8; }
+
+/* Missions & Ranks UI */
+.hub-v3-rank-banner {
+  background: linear-gradient(135deg, rgba(30, 58, 138, 0.65) 0%, rgba(76, 29, 149, 0.55) 100%);
+  border: 2px solid #60A5FA;
+  border-radius: 18px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hub-mission-av {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--rank-ring, #3B82F6);
+}
+
+.hub-mission-rank-badge {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(250, 204, 21, 0.45));
+}
+
+.hub-rank-title {
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: 1.12rem;
+  color: #FFFFFF;
+}
+
+.hub-rank-sub {
+  font-size: 0.85rem;
+  color: #E2E8F0;
+}
+
+.hub-v3-progress-track {
+  height: 11px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  overflow: hidden;
+  margin-top: 7px;
+}
+
+.hub-v3-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #38BDF8 0%, #FACC15 100%);
+  border-radius: inherit;
+}
+
+.hub-v3-mission-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 13px;
+  border-radius: 15px;
+  border: 1.5px solid #334155;
+  background: rgba(30, 41, 59, 0.88);
+  flex-wrap: wrap;
+}
+
+.hub-v3-mission-row.done {
+  border-color: #22C55E;
+  background: rgba(20, 83, 45, 0.55);
+}
+
+.hub-mission-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.hub-mission-ico {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.hub-mission-title {
+  color: #FFFFFF;
+  font-size: 0.94rem;
+}
+
+.hub-mission-meta {
+  font-size: 0.8rem;
+  color: #CBD5E1;
+}
+
+.hub-mini-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.75);
+  margin-top: 4px;
+  overflow: hidden;
+  max-width: 220px;
+}
+
+.hub-mini-bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #38BDF8 0%, #22C55E 100%);
+}
+
+.hub-mission-reward {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 800;
+  color: #FDE047;
+}
+
+.hub-mission-reward.done {
+  color: #4ADE80;
+}
+
+.hub-chest-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(120, 53, 15, 0.55) 0%, rgba(180, 83, 9, 0.35) 100%);
+  border: 2px solid #F59E0B;
+  color: #FEF3C7;
+}
+
+.hub-chest-card.open {
+  background: linear-gradient(135deg, rgba(21, 128, 61, 0.55) 0%, rgba(234, 179, 8, 0.38) 100%);
+  border-color: #4ADE80;
+}
+
+.hub-chest-img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.hub-chest-sub {
+  font-size: 0.82rem;
+  color: #FDE68A;
+  margin-top: 2px;
+}
+
+.hub-ranks-ladder {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.hub-rank-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid #475569;
+  background: rgba(15, 23, 42, 0.75);
+  color: #CBD5E1;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.hub-rank-pill img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.hub-rank-pill.unlocked {
+  border-color: #38BDF8;
+  color: #E0F2FE;
+}
+
+.hub-rank-pill.current {
+  border-color: #FACC15;
+  background: rgba(234, 179, 8, 0.24);
+  color: #FEF08A;
+  box-shadow: 0 0 12px rgba(250, 204, 21, 0.28);
+}
+
+/* Cutscene / Victory Popup */
+.hub-v3-cutscene-card {
+  width: min(490px, 100%);
+  background: linear-gradient(180deg, #FFFDF5 0%, #EFF6FF 100%);
+  border: 3px solid #F59E0B;
+  border-radius: 26px;
+  padding: 20px;
+  text-align: center;
+  display: grid;
+  gap: 12px;
+  box-shadow: 0 26px 64px rgba(15, 23, 42, 0.42);
+  animation: hubCutsceneIn 320ms cubic-bezier(0.2, 0.9, 0.25, 1.15);
+}
+
+@keyframes hubCutsceneIn {
+  from { opacity: 0; transform: scale(0.82); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.hub-v3-cutscene-stage {
+  border-radius: 18px;
+  background: radial-gradient(circle, #FEF08A 0%, #DBEAFE 70%);
+  padding: 14px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  min-height: 200px;
+}
+
+.hub-v3-cutscene-stage video,
+.hub-v3-cutscene-stage img {
+  max-width: 100%;
+  max-height: 230px;
+  border-radius: 14px;
+  object-fit: contain;
+}
+
+.hub-v3-cutscene-stage img.bounce {
+  animation: hubBossFloat 1.5s ease-in-out infinite;
+}
+
+.hub-v3-cutscene-stage svg {
+  width: 210px;
+  height: 112px;
+  animation: hubCarZoom 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes hubCarZoom {
+  from { transform: translateX(-10px) scale(0.98); }
+  to { transform: translateX(12px) scale(1.04); }
+}
+
+/* ==================== BOSS ARENA HUD ==================== */
+.hub-v3-boss-arena {
+  background: linear-gradient(135deg, #1E293B 0%, #312E81 60%, #1E1B4B 100%);
+  background-size: cover;
+  background-position: center;
+  border: 2.5px solid #60A5FA;
+  border-radius: 20px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+  overflow: hidden;
+  color: #FFFFFF;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.25);
+}
+
+.hub-v3-boss-arena.hit {
+  animation: hubBossShake 420ms ease;
+}
+
+@keyframes hubBossShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px) rotate(-1deg); }
+  45% { transform: translateX(7px) rotate(1deg); }
+  70% { transform: translateX(-4px); }
+}
+
+.hub-v3-boss-avatar {
+  width: 98px;
+  height: 98px;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 2.5px solid #FACC15;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 22px rgba(250, 204, 21, 0.32);
+}
+
+.hub-v3-boss-avatar video,
+.hub-v3-boss-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hub-v3-boss-avatar img.boss-idle {
+  animation: hubBossFloat 2.4s ease-in-out infinite;
+}
+
+.hub-v3-boss-arena.defeated .hub-v3-boss-avatar img,
+.hub-v3-boss-arena.defeated .hub-v3-boss-avatar video {
+  filter: grayscale(0.55);
+  opacity: 0.72;
+}
+
+@keyframes hubBossFloat {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-4px) scale(1.03); }
+}
+
+.hub-v3-boss-info {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 7px;
+}
+
+.hub-v3-boss-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hub-v3-boss-name {
+  font-family: "Baloo 2", "Be Vietnam Pro", sans-serif;
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: #FFFFFF;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.hub-v3-boss-hp-meta {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #FDE047;
+  background: rgba(15, 23, 42, 0.68);
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(250, 204, 21, 0.4);
+}
+
+.hub-v3-boss-sub {
+  font-size: 0.84rem;
+  color: #E2E8F0;
+  font-weight: 600;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+}
+
+.hub-v3-hp-track {
+  position: relative;
+  height: 18px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.82);
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  overflow: hidden;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.hub-v3-hp-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #22C55E 0%, #4ADE80 100%);
+  transition: width 450ms ease, background 300ms ease;
+}
+
+.hub-v3-hp-fill.warn { background: linear-gradient(90deg, #F59E0B 0%, #FACC15 100%); }
+.hub-v3-hp-fill.crit { background: linear-gradient(90deg, #DC2626 0%, #FB7185 100%); }
+
+.hub-v3-hp-ticks {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to right,
+    transparent 0,
+    transparent calc(10% - 1.5px),
+    rgba(15, 23, 42, 0.55) calc(10% - 1.5px),
+    rgba(15, 23, 42, 0.55) 10%
+  );
+  pointer-events: none;
+}
+
+.hub-v3-dmg-float {
+  position: absolute;
+  top: 8px;
+  right: 18px;
+  font-family: "Baloo 2", "Be Vietnam Pro", sans-serif;
+  font-weight: 800;
+  font-size: 1.16rem;
+  color: #FDE047;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+  pointer-events: none;
+  animation: hubDmgRise 1.15s ease forwards;
+}
+
+@keyframes hubDmgRise {
+  0% { opacity: 0; transform: translateY(10px) scale(0.8); }
+  25% { opacity: 1; transform: translateY(0) scale(1.1); }
+  100% { opacity: 0; transform: translateY(-22px) scale(0.95); }
+}
+
+/* Easier Learning UI: Hint & Speak Buttons */
+.hub-v3-learn-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.hub-v3-hint-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1.5px solid #F59E0B;
+  background: #FFFBEB;
+  color: #92400E;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hub-v3-hint-btn:hover {
+  background: #FEF3C7;
+}
+
+.hub-v3-speak-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid #7DD3FC;
+  background: #F0F9FF;
+  color: #0369A1;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hub-v3-speak-btn.speaking {
+  background: #0284C7;
+  border-color: #0369A1;
+  color: #FFFFFF;
+}
+
+.hub-v3-hint-box {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1.5px dashed #F59E0B;
+  background: #FFFDF0;
+  color: #78350F;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+/* Parent Mode Banner & Guide Card */
+.hub-parent-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ECFDF5 0%, #D1FAE5 100%);
+  border: 2px solid #34D399;
+  color: #065F46;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.12);
+}
+
+.hub-parent-banner-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Baloo 2", "Nunito", "Be Vietnam Pro", sans-serif;
+  font-weight: 800;
+  font-size: 0.98rem;
+  color: #064E3B;
+}
+
+.hub-parent-banner-sub {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #047857;
+}
+
+.hub-parent-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.hub-parent-mini-btn {
+  padding: 5px 11px;
+  border-radius: 10px;
+  border: 1.5px solid #10B981;
+  border-bottom-width: 3px;
+  background: #FFFFFF;
+  color: #065F46;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hub-parent-mini-btn:hover {
+  background: #F0FDF4;
+}
+
+.hub-parent-mini-btn.lock {
+  border-color: #F59E0B;
+  color: #92400E;
+  background: #FFFBEB;
+}
+
+.hub-parent-guide-card {
+  margin-top: 8px;
+  display: grid;
+  gap: 6px;
+}
+
+.hub-parent-guide-btn {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #34D399;
+  border-bottom-width: 3px;
+  background: #ECFDF5;
+  color: #065F46;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hub-parent-guide-btn:hover {
+  background: #D1FAE5;
+}
+
+.hub-parent-guide-box {
+  background: #FFFFFF;
+  border: 1.5px dashed #10B981;
+  border-radius: 12px;
+  padding: 10px 13px;
+  display: grid;
+  gap: 7px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #064E3B;
+}
+
+.hub-parent-row {
+  display: grid;
+  gap: 2px;
+}
+
+.hub-parent-label {
+  font-weight: 800;
+  font-size: 0.83rem;
+  color: #047857;
+}
+
+.hub-parent-label.teach {
+  color: #1D4ED8;
+}
+
+.hub-parent-val {
+  color: #1E293B;
+  font-weight: 600;
+  white-space: pre-line;
+}
+
+.hub-parent-val.ans {
+  color: #065F46;
+  font-weight: 800;
+}
+
+/* Car SVG Micro-animations */
+@keyframes policeFlash {
+  0%, 49% { fill: #EF4444; }
+  50%, 100% { fill: #3B82F6; }
+}
+.car-police-flash {
+  animation: policeFlash 520ms infinite;
+}
+
+@media (max-width: 780px) {
+  .hub-v2-ribbon {
+    padding: 5px 10px;
+    gap: 5px;
+  }
+  .hub-nav-pill, .hub-coins-badge, .hub-backup-btn, .hub-shop-btn, .hub-profile-btn {
+    font-size: 0.72rem;
+    padding: 3px 8px;
+  }
+  .hub-v2-inline {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .hub-v2-inline .hub-nav-pill,
+  .hub-v2-inline .hub-coins-badge,
+  .hub-v2-inline .hub-backup-btn,
+  .hub-v2-inline .hub-shop-btn,
+  .hub-v2-inline .hub-profile-btn {
+    height: 27px;
+    font-size: 0.7rem;
+    padding: 0 6px;
+  }
+  .hub-v3-boss-arena {
+    padding: 10px 12px;
+    gap: 10px;
+  }
+  .hub-v3-boss-avatar {
+    width: 66px;
+    height: 66px;
+  }
+}
+
+@media print {
+  .hub-v2-ribbon, .hub-v2-inline, .hub-v2-toast,
+  .hub-v3-backdrop, .hub-v3-boss-arena, .hub-v3-combo,
+  .hub-v3-learn-bar, .hub-v3-hint-box, .hub-v3-speak-btn,
+  .hub-parent-banner, .hub-parent-guide-card {
+    display: none !important;
+  }
+}
+
+
+/* Bé Mỡ Pastel Berry-Lavender Accents */
+.hub-nav-pill:hover {
+  background: #FFF0F6;
+  border-color: #EC4899;
+}
+.hub-nav-pill.active {
+  background: linear-gradient(135deg, #EC4899 0%, #DB2777 100%);
+  border-color: #BE185D;
+  color: #FFFFFF;
+}
+.hub-shop-btn {
+  background: linear-gradient(135deg, #FFF0F7 0%, #FFE4F1 100%);
+  border-color: #F472B6;
+  color: #9D174D;
+}
