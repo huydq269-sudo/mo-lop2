@@ -87,7 +87,18 @@ function createParentBannerEl(onToggleExpand) {
     }
   });
 
-  actions.append(expBtn, lockBtn);
+  const reportBtn = document.createElement("button");
+  reportBtn.type = "button";
+  reportBtn.id = "parent-report-btn";
+  reportBtn.className = "hub-parent-mini-btn";
+  reportBtn.textContent = "📊 Báo cáo Bố Mẹ";
+  reportBtn.addEventListener("click", () => {
+    if (window.Mastery && typeof window.Mastery.openParentReportModal === "function") {
+      window.Mastery.openParentReportModal();
+    }
+  });
+
+  actions.append(expBtn, reportBtn, lockBtn);
   banner.append(left, actions);
   return banner;
 }
@@ -349,6 +360,7 @@ function getCorrectAnswerDisplay(section, q, optionOrder) {
 
 function updateStats() {
   let totalAnswered = 0;
+  let totalGraded = 0;
   let totalCorrect = 0;
   let totalQuestions = 0;
 
@@ -357,7 +369,10 @@ function updateStats() {
     totalQuestions += qs.length;
     qs.forEach((q) => {
       if (isQuestionAnswered(sec, q)) totalAnswered++;
-      if (isPracticeGraded(sec, q) && isQuestionCorrect(sec, q)) totalCorrect++;
+      if (isPracticeGraded(sec, q)) {
+        totalGraded++;
+        if (isQuestionCorrect(sec, q)) totalCorrect++;
+      }
     });
   });
 
@@ -365,6 +380,16 @@ function updateStats() {
   document.getElementById("overall-score-text").textContent = `Đúng: ${totalCorrect}`;
   const pct = totalQuestions ? Math.round((totalAnswered / totalQuestions) * 100) : 0;
   document.getElementById("overall-bar").style.width = `${pct}%`;
+
+  if (window.Mastery && (totalAnswered > 0 || totalGraded > 0)) {
+    window.Mastery.updateSnapshot("en", {
+      answered: totalAnswered,
+      graded: totalGraded,
+      correct: totalCorrect,
+      total: totalQuestions,
+      accuracy: totalGraded > 0 ? Math.round((totalCorrect / totalGraded) * 100) : null
+    });
+  }
 }
 
 function renderSidebar() {
@@ -1057,8 +1082,10 @@ function renderSummaryModal() {
   body.innerHTML = `
     <p><strong>Học sinh:</strong> ${state.studentName || "(Chưa nhập)"} &nbsp;|&nbsp; <strong>Lớp:</strong> ${state.studentClass || "(Chưa nhập)"} &nbsp;|&nbsp; <strong>Thời gian:</strong> ${formatTime(state.timerSeconds)}</p>
     <p style="font-size:1.1rem;">Tổng điểm hiện tại: <strong style="color:var(--primary)">${totalCor} / ${totalQ} câu đúng (${totalPct}%)</strong> (Đã làm ${totalAns}/${totalQ} câu)</p>
-    <div style="margin-bottom:12px;">
+    <div style="margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;">
       <button id="check-all-btn" class="success-btn">✓ Chấm điểm tất cả 10 dạng ngay</button>
+      <button id="summary-parent-report-btn" class="secondary-btn" type="button">📊 Báo cáo cho Bố Mẹ (3 môn)</button>
+      <button id="summary-srs-btn" class="secondary-btn" type="button">📒 Mở Sổ lỗi sai</button>
     </div>
     <table class="summary-table">
       <thead>
@@ -1078,6 +1105,14 @@ function renderSummaryModal() {
       renderAll();
       renderSummaryModal();
     });
+  });
+  document.getElementById("summary-parent-report-btn")?.addEventListener("click", () => {
+    document.getElementById("summary-modal").classList.add("hidden");
+    window.Mastery?.openParentReportModal();
+  });
+  document.getElementById("summary-srs-btn")?.addEventListener("click", () => {
+    document.getElementById("summary-modal").classList.add("hidden");
+    window.Mastery?.openMistakeBookModal({ filter: "due" });
   });
 }
 
@@ -1134,55 +1169,20 @@ function syncPrintHeader(section) {
 }
 
 function exportJsonBackup() {
-  const payload = JSON.stringify({
-    version: 1,
-    exportedAt: new Date().toISOString(),
-    data: state
-  }, null, 2);
-  const blob = new Blob([payload], { type: "application/json" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = `mo-tieng-anh-lop2-backup-${new Date().toISOString().slice(0, 10)}.json`;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-  showToast("💾 Đã tải xuống file sao lưu IOE (.json).");
+  if (window.Mastery && typeof window.Mastery.exportUnifiedBackup === "function") {
+    window.Mastery.exportUnifiedBackup();
+    return;
+  }
+  window.HubV2?.exportAllBackup();
 }
 
 function handleImportFile(file) {
   if (!file) return;
-  const reader = new FileReader();
-  reader.onload = () => {
-    try {
-      const parsed = JSON.parse(String(reader.result || ""));
-      const src = parsed.data && typeof parsed.data === "object" ? parsed.data : parsed;
-      if (!src || typeof src.answers !== "object") throw new Error("Invalid format");
-      stopIoeAudio();
-      Object.assign(state, {
-        currentSectionId: Number(src.currentSectionId) || 1,
-        studentName: String(src.studentName || ""),
-        studentClass: String(src.studentClass || ""),
-        answers: src.answers || {},
-        checked: src.checked || {},
-        gradedAnswers: restoreGradedAnswers(src),
-        wrongKeys: Array.isArray(src.wrongKeys) ? src.wrongKeys : [],
-        showTranscripts: src.showTranscripts || {},
-        timerSeconds: Number(src.timerSeconds) || 0,
-        timerRunning: false
-      });
-      document.getElementById("student-name").value = state.studentName;
-      document.getElementById("student-class").value = state.studentClass;
-      saveState();
-      syncTimerUI();
-      renderAll();
-      showToast("📂 Khôi phục bài làm IOE thành công!");
-    } catch (e) {
-      showToast("⚠️ File sao lưu không hợp lệ.");
-    }
-  };
-  reader.readAsText(file);
+  if (window.Mastery && typeof window.Mastery.importUnifiedBackup === "function") {
+    window.Mastery.importUnifiedBackup(file);
+    return;
+  }
+  window.HubV2?.importAllBackup(file);
 }
 
 function renderAll() {
@@ -1318,6 +1318,14 @@ function init() {
     }
   });
 
+  document.getElementById("report-menu-btn")?.addEventListener("click", () => {
+    utilsMenu.hidden = true;
+    window.Mastery?.openParentReportModal();
+  });
+  document.getElementById("srs-menu-btn")?.addEventListener("click", () => {
+    utilsMenu.hidden = true;
+    window.Mastery?.openMistakeBookModal({ filter: "due" });
+  });
   document.getElementById("print-btn").addEventListener("click", () => {
     utilsMenu.hidden = true;
     syncPrintHeader(IOE_SECTIONS.find((s) => s.id === state.currentSectionId));
@@ -1598,23 +1606,77 @@ function attachIoeParentGuideUI(section, group, q, card, optionOrder) {
   card.appendChild(wrap);
 }
 
+function formatEnPromptForSrs(sec, group, q) {
+  if (!sec || !q) return "";
+  if (sec.type === "odd") return `Chọn từ khác loại: ${(q.options || []).join(", ")}`;
+  if (sec.type === "fill") return `${q.before || ""} ___ ${q.after || ""}`.trim();
+  if (sec.type === "matching") return `Tìm nghĩa tiếng Việt của từ: ${q.word || ""}`;
+  if (sec.type === "reorder-words") return `Sắp xếp từ thành câu: ${(q.words || []).join(" / ")}`;
+  if (sec.type === "mistake") return `Tìm và sửa lỗi sai: ${q.sentence || ""}`;
+  if (sec.type === "reorder-dialogue") return `Sắp xếp hội thoại: ${(q.lines || []).join(" / ")}`;
+  const gPrefix = group && group.title ? `[${group.title}] ` : "";
+  return gPrefix + String(q.prompt || "");
+}
+
+function formatEnUserAnsForSrs(sec, q, rawVal) {
+  if (rawVal === undefined || rawVal === null || rawVal === "") return "(Chưa trả lời)";
+  if (Array.isArray(rawVal)) {
+    if (sec.type === "reorder-words" && q.words) return rawVal.map((i) => q.words[i]).join(" ");
+    if (sec.type === "reorder-dialogue" && q.lines) return rawVal.map((i) => q.lines[i]).join(" → ");
+    return rawVal.join(", ");
+  }
+  if (typeof rawVal === "number" && q.options && q.options[rawVal] !== undefined) {
+    return q.options[rawVal];
+  }
+  if (sec.type === "matching" && sec.definitions && sec.definitions[rawVal]) {
+    return `${rawVal} (${sec.definitions[rawVal]})`;
+  }
+  return String(rawVal);
+}
+
+function pushEnWrongToSrs(sec, group, q, rawUserAns, optionOrder) {
+  if (!window.Mastery || !sec || !q) return;
+  const key = qKey(sec.id, q.id);
+  const guide = typeof window.getIoeParentGuide === "function"
+    ? window.getIoeParentGuide(sec, group, q, (s, qq) => getCorrectAnswerDisplay(s, qq, optionOrder))
+    : null;
+  const isMcq = Array.isArray(q.options) && q.options.length > 0 && sec.type !== "matching";
+  window.Mastery.recordWrong({
+    id: "en:" + key,
+    subject: "en",
+    sourceLabel: `${sec.shortTitle} · Câu ${q.id}`,
+    skillTag: window.Mastery.classifyEnglishSkill(sec, q),
+    prompt: formatEnPromptForSrs(sec, group, q),
+    userAnswer: formatEnUserAnsForSrs(sec, q, rawUserAns),
+    correctAnswer: getCorrectAnswerDisplay(sec, q, optionOrder),
+    explanation: guide ? `${guide.why} ${guide.teachTip}`.trim() : buildIoeHintText(sec, q),
+    options: isMcq ? q.options : null,
+    kind: isMcq ? "mcq" : "text"
+  });
+}
+
 function gradeAndSyncSections(sections) {
   let coinsGained = 0;
   let newWrongCount = 0;
   let streak = 0;
   let maxCombo = 0;
+  let gradedTotal = 0;
+  let gradedCorrect = 0;
   sections.forEach((sec) => {
     state.checked[sec.id] = true;
     const qs = getAllQuestions(sec);
     qs.forEach((q) => {
       const key = qKey(sec.id, q.id);
       if (!isQuestionAnswered(sec, q)) return;
+      gradedTotal++;
       state.gradedAnswers[key] = state.answers[key];
       if (isQuestionCorrect(sec, q)) {
+        gradedCorrect++;
         streak++;
         if (streak > maxCombo) maxCombo = streak;
         const idx = state.wrongKeys.indexOf(key);
         if (idx !== -1) state.wrongKeys.splice(idx, 1);
+        window.Mastery?.recordReviewResult("en:" + key, true);
         if (window.HubV2) {
           const r = window.HubV2.addCoins(2, "Đúng câu Tiếng Anh 2", "ioe-q:" + key);
           if (r.added) coinsGained += 2;
@@ -1626,6 +1688,8 @@ function gradeAndSyncSections(sections) {
           state.wrongKeys.push(key);
           newWrongCount++;
         }
+        const grp = findGroupForQuestion(sec, q);
+        pushEnWrongToSrs(sec, grp, q, state.answers[key], null);
         if (window.HubV2) {
           extractWeakWordCandidates(sec, q).forEach((w) => window.HubV2.addWeakWord(w, "ioe"));
         }
@@ -1633,6 +1697,14 @@ function gradeAndSyncSections(sections) {
     });
   });
   saveState();
+  if (gradedTotal > 0 && window.Mastery) {
+    window.Mastery.recordSession({
+      subject: "en",
+      title: sections.length === 1 ? sections[0].shortTitle : "Chấm toàn bộ Tiếng Anh 2",
+      correct: gradedCorrect,
+      total: gradedTotal
+    });
+  }
   if (maxCombo >= 3 && window.HubV2) {
     window.HubV2.showCombo(maxCombo);
   }
@@ -2082,7 +2154,9 @@ function renderQuickReview() {
       return;
     }
     quickReview.checked.add(item.key);
-    if (isQuestionCorrectWithMap(item.section, item.q, quickReview.answers)) {
+    const isOk = isQuestionCorrectWithMap(item.section, item.q, quickReview.answers);
+    window.Mastery?.recordReviewResult("en:" + item.key, isOk);
+    if (isOk) {
       quickReview.correct++;
       state.wrongKeys = state.wrongKeys.filter(key => key !== item.key);
       saveState();
@@ -2276,9 +2350,13 @@ function submitMockExam() {
   mockSession.items.forEach(item => {
     if (isQuestionCorrectWithMap(item.section, item.q, mockSession.answers)) {
       correct++;
+      window.Mastery?.recordReviewResult("en:" + item.key, true);
       window.HubV2?.recordMissionProgress("ioe", 1, "mock:" + item.key);
-    } else if (isQuestionAnsweredWithMap(item.section, item.q, mockSession.answers)) {
-      if (!state.wrongKeys.includes(item.key)) state.wrongKeys.push(item.key);
+    } else {
+      if (isQuestionAnsweredWithMap(item.section, item.q, mockSession.answers)) {
+        if (!state.wrongKeys.includes(item.key)) state.wrongKeys.push(item.key);
+      }
+      pushEnWrongToSrs(item.section, item.group, item.q, mockSession.answers[item.key], item.optionOrder);
       if (window.HubV2) extractWeakWordCandidates(item.section, item.q).forEach(w => window.HubV2.addWeakWord(w, "ioe"));
     }
   });
@@ -2293,6 +2371,13 @@ function submitMockExam() {
   const total = mockSession.items.length;
   const percent = Math.round((correct / total) * 100);
   mockSession.result = { correct, total, percent };
+  window.Mastery?.recordSession({
+    subject: "en",
+    title: "Thi thử 15 phút Tiếng Anh 2",
+    correct,
+    total,
+    pct: percent
+  });
   window.HubV2?.addCoins(15, "Hoàn thành đề thi thử 15 phút", "ioe-mock-done:" + mockSession.id);
   if (correct * 100 >= 80 * total) {
     window.HubV2?.addCoins(25, "Thi thử Tiếng Anh ≥ 80%", "ioe-mock-high:" + mockSession.id, { silentRankUp: true });

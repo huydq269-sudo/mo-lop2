@@ -63,3 +63,20 @@
 - Đã thêm `Mỡ/` vào `D:\Phong\.gitignore` để tách an toàn kho Git lồng nhau mà không chạm vào code của `D:\Phong`.
 - Đã bổ sung `*.pdf`, `*.py`, `*.docx` vào `.gitignore` của `mo-lop2` và dùng `git rm --cached` gỡ 2 file `.pdf` gốc khỏi GitHub công khai (vẫn giữ bản gốc trên ổ đĩa).
 - Kiểm tra `node --check` đạt `0` lỗi trên tất cả `9` tệp `.js`; xác nhận toàn bộ 5 key `localStorage` dùng tiền tố riêng `mo_` (`mo_hub_v3_state`, `mo_en_grade2_v1`, `mo_en_grade2_mock_draft_v1`, `mo_lop2_exams_v1`, `mo_tap_go_v1`).
+
+---
+
+## 6. Nâng cấp `v1.2` (`15/12/2026`) — Sổ Lỗi Sai, Báo Cáo Bố Mẹ & Backup Cô Lập
+- **Sổ lỗi sai & Ôn cách quãng 1–3–7 ngày (`assets/mastery.js`, khóa `mo_lop2_srs_v1`):**
+  - Tự động gán `skillTag` cho 10 dạng Tiếng Anh Lớp 2 (`150` câu) và 43 đề Toán/Tiếng Việt Lớp 2.
+  - Câu làm sai tự động vào Sổ lỗi ở `Mức 0` (hẹn sau `1` ngày); ôn đúng lên `Mức 1` (`3` ngày) → `Mức 2` (`7` ngày) → `⭐ Đã thuộc` (rời hàng chờ, giữ thống kê); ôn sai quay về `Mức 0`.
+  - Gắn nút **📒 Sổ lỗi** kèm số câu đến hạn hôm nay trên thanh trên của `index.html` và `luyen-de-hk1.html`, hỗ trợ cả **🎯 Ôn câu đến hạn** và **⚡ Ôn ngay tất cả câu sai** (để bố mẹ kèm buổi tối không cần đợi qua ngày).
+- **Báo cáo cho Bố Mẹ (1 màn hình):**
+  - Mở từ Chế độ Bố Mẹ (`#parent-report-btn`), màn Tổng kết, hoặc menu `⚙ Tiện ích ▾` trên `index.html` & `luyen-de-hk1.html`.
+  - Hiển thị tiến độ + tỷ lệ đúng Tiếng Anh, số đề Toán/TV đã nộp (`43` đề), điểm trung bình từng môn, tiến độ Tập gõ, thống kê Sổ lỗi sai, **Bảng Top dạng bài (`skillTag`) sai nhiều nhất** (kèm nút **🔥 Ôn ngay dạng này**) và **Lịch sử 10 lượt làm bài gần nhất**.
+- **Xuất / Nhập gộp 1 file JSON cô lập (`be-mo-lop2-backup-YYYY-MM-DD.json`):**
+  - Chữ ký `app: "mo-lop2"`, danh sách trắng chỉ đọc/ghi đúng `6` key của Bé Mỡ (`mo_hub_v3_state`, `mo_en_grade2_v1`, `mo_en_grade2_mock_draft_v1`, `mo_lop2_exams_v1`, `mo_tap_go_v1`, `mo_lop2_srs_v1`), xác nhận trước khi khôi phục và bỏ qua hoàn toàn key của Phong.
+- **Đóng gói & kiểm thử `v1.2`:**
+  - Nâng `?v=1.2` và `sw.js` `CACHE_NAME = 'mo-lop2-v1.2'` (thêm `./assets/mastery.js?v=1.2`).
+  - `node --check` đạt `0` lỗi trên cả `10` tệp `.js`.
+  - Playwright Chrome (`1366x768` & `390x844`): không tràn ngang, Gõ 10 ngón `scrollHeight = 768`, ôn đúng đẩy SRS lên `+3.00 ngày`, Xuất/Xóa/Nhập JSON khôi phục đủ `mo_*` giữ nguyên key Phong, `0` lỗi Console và `0` lỗi HTTP.
