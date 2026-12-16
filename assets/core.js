@@ -12,11 +12,11 @@
   const MO_WHITELIST = [HUB_KEY, LEGACY_KEYS.ioe, LEGACY_KEYS.mock, LEGACY_KEYS.hk1, LEGACY_KEYS.typing, LEGACY_KEYS.srs];
 
   const RANKS = [
-    { name: 'Mầm Non Nhí', min: 0, ring: '#F472B6', badge: '🌸', img: 'assets/v3/img/rank-1.webp' },
-    { name: 'Tay Đua Nhí', min: 100, ring: '#38BDF8', badge: '🏎️', img: 'assets/v3/img/rank-2.webp' },
-    { name: 'Chiến Binh Lớp 2', min: 300, ring: '#A78BFA', badge: '⚔️', img: 'assets/v3/img/rank-3.webp' },
-    { name: 'Siêu Sao Tri Thức', min: 600, ring: '#FBBF24', badge: '⚡', img: 'assets/v3/img/rank-4.webp' },
-    { name: 'Thủ Lĩnh Vũ Trụ', min: 1000, ring: '#EC4899', badge: '👑', img: 'assets/v3/img/rank-5.webp' }
+    { name: 'Mầm Non Nhí', min: 0, ring: '#F472B6', badge: '🌸', img: 'assets/v4/badges/rank-1.png' },
+    { name: 'Tay Đua Nhí', min: 100, ring: '#38BDF8', badge: '🏎️', img: 'assets/v4/badges/rank-2.png' },
+    { name: 'Chiến Binh Lớp 2', min: 300, ring: '#A78BFA', badge: '⚔️', img: 'assets/v4/badges/rank-3.png' },
+    { name: 'Siêu Sao Tri Thức', min: 600, ring: '#FBBF24', badge: '⚡', img: 'assets/v4/badges/rank-4.png' },
+    { name: 'Thủ Lĩnh Vũ Trụ', min: 1000, ring: '#EC4899', badge: '👑', img: 'assets/v4/badges/rank-5.png' }
   ];
 
   const AVATARS_CATALOG = [
@@ -82,7 +82,8 @@
       redeemHistory: [],
       unlockedHints: {},
       lastRankIndex: 0,
-      parentMode: false
+      parentMode: false,
+      welcomeSeen: false
     };
   }
 
@@ -290,7 +291,7 @@
     return Boolean(window.V3_MEDIA && window.V3_MEDIA[key] === true);
   }
 
-  function showCutscenePopup({ mediaKey, fallbackImg, fallbackCarId, title, subtitle, badgeText }) {
+  function showCutscenePopup({ mediaKey, videoSrc, fallbackImg, fallbackCarId, title, subtitle, badgeText }) {
     let backdrop = document.getElementById('hub-v3-cutscene-backdrop');
     if (backdrop) backdrop.remove();
 
@@ -317,16 +318,24 @@
 
     const stage = document.createElement('div');
     stage.className = 'hub-v3-cutscene-stage';
-    if (mediaKey && mediaAvailable(mediaKey)) {
+    const resolvedSrc = videoSrc || (mediaKey && mediaAvailable(mediaKey) ? `assets/v3/media/${mediaKey}.mp4` : '');
+    if (resolvedSrc) {
       const vid = document.createElement('video');
-      vid.src = `assets/v3/media/${mediaKey}.mp4`;
+      vid.preload = 'none';
+      vid.src = resolvedSrc;
+      if (fallbackImg) vid.poster = fallbackImg;
       vid.autoplay = true;
       vid.playsInline = true;
       vid.controls = true;
+      vid.volume = 0.35;
       vid.onerror = () => {
         stage.replaceChildren(buildFallbackVisual(fallbackImg, fallbackCarId));
       };
       stage.appendChild(vid);
+      vid.play().catch(() => {
+        vid.muted = true;
+        vid.play().catch(() => {});
+      });
     } else {
       stage.appendChild(buildFallbackVisual(fallbackImg, fallbackCarId));
     }
@@ -677,10 +686,11 @@
 
     const d = hubState.daily;
     const missions = [
-      { icon: 'assets/v3/img/nav-ioe.webp', title: 'Làm đúng 10 câu Tiếng Anh Lớp 2', cur: Math.min(10, d.ioeCorrect), target: 10, bonus: '+15 Xu', done: d.claimed.ioe_10 },
-      { icon: 'assets/v3/img/nav-typing.webp', title: 'Hoàn thành 1 bài Gõ 10 ngón / Từ yếu', cur: Math.min(1, d.typingDone), target: 1, bonus: '+15 Xu', done: d.claimed.typing_1 },
-      { icon: 'assets/v3/img/nav-hk1.webp', title: 'Nộp 1 đề Toán hoặc Tiếng Việt 2', cur: Math.min(1, d.hk1Done), target: 1, bonus: '+20 Xu', done: d.claimed.hk1_1 }
+      { icon: 'assets/v4/icons/ioe.png', title: 'Làm đúng 10 câu Tiếng Anh Lớp 2', cur: Math.min(10, d.ioeCorrect), target: 10, bonus: '+15 Xu', done: d.claimed.ioe_10, go: [{ href: 'ioe.html', label: 'Làm luôn' }] },
+      { icon: 'assets/v4/icons/typing.png', title: 'Hoàn thành 1 bài Gõ 10 ngón / Từ yếu', cur: Math.min(1, d.typingDone), target: 1, bonus: '+15 Xu', done: d.claimed.typing_1, go: [{ href: 'b_t_p_l_i_luy_n_g_10_ng_n.html', label: 'Làm luôn' }] },
+      { icon: 'assets/v4/icons/toan.png', title: 'Nộp 1 đề Toán hoặc Tiếng Việt Lớp 2', cur: Math.min(1, d.hk1Done), target: 1, bonus: '+20 Xu', done: d.claimed.hk1_1, go: [{ href: 'toan.html', label: 'Toán' }, { href: 'tieng-viet.html', label: 'Tiếng Việt' }] }
     ];
+    const currentPage = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
 
     const listWrap = document.createElement('div');
     listWrap.style.cssText = 'display:grid;gap:9px;';
@@ -697,11 +707,31 @@
             <div class="hub-mini-bar"><span style="width:${pct}%"></span></div>
           </div>
         </div>
-        <span class="hub-mission-reward ${m.done ? 'done' : ''}">
-          <img class="hub-ico-sm" src="assets/v3/img/ui-coin.webp" alt="">
-          ${m.done ? '✅ Đã nhận ' + m.bonus : 'Thưởng ' + m.bonus}
-        </span>
+        <div class="hub-mission-right">
+          <span class="hub-mission-reward ${m.done ? 'done' : ''}">
+            <img class="hub-ico-sm" src="assets/v3/img/ui-coin.webp" alt="">
+            ${m.done ? '✅ Đã nhận ' + m.bonus : 'Thưởng ' + m.bonus}
+          </span>
+        </div>
       `;
+      if (!m.done && Array.isArray(m.go)) {
+        const goWrap = document.createElement('div');
+        goWrap.className = 'hub-mission-go-wrap';
+        m.go.forEach(g => {
+          const link = document.createElement('a');
+          link.className = 'hub-mission-go';
+          link.href = g.href;
+          link.textContent = g.label + ' →';
+          if (g.href.toLowerCase() === currentPage) {
+            link.addEventListener('click', e => {
+              e.preventDefault();
+              backdrop.remove();
+            });
+          }
+          goWrap.appendChild(link);
+        });
+        row.querySelector('.hub-mission-right').appendChild(goWrap);
+      }
       listWrap.appendChild(row);
     });
 
@@ -728,7 +758,17 @@
       rankRow.appendChild(tag);
     });
 
-    dialog.append(head, banner, listWrap, chestNote, rankRow);
+    const welcomeBtn = document.createElement('button');
+    welcomeBtn.type = 'button';
+    welcomeBtn.id = 'hub-replay-welcome-btn';
+    welcomeBtn.className = 'hub-welcome-replay-btn';
+    welcomeBtn.textContent = '👋 Nghe lại lời thách đấu & cổ vũ của Anh Phong';
+    welcomeBtn.addEventListener('click', () => {
+      backdrop.remove();
+      openWelcomeModal('welcome');
+    });
+
+    dialog.append(head, banner, listWrap, chestNote, rankRow, welcomeBtn);
     backdrop.appendChild(dialog);
     backdrop.addEventListener('click', e => { if (e.target === backdrop) backdrop.remove(); });
     document.body.appendChild(backdrop);
@@ -1100,38 +1140,77 @@
     'boss-robot': 'assets/v3/img/bg-arena-robot.webp'
   };
 
-  function createBossArena({ bossKey, bossName, bossSub, fallbackImg, hearts }) {
+  const MONSTER_PACK = {
+    dragon: {
+      healthy: 'assets/v4/monsters/dragon-healthy.png',
+      hit: 'assets/v4/monsters/dragon-hit.png',
+      defeat: 'assets/v4/monsters/dragon-defeat.png',
+      video: 'assets/v4/monsters/dragon-defeat.mp4',
+      mediaKey: 'v4-dragon-defeat',
+      bg: 'assets/v3/img/bg-arena-dragon.webp'
+    },
+    math: {
+      healthy: 'assets/v4/monsters/math-healthy.png',
+      hit: 'assets/v4/monsters/math-hit.png',
+      defeat: 'assets/v4/monsters/math-defeat.png',
+      video: 'assets/v4/monsters/math-defeat.mp4',
+      mediaKey: 'v4-math-defeat',
+      bg: 'assets/v3/img/bg-arena-slime.webp'
+    },
+    letter: {
+      healthy: 'assets/v4/monsters/letter-healthy.png',
+      hit: 'assets/v4/monsters/letter-hit.png',
+      defeat: 'assets/v4/monsters/letter-defeat.png',
+      video: 'assets/v4/monsters/letter-defeat.mp4',
+      mediaKey: 'v4-letter-defeat',
+      bg: 'assets/v3/img/bg-arena-robot.webp'
+    }
+  };
+
+  function createBossArena({ bossKey, monsterKey, bossName, bossSub, fallbackImg, hearts }) {
+    const resolvedMonsterKey = monsterKey || (bossKey === 'boss-dragon' ? 'dragon' : bossKey === 'boss-robot' ? 'letter' : bossKey === 'boss-slime' ? 'math' : '');
+    const monster = MONSTER_PACK[resolvedMonsterKey] || null;
+
     const el = document.createElement('section');
     el.className = 'hub-v3-boss-arena hub-boss-bg';
-    const bgImg = ARENA_BG[bossKey];
+    const bgImg = (monster && monster.bg) || ARENA_BG[bossKey];
     if (bgImg) {
       el.style.backgroundImage = `linear-gradient(100deg, rgba(15, 23, 42, 0.86) 0%, rgba(15, 23, 42, 0.56) 55%, rgba(15, 23, 42, 0.82) 100%), url('${bgImg}')`;
     }
 
     const avBox = document.createElement('div');
     avBox.className = 'hub-v3-boss-avatar';
-    const idleKey = `${bossKey}-idle`;
-    if (mediaAvailable(idleKey)) {
-      const vid = document.createElement('video');
-      vid.src = `assets/v3/media/${idleKey}.mp4`;
-      vid.autoplay = true;
-      vid.loop = true;
-      vid.muted = true;
-      vid.playsInline = true;
-      vid.onerror = () => {
-        const img = document.createElement('img');
-        img.src = fallbackImg;
-        img.alt = bossName;
-        img.className = 'boss-idle';
-        avBox.replaceChildren(img);
+    avBox.dataset.state = 'healthy';
+    let avImg = null;
+    if (monster) {
+      avImg = document.createElement('img');
+      avImg.src = monster.healthy;
+      avImg.alt = bossName;
+      avImg.className = 'boss-idle hub-v4-monster-img';
+      avImg.onerror = () => {
+        if (fallbackImg && avImg.getAttribute('src') !== fallbackImg) avImg.src = fallbackImg;
       };
-      avBox.appendChild(vid);
+      avBox.appendChild(avImg);
     } else {
+      const idleKey = `${bossKey}-idle`;
       const img = document.createElement('img');
       img.src = fallbackImg;
       img.alt = bossName;
       img.className = 'boss-idle';
-      avBox.appendChild(img);
+      avImg = img;
+      if (mediaAvailable(idleKey)) {
+        const vid = document.createElement('video');
+        vid.preload = 'none';
+        vid.src = `assets/v3/media/${idleKey}.mp4`;
+        vid.autoplay = true;
+        vid.loop = true;
+        vid.muted = true;
+        vid.playsInline = true;
+        vid.onerror = () => avBox.replaceChildren(img);
+        avBox.appendChild(vid);
+      } else {
+        avBox.appendChild(img);
+      }
     }
 
     const info = document.createElement('div');
@@ -1172,6 +1251,7 @@
     info.append(top, sub, track);
     el.append(avBox, info);
 
+    let hitTimer = null;
     function setProgress({ hpPercent, heartsLeft, damageText, critical }) {
       const clamped = Math.max(0, Math.min(100, Math.round(hpPercent)));
       if (window.gsap) {
@@ -1187,6 +1267,29 @@
       fill.classList.toggle('crit', clamped <= 30);
       hpText.textContent = `${clamped}% HP`;
       el.classList.toggle('defeated', clamped === 0);
+
+      if (monster && avImg) {
+        clearTimeout(hitTimer);
+        if (clamped === 0) {
+          avImg.src = monster.defeat;
+          avBox.dataset.state = 'defeat';
+        } else if (damageText) {
+          avImg.src = monster.hit;
+          avBox.dataset.state = 'hit';
+          hitTimer = setTimeout(() => {
+            if (!el.classList.contains('defeated')) {
+              const settleHit = clamped <= 60;
+              avImg.src = settleHit ? monster.hit : monster.healthy;
+              avBox.dataset.state = settleHit ? 'hit' : 'healthy';
+            }
+          }, 950);
+        } else {
+          const bruised = clamped <= 60;
+          avImg.src = bruised ? monster.hit : monster.healthy;
+          avBox.dataset.state = bruised ? 'hit' : 'healthy';
+        }
+      }
+
       if (typeof heartsLeft === 'number') {
         const lost = Math.max(0, (hearts || 5) - heartsLeft);
         heartsSpan.textContent = '❤️'.repeat(Math.max(0, heartsLeft)) + '🤍'.repeat(lost);
@@ -1210,11 +1313,13 @@
 
     function triggerDefeat({ title, subtitle, badgeText }) {
       setProgress({ hpPercent: 0, damageText: '-100% K.O!', critical: true });
+      const hasV4Vid = monster && mediaAvailable(monster.mediaKey);
       showCutscenePopup({
-        mediaKey: 'boss-defeat',
-        fallbackImg,
+        mediaKey: monster ? null : 'boss-defeat',
+        videoSrc: hasV4Vid ? monster.video : null,
+        fallbackImg: (monster && monster.defeat) || fallbackImg,
         title: title || `🎉 Đã Hạ Gục ${bossName}!`,
-        subtitle: subtitle || 'Chiến thắng vang dội! Boss đã nổ tung thành mưa Xu vàng!',
+        subtitle: subtitle || 'Chiến thắng vang dội! Boss đã bị hạ gục hoàn toàn!',
         badgeText: badgeText || '💥 HẠ GỤC BOSS THÀNH CÔNG'
       });
     }
@@ -1411,19 +1516,23 @@
   /* ==================== SHARED NAVIGATION BAR ==================== */
   function buildNavMarkup(activePage, compact) {
     const pages = [
-      { id: 'ioe', href: 'index.html', icon: 'assets/v3/img/nav-ioe.webp', label: 'Tiếng Anh 2' },
-      { id: 'hk1', href: 'luyen-de-hk1.html', icon: 'assets/v3/img/nav-hk1.webp', label: 'Toán & TV 2' },
-      { id: 'typing', href: 'b_t_p_l_i_luy_n_g_10_ng_n.html', icon: 'assets/v3/img/nav-typing.webp', label: 'Gõ 10 ngón' }
+      { id: 'home', href: 'index.html', emoji: '🏠', label: 'Trang chủ', iconOnly: true },
+      { id: 'ioe', href: 'ioe.html', icon: 'assets/v4/icons/ioe.png', label: 'Tiếng Anh' },
+      { id: 'toan', href: 'toan.html', icon: 'assets/v4/icons/toan.png', label: 'Toán' },
+      { id: 'tv', href: 'tieng-viet.html', icon: 'assets/v4/icons/tieng-viet.png', label: 'Tiếng Việt' },
+      { id: 'typing', href: 'b_t_p_l_i_luy_n_g_10_ng_n.html', icon: 'assets/v4/icons/typing.png', label: 'Gõ 10 ngón' }
     ];
 
     const nav = document.createElement('nav');
     nav.className = 'hub-nav-group';
-    nav.setAttribute('aria-label', 'Chuyển nhanh giữa 3 môn');
+    nav.setAttribute('aria-label', 'Chọn môn học');
     pages.forEach(p => {
       const a = document.createElement('a');
       a.href = p.href;
-      a.className = 'hub-nav-pill' + (p.id === activePage ? ' active' : '');
-      a.innerHTML = `<img class="hub-ico" src="${p.icon}" alt=""><span>${p.label}</span>`;
+      a.className = 'hub-nav-pill hub-nav-' + p.id + (p.id === activePage ? ' active' : '') + (p.iconOnly ? ' icon-only' : '');
+      const ico = p.icon ? `<img class="hub-ico" src="${p.icon}" alt="">` : `<span class="hub-nav-emoji" aria-hidden="true">${p.emoji}</span>`;
+      a.innerHTML = p.iconOnly ? ico : `${ico}<span>${p.label}</span>`;
+      if (p.iconOnly) { a.title = p.label; a.setAttribute('aria-label', p.label); }
       if (p.id === activePage) a.setAttribute('aria-current', 'page');
       nav.appendChild(a);
     });
@@ -1512,6 +1621,7 @@
 
     menu.append(expBtn, impBtn);
     wrap.append(bBtn, menu, impInput);
+    const pageHasBackup = Boolean(document.getElementById('export-json-btn'));
 
     if (!compact) {
       const srsBtn = document.createElement('button');
@@ -1525,10 +1635,11 @@
           window.Mastery.openMistakeBookModal({ filter: 'due' });
         }
       });
-      right.append(srsBtn, profBtn, coins, shopBtn, wrap);
+      right.append(srsBtn, profBtn, coins, shopBtn);
     } else {
-      right.append(profBtn, coins, shopBtn, wrap);
+      right.append(profBtn, coins, shopBtn);
     }
+    if (!pageHasBackup) right.append(wrap);
 
     return { nav, right };
   }
@@ -1551,7 +1662,344 @@
     if (window.Mastery && typeof window.Mastery.updateBadges === 'function') {
       window.Mastery.updateBadges();
     }
+    mountWelcomeDock(activePage);
+    compactStudentInputs();
     registerPWA();
+  }
+
+  /* Họ tên + Lớp: nhập một lần, sau đó thu gọn thành chip "👧 Mỡ · 2A" */
+  function compactStudentInputs() {
+    const wrap = document.querySelector('.student-inputs');
+    if (!wrap || wrap.dataset.compactReady) return;
+    wrap.dataset.compactReady = '1';
+    const nameEl = wrap.querySelector('#student-name');
+    const classEl = wrap.querySelector('#student-class');
+    if (!nameEl) return;
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = 'student-chip';
+    chip.title = 'Bấm để sửa họ tên và lớp';
+    wrap.appendChild(chip);
+    const refresh = () => {
+      const name = (nameEl.value || '').trim();
+      const cls = classEl ? (classEl.value || '').trim() : '';
+      chip.textContent = `👧 ${name}${cls ? ' · ' + cls : ''}`;
+      return name;
+    };
+    const collapse = () => { if (refresh()) wrap.classList.add('is-compact'); };
+    chip.addEventListener('click', () => {
+      wrap.classList.remove('is-compact');
+      nameEl.focus();
+    });
+    wrap.addEventListener('focusout', e => {
+      if (e.relatedTarget && wrap.contains(e.relatedTarget)) return;
+      collapse();
+    });
+    [nameEl, classEl].forEach(el => el && el.addEventListener('keydown', e => {
+      if (e.key === 'Enter') { e.preventDefault(); el.blur(); collapse(); }
+    }));
+    setTimeout(collapse, 0);
+  }
+
+  /* ==================== ANH PHONG WELCOME DOCK & REACTION ==================== */
+  const PHONG_CLIPS = {
+    welcome: {
+      mediaKey: 'phong-welcome',
+      tabLabel: '🏆 Anh Phong thách đấu Xu',
+      quote: '“Chào em Mỡ! Anh Phong cày sẵn một đống Xu rồi đấy, xem hôm nay em có vượt được anh không nào!”'
+    },
+    cheer: {
+      mediaKey: 'phong-cheer',
+      tabLabel: '💪 Anh Phong cổ vũ',
+      quote: '“Chào em Mỡ! Hai anh em mình cùng cố gắng học thật giỏi nhé!”'
+    }
+  };
+
+  function openWelcomeModal(initialClip) {
+    let activeKey = (initialClip && PHONG_CLIPS[initialClip]) ? initialClip : 'welcome';
+    document.getElementById('hub-welcome-dock')?.remove();
+    document.getElementById('hub-welcome-modal')?.remove();
+
+    hubState.welcomeSeen = true;
+    saveState();
+
+    const bd = document.createElement('div');
+    bd.id = 'hub-welcome-modal';
+    bd.className = 'hub-v3-backdrop';
+    bd.setAttribute('role', 'dialog');
+    bd.setAttribute('aria-modal', 'true');
+
+    const card = document.createElement('div');
+    card.className = 'hub-welcome-modal';
+
+    const head = document.createElement('div');
+    head.className = 'hub-welcome-head';
+    const title = document.createElement('h3');
+    title.textContent = '👋 Anh Phong Lớp 3 Gửi Lời Chào!';
+    const xBtn = document.createElement('button');
+    xBtn.type = 'button';
+    xBtn.className = 'hub-v3-close';
+    xBtn.textContent = '✕';
+    xBtn.setAttribute('aria-label', 'Đóng');
+    xBtn.addEventListener('click', () => bd.remove());
+    head.append(title, xBtn);
+
+    const stage = document.createElement('div');
+    stage.className = 'hub-welcome-stage';
+
+    const quoteEl = document.createElement('div');
+    quoteEl.className = 'hub-welcome-quote';
+
+    const tabsRow = document.createElement('div');
+    tabsRow.className = 'hub-welcome-tabs';
+
+    let currentVideo = null;
+    function renderClip() {
+      const cfg = PHONG_CLIPS[activeKey] || PHONG_CLIPS.welcome;
+      stage.replaceChildren();
+      quoteEl.textContent = cfg.quote;
+      if (mediaAvailable(cfg.mediaKey)) {
+        const vid = document.createElement('video');
+        vid.preload = 'none';
+        vid.src = `assets/v3/media/${cfg.mediaKey}.mp4`;
+        vid.poster = 'assets/v3/img/phong-welcome-chibi.webp';
+        vid.controls = true;
+        vid.autoplay = true;
+        vid.playsInline = true;
+        vid.onerror = () => {
+          const im = document.createElement('img');
+          im.src = 'assets/v3/img/phong-welcome-chibi.webp';
+          im.alt = 'Anh Phong Chibi';
+          stage.replaceChildren(im);
+        };
+        stage.appendChild(vid);
+        currentVideo = vid;
+        vid.play().catch(() => {});
+      } else {
+        const im = document.createElement('img');
+        im.src = 'assets/v3/img/phong-welcome-chibi.webp';
+        im.alt = 'Anh Phong Chibi';
+        stage.appendChild(im);
+        currentVideo = null;
+      }
+      tabsRow.querySelectorAll('button').forEach(b => {
+        b.classList.toggle('active', b.dataset.clip === activeKey);
+      });
+    }
+
+    if (mediaAvailable('phong-cheer')) {
+      ['welcome', 'cheer'].forEach(k => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.dataset.clip = k;
+        b.className = 'hub-welcome-tab' + (k === activeKey ? ' active' : '');
+        b.textContent = PHONG_CLIPS[k].tabLabel;
+        b.addEventListener('click', () => {
+          activeKey = k;
+          renderClip();
+        });
+        tabsRow.appendChild(b);
+      });
+    }
+
+    const actions = document.createElement('div');
+    actions.className = 'hub-welcome-actions';
+    const replayBtn = document.createElement('button');
+    replayBtn.type = 'button';
+    replayBtn.className = 'hub-v3-btn';
+    replayBtn.textContent = '🔁 Nghe lại';
+    replayBtn.addEventListener('click', () => {
+      if (currentVideo) {
+        currentVideo.currentTime = 0;
+        currentVideo.muted = false;
+        currentVideo.play().catch(() => {});
+      } else {
+        renderClip();
+      }
+    });
+
+    const goBtn = document.createElement('button');
+    goBtn.type = 'button';
+    goBtn.id = 'hub-welcome-start-btn';
+    goBtn.className = 'hub-v3-btn primary';
+    goBtn.textContent = '🚀 Vào học ngay!';
+    goBtn.addEventListener('click', () => {
+      fireConfetti();
+      bd.remove();
+    });
+
+    actions.append(replayBtn, goBtn);
+    card.append(head, stage, quoteEl);
+    if (tabsRow.childElementCount > 0) card.appendChild(tabsRow);
+    card.appendChild(actions);
+    bd.appendChild(card);
+    bd.addEventListener('click', e => { if (e.target === bd) bd.remove(); });
+    document.body.appendChild(bd);
+    renderClip();
+  }
+
+  function mountWelcomeDock(activePage) {
+    if (!['home', 'ioe', 'hk1', 'toan', 'tv'].includes(activePage)) return;
+    if (hubState.welcomeSeen) return;
+    if (document.getElementById('hub-welcome-dock')) return;
+
+    const dock = document.createElement('aside');
+    dock.id = 'hub-welcome-dock';
+    dock.className = 'hub-welcome-dock';
+    dock.setAttribute('aria-label', 'Lời chào từ Anh Phong');
+
+    const closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.id = 'hub-welcome-dock-close';
+    closeBtn.className = 'hub-welcome-dock-x';
+    closeBtn.textContent = '×';
+    closeBtn.setAttribute('aria-label', 'Đóng lời chào');
+    closeBtn.addEventListener('click', () => {
+      hubState.welcomeSeen = true;
+      saveState();
+      dock.remove();
+    });
+
+    const thumb = document.createElement('div');
+    thumb.className = 'hub-welcome-dock-thumb';
+    if (mediaAvailable('phong-welcome')) {
+      const vid = document.createElement('video');
+      vid.src = 'assets/v3/media/phong-welcome.mp4';
+      vid.poster = 'assets/v3/img/phong-welcome-chibi.webp';
+      vid.autoplay = true;
+      vid.loop = true;
+      vid.muted = true;
+      vid.playsInline = true;
+      vid.onerror = () => {
+        const im = document.createElement('img');
+        im.src = 'assets/v3/img/phong-welcome-chibi.webp';
+        im.alt = 'Anh Phong Chibi';
+        thumb.replaceChildren(im);
+      };
+      thumb.appendChild(vid);
+    } else {
+      const im = document.createElement('img');
+      im.src = 'assets/v3/img/phong-welcome-chibi.webp';
+      im.alt = 'Anh Phong Chibi';
+      thumb.appendChild(im);
+    }
+
+    const info = document.createElement('div');
+    info.className = 'hub-welcome-dock-info';
+    const bubble = document.createElement('div');
+    bubble.className = 'hub-welcome-dock-bubble';
+    bubble.textContent = '👋 Anh Phong có lời nhắn cho Mỡ nè!';
+    const hearBtn = document.createElement('button');
+    hearBtn.type = 'button';
+    hearBtn.id = 'hub-welcome-hear-btn';
+    hearBtn.className = 'hub-welcome-dock-btn';
+    hearBtn.textContent = '🔊 Nghe Anh Phong nói';
+    hearBtn.addEventListener('click', () => openWelcomeModal('welcome'));
+
+    info.append(bubble, hearBtn);
+    dock.append(closeBtn, thumb, info);
+    document.body.appendChild(dock);
+  }
+
+  function showScoreReaction(score10) {
+    const num = Math.max(0, Math.min(10, Number(score10) || 0));
+    const isHigh = num >= 7.0;
+    const mediaKey = isHigh ? 'phong-praise' : 'phong-tease';
+    const posterImg = isHigh ? 'assets/v3/img/phong-praise-chibi.webp' : 'assets/v3/img/phong-tease-chibi.webp';
+    const quoteText = isHigh
+      ? '“Oa, em Mỡ đỉnh thật! Làm thế này chắc sắp nhiều Xu hơn anh Phong mất rồi!”'
+      : '“Ớ ờ, được có thế thôi á? Mỡ làm lại đi xem có thắng được anh Phong không nào!”';
+
+    document.getElementById('hub-welcome-dock')?.remove();
+    document.getElementById('hub-reaction-dock')?.remove();
+
+    const dock = document.createElement('aside');
+    dock.id = 'hub-reaction-dock';
+    dock.className = `hub-welcome-dock hub-reaction-dock ${isHigh ? 'praise' : 'tease'}`;
+    dock.setAttribute('aria-label', isHigh ? 'Anh Phong khen ngợi' : 'Anh Phong thách đấu');
+
+    const closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'hub-welcome-dock-x';
+    closeBtn.textContent = '×';
+    closeBtn.setAttribute('aria-label', 'Đóng');
+    closeBtn.addEventListener('click', () => dock.remove());
+
+    const stage = document.createElement('div');
+    stage.className = 'hub-reaction-media';
+
+    let vidEl = null;
+    const muteBtn = document.createElement('button');
+    muteBtn.type = 'button';
+    muteBtn.className = 'hub-reaction-mini';
+    muteBtn.title = 'Bật / Tắt tiếng';
+    muteBtn.textContent = '🔊';
+
+    if (mediaAvailable(mediaKey)) {
+      const vid = document.createElement('video');
+      vid.src = `assets/v3/media/${mediaKey}.mp4`;
+      vid.poster = posterImg;
+      vid.autoplay = true;
+      vid.playsInline = true;
+      vid.onerror = () => {
+        const im = document.createElement('img');
+        im.src = posterImg;
+        im.alt = 'Anh Phong Chibi';
+        stage.replaceChildren(im);
+        vidEl = null;
+      };
+      stage.appendChild(vid);
+      vidEl = vid;
+      vid.play().catch(() => {
+        vid.muted = true;
+        muteBtn.textContent = '🔇';
+        vid.play().catch(() => {});
+      });
+    } else {
+      const im = document.createElement('img');
+      im.src = posterImg;
+      im.alt = 'Anh Phong Chibi';
+      stage.appendChild(im);
+    }
+
+    muteBtn.addEventListener('click', () => {
+      if (!vidEl) return;
+      vidEl.muted = !vidEl.muted;
+      muteBtn.textContent = vidEl.muted ? '🔇' : '🔊';
+      if (vidEl.paused) vidEl.play().catch(() => {});
+    });
+
+    const replayBtn = document.createElement('button');
+    replayBtn.type = 'button';
+    replayBtn.className = 'hub-reaction-mini';
+    replayBtn.title = 'Xem lại';
+    replayBtn.textContent = '🔁';
+    replayBtn.addEventListener('click', () => {
+      if (!vidEl) return;
+      vidEl.currentTime = 0;
+      vidEl.muted = false;
+      muteBtn.textContent = '🔊';
+      vidEl.play().catch(() => {});
+    });
+
+    const body = document.createElement('div');
+    body.className = 'hub-reaction-body';
+
+    const scoreBadge = document.createElement('div');
+    scoreBadge.className = 'hub-reaction-score';
+    scoreBadge.textContent = `${isHigh ? '🌟 ' : '😜 '}${num.toFixed(1).replace('.', ',')}/10 điểm`;
+
+    const quote = document.createElement('div');
+    quote.className = 'hub-reaction-quote';
+    quote.textContent = quoteText;
+
+    const ctrls = document.createElement('div');
+    ctrls.className = 'hub-reaction-ctrls';
+    ctrls.append(muteBtn, replayBtn);
+
+    body.append(scoreBadge, quote, ctrls);
+    dock.append(closeBtn, stage, body);
+    document.body.appendChild(dock);
   }
 
   function isParentMode() {
@@ -1621,6 +2069,8 @@
     importAllBackup,
     fireConfetti,
     mountNavBar,
+    openWelcomeModal,
+    showScoreReaction,
     showToast
   };
 })();

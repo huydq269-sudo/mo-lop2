@@ -41,7 +41,19 @@ function updateIoeParentBtn() {
   if (!btn) return;
   const on = isParentModeOn();
   btn.classList.toggle("unlocked", on);
-  btn.textContent = on ? "🔓 Bố mẹ: Bật" : "🔒 Bố mẹ";
+  btn.textContent = on ? "🔓 Tắt chế độ Bố mẹ" : "🔒 Mở đáp án & cách giảng";
+  const menuBtn = document.getElementById("utils-toggle-btn");
+  if (menuBtn && menuBtn.classList.contains("btn-parent-menu")) {
+    menuBtn.classList.toggle("unlocked", on);
+    menuBtn.textContent = on ? "🔓 Bố mẹ: Bật ▾" : "👪 Bố mẹ ▾";
+  }
+}
+
+function makeNavGroupLabel(text) {
+  const label = document.createElement("div");
+  label.className = "nav-group-label";
+  label.textContent = text;
+  return label;
 }
 
 function findGroupForQuestion(section, q) {
@@ -238,6 +250,7 @@ function requestPracticeGrade(sections, afterGrade = renderAll) {
   const remaining = questions.filter(({ section, q }) => !isQuestionAnswered(section, q)).length;
   const grade = () => {
     gradeAndSyncSections(sections);
+    if (sections.length === 1) ioeBossJustGraded = sections[0].id;
     afterGrade();
   };
   if (remaining) {
@@ -396,6 +409,8 @@ function renderSidebar() {
   const nav = document.getElementById("section-nav");
   nav.innerHTML = "";
 
+  nav.appendChild(makeNavGroupLabel("Ôn tập"));
+
   // 1. Pinned: 🔥 Săn lại câu sai
   const huntBtn = document.createElement("button");
   huntBtn.type = "button";
@@ -418,7 +433,7 @@ function renderSidebar() {
   reviewBtn.type = "button";
   reviewBtn.id = "nav-quick-review";
   reviewBtn.className = `nav-item ${activeViewMode === "quick-review" ? "active" : ""}`;
-  reviewBtn.innerHTML = '<span class="nav-title">Ôn 5 phút</span><span class="nav-badge">Tối đa 5 câu</span>';
+  reviewBtn.innerHTML = '<span class="nav-title">⚡ Ôn 5 phút</span><span class="nav-badge">Tối đa 5 câu</span>';
   reviewBtn.addEventListener("click", openQuickReview);
   nav.appendChild(reviewBtn);
 
@@ -439,6 +454,8 @@ function renderSidebar() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
   nav.appendChild(mockBtn);
+
+  nav.appendChild(makeNavGroupLabel(`${IOE_SECTIONS.length} dạng bài`));
 
   IOE_SECTIONS.forEach((sec) => {
     const qs = getAllQuestions(sec);
@@ -468,6 +485,42 @@ function renderSidebar() {
   });
 }
 
+// Boss Rồng Từ Vựng trong từng dạng bài luyện tập
+let ioeBossJustGraded = null;
+let ioeBossCache = null;
+function renderSectionBoss(section, header) {
+  if (!window.HubV2 || typeof window.HubV2.createBossArena !== "function") return;
+  let boss = ioeBossCache && ioeBossCache.sectionId === section.id ? ioeBossCache.boss : null;
+  if (!boss) {
+    boss = window.HubV2.createBossArena({
+      bossKey: "boss-dragon", monsterKey: "dragon", bossName: "Rồng Từ Vựng",
+      bossSub: "Bấm “Chấm điểm phần này”, đúng từ 80% số câu để hạ gục Rồng!",
+      fallbackImg: "assets/v4/monsters/dragon-healthy.png"
+    });
+    boss.el.id = "section-boss";
+    document.getElementById("section-boss")?.remove();
+    ioeBossCache = { sectionId: section.id, boss };
+  }
+  if (header.nextElementSibling !== boss.el) header.after(boss.el);
+  const justGraded = ioeBossJustGraded === section.id;
+  ioeBossJustGraded = null;
+  if (!state.checked[section.id]) { boss.setProgress({ hpPercent: 100 }); return; }
+  const qs = getAllQuestions(section);
+  const total = qs.length || 1;
+  const correct = qs.filter(q => isPracticeGraded(section, q) && isQuestionCorrect(section, q)).length;
+  const pct = Math.round(correct * 100 / total);
+  const won = correct * 100 >= 80 * total;
+  if (won && justGraded) {
+    boss.triggerDefeat({
+      title: "Bé Mỡ đã hạ gục Rồng Từ Vựng!",
+      subtitle: `${section.shortTitle}: đúng ${correct}/${qs.length} câu (${pct}%)!`,
+      badgeText: "CHIẾN THẮNG BOSS TIẾNG ANH"
+    });
+  } else {
+    boss.setProgress({ hpPercent: won ? 0 : Math.max(10, 100 - pct), damageText: justGraded && correct ? `-${pct} HP!` : "" });
+  }
+}
+
 function renderSectionHeader(section) {
   const header = document.getElementById("section-header");
   const qs = getAllQuestions(section);
@@ -484,6 +537,7 @@ function renderSectionHeader(section) {
     </div>
   `;
 
+  renderSectionBoss(section, header);
   document.getElementById("check-section-btn").addEventListener("click", () => requestPracticeGrade([section]));
 
   document.getElementById("reset-section-btn").addEventListener("click", () => {
@@ -1187,6 +1241,7 @@ function handleImportFile(file) {
 
 function renderAll() {
   if (activeViewMode !== "mock-exam") pauseMockClock();
+  if (activeViewMode !== "section") document.getElementById("section-boss")?.remove();
   updateIoeParentBtn();
   renderSidebar();
   if (activeViewMode === "quick-review") {
@@ -1707,6 +1762,9 @@ function gradeAndSyncSections(sections) {
   }
   if (maxCombo >= 3 && window.HubV2) {
     window.HubV2.showCombo(maxCombo);
+  }
+  if (gradedTotal >= 5 && window.HubV2 && typeof window.HubV2.showScoreReaction === "function") {
+    window.HubV2.showScoreReaction(Number(((gradedCorrect / gradedTotal) * 10).toFixed(1)));
   }
   if (coinsGained > 0) {
     showToast(`🪙 Tuyệt vời! Con nhận thêm +${coinsGained} Xu từ các câu làm đúng!`);
@@ -2382,6 +2440,9 @@ function submitMockExam() {
   if (correct * 100 >= 80 * total) {
     window.HubV2?.addCoins(25, "Thi thử Tiếng Anh ≥ 80%", "ioe-mock-high:" + mockSession.id, { silentRankUp: true });
   }
+  if (window.HubV2 && typeof window.HubV2.showScoreReaction === "function") {
+    window.HubV2.showScoreReaction(Number((percent / 10).toFixed(1)));
+  }
 
   if (typeof window.sendReport === "function") {
     window.sendReport({
@@ -2441,9 +2502,9 @@ function renderMockExamView() {
   container.replaceChildren();
   if (window.HubV2) {
     const boss = window.HubV2.createBossArena({
-      bossKey: "boss-dragon", bossName: "🐉 Boss Rồng Từ Vựng",
+      bossKey: "boss-dragon", monsterKey: "dragon", bossName: "Boss Rồng Từ Vựng",
       bossSub: "Đạt ít nhất 80% tổng số câu để hạ gục Rồng Từ Vựng!",
-      fallbackImg: "assets/v3/img/boss-dragon.webp", hearts: 5
+      fallbackImg: "assets/v4/monsters/dragon-healthy.png", hearts: 5
     });
     container.appendChild(boss.el);
     if (submitted) {

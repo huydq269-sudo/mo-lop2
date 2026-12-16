@@ -1035,11 +1035,12 @@
 }
 
 .hub-v3-boss-avatar {
-  width: 98px;
-  height: 98px;
+  width: 104px;
+  height: 104px;
   border-radius: 18px;
-  background: rgba(15, 23, 42, 0.65);
+  background: radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.24) 0%, rgba(15, 23, 42, 0.72) 78%);
   border: 2.5px solid #FACC15;
+  padding: 5px;
   overflow: hidden;
   display: grid;
   place-items: center;
@@ -1051,17 +1052,38 @@
 .hub-v3-boss-avatar img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .hub-v3-boss-avatar img.boss-idle {
   animation: hubBossFloat 2.4s ease-in-out infinite;
 }
 
+.hub-v3-boss-avatar[data-state="hit"] img {
+  animation: hubBossHitFlash 0.45s ease;
+}
+
+.hub-v3-boss-avatar[data-state="defeat"] img,
 .hub-v3-boss-arena.defeated .hub-v3-boss-avatar img,
 .hub-v3-boss-arena.defeated .hub-v3-boss-avatar video {
-  filter: grayscale(0.55);
-  opacity: 0.72;
+  animation: none;
+  transform: rotate(-6deg) translateY(3px) scale(0.95);
+  filter: saturate(0.82);
+  opacity: 0.92;
+}
+
+@keyframes hubBossHitFlash {
+  0%, 100% { transform: scale(1); filter: brightness(1); }
+  35% { transform: translateX(-5px) rotate(-6deg) scale(1.06); filter: brightness(1.28) drop-shadow(0 0 10px #FCA5A5); }
+  70% { transform: translateX(4px) rotate(4deg) scale(0.96); }
+}
+
+.hub-brand-ico {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  vertical-align: middle;
+  flex-shrink: 0;
 }
 
 @keyframes hubBossFloat {
@@ -1389,9 +1411,260 @@
   .hub-v3-backdrop, .hub-v3-boss-arena, .hub-v3-combo,
   .hub-v3-learn-bar, .hub-v3-hint-box, .hub-v3-speak-btn,
   .hub-parent-banner, .hub-parent-guide-card,
-  .mastery-backdrop, #hub-srs-btn {
+  .mastery-backdrop, #hub-srs-btn,
+  .hub-welcome-dock {
     display: none !important;
   }
+}
+
+/* ==================== PHONG WELCOME DOCK & MODAL ==================== */
+.hub-welcome-dock {
+  position: fixed;
+  right: 18px;
+  bottom: 72px;
+  z-index: 950;
+  width: min(332px, calc(100vw - 24px));
+  background: linear-gradient(135deg, #FFFDF5 0%, #EFF6FF 100%);
+  border: 2.5px solid #3B82F6;
+  border-radius: 20px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.25);
+  animation: hubCutsceneIn 300ms ease-out;
+}
+.hub-welcome-dock-x {
+  position: absolute;
+  top: -9px;
+  right: -9px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid #94A3B8;
+  background: #FFFFFF;
+  color: #334155;
+  font-weight: 800;
+  font-size: 0.92rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.hub-welcome-dock-thumb {
+  width: 92px;
+  height: 54px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #F59E0B;
+  background: #DBEAFE;
+  flex-shrink: 0;
+}
+.hub-welcome-dock-thumb video,
+.hub-welcome-dock-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.hub-welcome-dock-info {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 5px;
+}
+.hub-welcome-dock-bubble {
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: 0.86rem;
+  line-height: 1.25;
+  color: #1E3A8A;
+}
+.hub-welcome-dock-btn {
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 1.5px solid #D97706;
+  border-bottom-width: 3px;
+  background: linear-gradient(180deg, #FDE047 0%, #F59E0B 100%);
+  color: #78350F;
+  font-weight: 800;
+  font-size: 0.8rem;
+  cursor: pointer;
+  width: fit-content;
+}
+.hub-welcome-dock-btn:hover { filter: brightness(1.04); }
+
+.hub-welcome-modal {
+  width: min(520px, 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, #EFF6FF 100%);
+  border: 3px solid #3B82F6;
+  border-radius: 24px;
+  padding: 16px 18px;
+  display: grid;
+  gap: 11px;
+  box-shadow: 0 26px 64px rgba(15, 23, 42, 0.44);
+  animation: hubCutsceneIn 280ms cubic-bezier(0.2, 0.9, 0.25, 1.15);
+}
+.hub-welcome-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.hub-welcome-head h3 {
+  margin: 0;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-size: 1.25rem;
+  color: #1E3A8A;
+}
+.hub-welcome-stage {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #0F172A;
+  border: 2px solid #93C5FD;
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-items: center;
+}
+.hub-welcome-stage video,
+.hub-welcome-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.hub-welcome-quote {
+  background: #FFFBEB;
+  border: 1.5px dashed #F59E0B;
+  border-radius: 14px;
+  padding: 9px 12px;
+  font-weight: 800;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  color: #78350F;
+  text-align: center;
+}
+.hub-welcome-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.hub-welcome-tab {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1.5px solid #93C5FD;
+  background: #FFFFFF;
+  color: #1E3A8A;
+  font-weight: 800;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.hub-welcome-tab.active {
+  background: #2563EB;
+  border-color: #1D4ED8;
+  color: #FFFFFF;
+}
+.hub-welcome-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.hub-welcome-replay-btn {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1.5px solid #38BDF8;
+  border-bottom-width: 3px;
+  background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%);
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+@media (max-width: 780px) {
+  .hub-welcome-dock {
+    right: 12px;
+    bottom: 66px;
+    padding: 8px 10px;
+  }
+  .hub-welcome-dock-thumb {
+    width: 78px;
+    height: 46px;
+  }
+}
+
+.hub-reaction-dock {
+  width: min(390px, calc(100vw - 24px));
+  padding: 10px 12px;
+  gap: 11px;
+  align-items: stretch;
+}
+.hub-reaction-dock.tease {
+  background: linear-gradient(135deg, #FFFBEB 0%, #FFEDD5 100%);
+  border-color: #F59E0B;
+}
+.hub-reaction-dock.praise {
+  background: linear-gradient(135deg, #ECFDF5 0%, #EFF6FF 100%);
+  border-color: #10B981;
+}
+.hub-reaction-media {
+  width: 148px;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid rgba(15, 23, 42, 0.16);
+  background: #0F172A;
+  flex-shrink: 0;
+  align-self: center;
+}
+.hub-reaction-media video,
+.hub-reaction-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.hub-reaction-body {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+  align-content: center;
+}
+.hub-reaction-score {
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: #0F172A;
+}
+.hub-reaction-dock.tease .hub-reaction-score { color: #B45309; }
+.hub-reaction-dock.praise .hub-reaction-score { color: #047857; }
+.hub-reaction-quote {
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.32;
+  color: #1E293B;
+}
+.hub-reaction-ctrls {
+  display: flex;
+  gap: 6px;
+  margin-top: 2px;
+}
+.hub-reaction-mini {
+  padding: 2px 8px;
+  border-radius: 8px;
+  border: 1.5px solid #CBD5E1;
+  background: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+@media (max-width: 520px) {
+  .hub-reaction-media { width: 120px; }
+  .hub-reaction-quote { font-size: 0.76rem; }
 }
 
 /* ==================== MASTERY SRS & PARENT REPORT ==================== */
@@ -1900,4 +2173,82 @@
   background: linear-gradient(135deg, #FFF0F7 0%, #FFE4F1 100%);
   border-color: #F472B6;
   color: #9D174D;
+}
+
+/* ==================== V3.7: Thanh chọn môn, menu Bố mẹ, trang chủ ==================== */
+.hub-nav-emoji { font-size: 1rem; line-height: 1; }
+.hub-nav-pill.icon-only { padding: 4px 9px; }
+.hub-nav-pill.hub-nav-toan.active { background: linear-gradient(180deg, #BFE9FF 0%, #7CCBF5 100%); border-color: #1F7BB8; color: #0F2942; }
+.hub-nav-pill.hub-nav-tv.active { background: linear-gradient(180deg, #D9FBE3 0%, #8EE2A8 100%); border-color: #2E9A55; color: #0F3A20; }
+
+@media (max-width: 760px) {
+  .hub-v2-ribbon .hub-nav-group {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .hub-v2-ribbon .hub-nav-group::-webkit-scrollbar { display: none; }
+}
+
+/* Chip họ tên */
+.student-chip {
+  display: none;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1.5px solid #F4B8D4;
+  background: #FFFFFF;
+  color: #1A3550;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.student-chip:hover { background: #FFF0F6; }
+.student-inputs.is-compact input { display: none !important; }
+.student-inputs.is-compact .student-chip { display: inline-flex; }
+
+/* Menu Bố mẹ */
+.btn-parent-menu.unlocked {
+  background: #DCFCE7 !important;
+  border-color: #16A34A !important;
+  color: #14532D !important;
+}
+.utils-dropdown .menu-sep {
+  border: 0;
+  border-top: 1px solid #E2E8F0;
+  margin: 4px 0;
+}
+.utils-dropdown .menu-danger { color: #B91C1C !important; }
+.utils-dropdown .menu-danger:hover { background: #FEF2F2 !important; }
+.utils-dropdown #parent-mode-btn.unlocked { color: #15803D; }
+
+/* Nhóm trong cột trái Tiếng Anh */
+.nav-group-label {
+  margin: 10px 4px 4px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #64748B;
+}
+.nav-group-label:first-child { margin-top: 0; }
+
+.brand-badge-toan { background: #1F7BB8 !important; }
+.brand-badge-tv { background: #2E9A55 !important; }
+
+.hub-backup-menu[hidden] { display: none !important; }
+
+/* Nút "Làm luôn" trong cửa sổ Nhiệm vụ hôm nay */
+.hub-mission-right { display: flex; flex-direction: column; align-items: flex-end; gap: 7px; flex-shrink: 0; }
+.hub-mission-go-wrap { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.hub-mission-go { display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px; border: 1.5px solid #C98A00; border-bottom-width: 3px; background: linear-gradient(180deg, #FFE47A 0%, #FFCA3A 100%); color: #3B2600; font: 800 0.92rem "Baloo 2", "Nunito", system-ui, sans-serif; text-decoration: none; white-space: nowrap; }
+.hub-mission-go:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.hub-mission-go:active { transform: translateY(1px); border-bottom-width: 1.5px; }
+@media (max-width: 560px) {
+  .hub-v3-mission-row { flex-wrap: wrap; }
+  .hub-mission-right { width: 100%; flex-direction: row; justify-content: space-between; align-items: center; }
 }

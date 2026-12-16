@@ -80,3 +80,32 @@
   - Nâng `?v=1.2` và `sw.js` `CACHE_NAME = 'mo-lop2-v1.2'` (thêm `./assets/mastery.js?v=1.2`).
   - `node --check` đạt `0` lỗi trên cả `10` tệp `.js`.
   - Playwright Chrome (`1366x768` & `390x844`): không tràn ngang, Gõ 10 ngón `scrollHeight = 768`, ôn đúng đẩy SRS lên `+3.00 ngày`, Xuất/Xóa/Nhập JSON khôi phục đủ `mo_*` giữ nguyên key Phong, `0` lỗi Console và `0` lỗi HTTP.
+
+---
+
+## 7. Nghe – viết từng câu v1.3 (15/12/2026)
+
+- Mở 23 đề Tiếng Việt lớp 2 bằng ô luyện riêng cho từng câu. Bé nghe câu hiện tại, nghe lại, chỉnh tốc độ hoặc chuyển câu. Mẫu được ẩn khi nghe.
+- Lưu chữ bé đã nhập và vị trí từng đề trong khóa `mo_lop2_exams_v1`. Bài viết cả đoạn từ bản trước vẫn đọc và sửa được ở phần **Bài viết cả đoạn đã lưu**.
+- Nút **Đối chiếu câu này** hiện mẫu cùng phần khác biệt sau khi bé nhập. Sửa nội dung hoặc đổi câu sẽ ẩn kết quả cũ.
+- Nâng cache riêng lên `mo-lop2-v1.3`. Cache cũ của Mỡ được dọn theo tiền tố riêng. Chrome/Playwright đã xác nhận cache và khóa thử của Phong giữ nguyên.
+- Đã thử trên Chrome 158 ở localhost và mở tệp trực tiếp. Ca đúng và sai, nghe lại, đổi câu, khôi phục vị trí/bài đã gõ, giữ bài cả đoạn cũ và bố cục 390 px đều đạt. Lượt localhost có 0 lỗi Console/HTTP. Giọng cục bộ Microsoft An tiếng Việt đã chạy tới sự kiện kết thúc.
+
+---
+
+## 8. Nâng cấp `v4.0.0` (16/12/2026) — Trang chủ 4 môn, Tách Toán/Tiếng Việt, Đồ họa V4 & Anh Phong đồng hành
+- **Cấu trúc trang mới (`index.html`, `ioe.html`, `toan.html`, `tieng-viet.html`, `luyen-de-hk1.html`, `assets/hk1.css`, `assets/hk1.js`):**
+  - `index.html` trở thành trang chủ **Hôm nay học gì?** tông hồng phấn với 4 thẻ môn cân đối (`Tiếng Anh`, `Toán`, `Tiếng Việt`, `Gõ 10 ngón`), hiển thị avatar đang dùng, nút **🎯 Nhiệm vụ hôm nay**, nút **📒 Ôn lại X câu sai** (khi có câu đến hạn SRS), và hàng **Dành cho bố mẹ**.
+  - Tiếng Anh chuyển sang `ioe.html` (`app.js`): cột trái chia nhóm *Ôn tập* và *10 dạng bài*, mỗi dạng bài đều có **Rồng Từ Vựng V4** (đúng `>= 80%` hạ gục Rồng).
+  - Tách riêng `toan.html` (`<body data-subject="toan">`, 20 đề Toán) và `tieng-viet.html` (`<body data-subject="tv">`, 23 đề Tiếng Việt) dùng chung `assets/hk1.js` + `assets/hk1.css` (giữ nguyên toàn bộ **Nghe – viết từng câu v1.3**, *Bài viết cả đoạn đã lưu*, và 46 hình SVG Toán Lớp 2); `luyen-de-hk1.html` trở thành trang chuyển hướng.
+- **Tiện ích & Game hóa V4 (`assets/core.js`, `assets/core.css`, `assets/mastery.js`, `assets/v4/`, `assets/v3/media/`):**
+  - Thanh chọn môn dùng chung gồm nút `🏠` + 4 môn của Bé Mỡ; gộp nút Bố mẹ, Báo cáo, Sổ lỗi, In, Sao lưu/Khôi phục và Xóa bài làm thành một menu **👪 Bố mẹ ▾**; ô tên học sinh thu gọn thành chip `👧 Mỡ · 2A`.
+  - Cửa sổ **Nhiệm vụ hôm nay** gắn icon V4 và nút **Làm luôn →** / **Toán →** / **Tiếng Việt →**; **Báo cáo Bố Mẹ** dùng icon V4 và bổ sung nút **Luyện tối đa 5 câu dạng hay sai nhất** (`#report-weakest-five`).
+  - Bộ **Quái V4** (`dragon`, `math`, `letter`) 3 trạng thái khỏe/bị đánh/gục kèm video hạ gục (`dragon-defeat.mp4`, `math-defeat.mp4`) và 5 huy hiệu danh hiệu `assets/v4/badges/rank-1..5.png`.
+  - Tích hợp 4 clip Anh Phong (`phong-welcome.mp4`, `phong-cheer.mp4`, `phong-tease.mp4`, `phong-praise.mp4`): thẻ chào góc dưới ở lần đầu mở trang, nút nghe lại trong Nhiệm vụ ngày, và dock phản ứng theo điểm số (`< 7,0` thách đấu / `>= 7,0` khen ngợi).
+- **Cache & Cô lập dữ liệu:**
+  - Nâng đồng bộ `?v=4.0.0` trên toàn bộ HTML và `CACHE_NAME = 'mo-lop2-v4.0.0'` trong `sw.js` (giữ `.svg` trong `isMediaAsset`, pre-cache đầy đủ 46 SVG Toán + ảnh UI/V4, và dọn cache cũ theo tiền tố `mo-lop2-`).
+  - Giữ nguyên 6 khóa `localStorage` của Mỡ (`mo_*`, `app: 'mo-lop2'`), không chạm khóa hoặc file của Phong.
+- **Kết quả kiểm thử:**
+  - `node --check` 11 tệp `.js` của Mỡ: `0` lỗi; không còn `?v=1.`.
+  - Chrome `159.0.8154.59` qua máy chủ cục bộ: PASS cả 5 trang (`index.html`, `ioe.html`, `toan.html`, `tieng-viet.html`, `b_t_p_l_i_luy_n_g_10_ng_n.html`) trên Desktop `1366x768` (`scrollHeight <= 768` ở Gõ 10 ngón) & Mobile `390x844`, chuyển hướng `luyen-de-hk1.html`, Boss V4, Nghe – viết từng câu v1.3, Báo cáo Bố Mẹ `#report-weakest-five`, Export/Import JSON cô lập Phong/Mỡ, và Service Worker `mo-lop2-v4.0.0` offline (`Console errors: 0`, `HTTP >= 400: 0`).
